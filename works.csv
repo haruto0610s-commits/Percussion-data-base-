@@ -1,0 +1,748 @@
+作品ID,作曲家名,原題,邦題,作曲年,編成カテゴリ,主要楽器(タグ),編成詳細,人数,演奏時間,曲目解説,出版社,出典URL,ステータス
+W0001,八村義夫,One hour at every one breath: Concerto per 8 soli (Op.3),一息ごとに一時間,1960,Ensemble (Mixed),"Vibraphone, Multi-Percussion, Flute, Clarinet, Saxophone, Viola, Soprano","sop, fl, cl, sax, va, vib, 2perc（東京藝術大学卒業作品）",8,,,,https://ja.wikipedia.org/wiki/%E5%85%AB%E6%9D%91%E7%BE%A9%E5%A4%AB,公開可
+W0002,八村義夫,Constellation (Op.5),星辰譜,1969,Ensemble (Mixed),"Vibraphone, Tubular Bells, Violin, Piano","vn, vib, tubular bells, pf",,,,音楽之友社,https://ja.wikipedia.org/wiki/%E5%85%AB%E6%9D%91%E7%BE%A9%E5%A4%AB,公開可
+W0003,八村義夫,Ahania (Version I) (Op.9-a),アハーニア（第1ヴァージョン）,,Solo,Marimba,Marimba Solo（第1部1971年作曲、第2部1976年作曲）,1,,,,https://www.sonicarts.jp/hachimura.html,公開可
+W0004,八村義夫,Kūchū Catch (Op.10-1),空中キャッチ,1973,Ensemble (Mixed),"Tubular Bells, Piccolo, Violin, Piano, Electronics","2picc, tubular bells, vn, pf, 電子機器（テープ作品）",5,,,,https://ja.wikipedia.org/wiki/%E5%85%AB%E6%9D%91%E7%BE%A9%E5%A4%AB,公開可
+W0005,八村義夫,Ahania (Version II) (Op.9-b),アハーニア（第2ヴァージョン）,1977,Solo,Marimba,Marimba Solo (2 hands marimba),1,,,,https://www.sonicarts.jp/hachimura.html,公開可
+W0006,八村義夫,Breathing Field (Op.15),ブリージング・フィールド,,Ensemble (Mixed),"Vibraphone, Multi-Percussion, Flute, Clarinet, Harp, Piano","fl, cl, harp, perc, pf（※1st ver.打楽器内訳：Antique Cymbals, Rins, Vibraphone, Cow-bells, sus. Triangle, Bolts, Car-Spring, Sistre）",5,,,,https://yokohama-minatomiraihall.jp/archive/justcomposed/m718.html,公開可
+W0007,八村義夫,Dolcissima mia vita (Op.16),ドルチシマ・ミア・ヴィタ,1981,Solo,Multi-Percussion,Metallic Percussion Solo（金属性打楽器独奏）,1,,,,https://www.sonicarts.jp/hachimura.html,公開可
+W0008,水野修孝,THREE MOVEMENTS for Solo Vibraphone,ヴィブラフォン独奏のための三章,2013,Solo,Vibraphone,vib（會田瑞樹委嘱）,1,"12'00""",,全音楽譜出版社,https://www.zen-on.co.jp/en/publishing/cr/composers/works/detail/1578/,公開可
+W0009,水野修孝,,ヴィブラフォン独奏'2015,2015,Solo,Vibraphone,vib（會田瑞樹委嘱）,1,,,,https://ja.wikipedia.org/wiki/%E6%B0%B4%E9%87%8E%E4%BF%AE%E5%AD%9D,公開可
+W0010,水野修孝,,金属打楽器と電子音楽のための〈響層〉,2015,Solo,"Multi-Percussion, Electronics","金属打楽器, 電子音楽（會田瑞樹委嘱）",1,,,,https://ja.wikipedia.org/wiki/%E6%B0%B4%E9%87%8E%E4%BF%AE%E5%AD%9D,公開可
+W0011,水野修孝,,尺八とヴィブラフォンのための二重奏組曲,2015,Duo (Mixed),"Vibraphone, Shakuhachi","尺八, vib（オーラJ委嘱）",2,,,,https://ja.wikipedia.org/wiki/%E6%B0%B4%E9%87%8E%E4%BF%AE%E5%AD%9D,公開可
+W0012,水野修孝,,ふたりのマリンバ奏者のための3章,2016,Duo (Percussion Only),Marimba,2 Marimbas（會田瑞樹委嘱）,2,,,,https://ja.wikipedia.org/wiki/%E6%B0%B4%E9%87%8E%E4%BF%AE%E5%AD%9D,公開可
+W0013,水野修孝,,マリンバ協奏曲,1980,Concerto,Marimba,Solo Marimba & Orchestra（高橋美智子のために）,,,,,https://ja.wikipedia.org/wiki/%E6%B0%B4%E9%87%8E%E4%BF%AE%E5%AD%9D,公開可
+W0014,水野修孝,,合奏協奏曲,1988,Concerto,Multi-Percussion,打楽器合奏のための協奏曲（打楽器協会委嘱）,,,,,https://ja.wikipedia.org/wiki/%E6%B0%B4%E9%87%8E%E4%BF%AE%E5%AD%9D,公開可
+W0015,水野修孝,,釧路蝦夷太鼓のための太鼓協奏曲「ええいち」,1993,Concerto,"Taiko, Multi-Percussion",太鼓独奏 & 伴奏,,,,,https://ja.wikipedia.org/wiki/%E6%B0%B4%E9%87%8E%E4%BF%AE%E5%AD%9D,公開可
+W0016,水野修孝,,打楽器協奏曲,2014,Concerto,Multi-Percussion,Solo Percussion & Orchestra（會田瑞樹委嘱）,,,,,https://ja.wikipedia.org/wiki/%E6%B0%B4%E9%87%8E%E4%BF%AE%E5%AD%9D,公開可
+W0017,水野修孝,,コントラバスとヴィブラフォンのための二重協奏曲,2019,Concerto,"Vibraphone, Double Bass","Double Bass, Vibraphone & Orchestra（會田瑞樹委嘱）",,,,,https://ja.wikipedia.org/wiki/%E6%B0%B4%E9%87%8E%E4%BF%AE%E5%AD%9D,公開可
+W0018,水野修孝,,室内コンポジション,1958,Ensemble (Mixed),"Multi-Percussion, Flute, Clarinet, Bassoon, Horn, Trombone, Double Bass","fl, cl, fg, hr, tb, cb, perc×5",11,,,,https://ja.wikipedia.org/wiki/%E6%B0%B4%E9%87%8E%E4%BF%AE%E5%AD%9D,公開可
+W0019,水野修孝,Ko for Conductor and 8 Percussionists,鼓 〜指揮者と8人の打楽器奏者による〜,,Ensemble (Percussion Only),Multi-Percussion,"cond, 8 perc",8,,,,https://ml.naxos.jp/composer/199492,公開可
+W0020,武満徹,Rain Tree,雨の樹,1981,Ensemble (Percussion Only),"Marimba, Vibraphone, Crotales","3 perc（2 marimbas, vibraphone, crotales）",3,,1981年「今日の音楽」初演。大江健三郎の小説に着想し、2台のマリンバとヴィブラフォンにアンティーク・シンバルが重なる。,ショット・ミュージック,https://www.schottjapan.com/composer/takemitsu/works/chamber.html,公開可
+W0021,武満徹,Cross Hatch,クロス・ハッチ,1982,Duo (Percussion Only),"Marimba, Vibraphone","marimba, vibraphone",2,,,ショット・ミュージック,https://www.schottjapan.com/composer/takemitsu/works/instrumental_index.html,公開可
+W0022,武満徹,From me flows what you call Time,フロム・ミー・フローズ・ホワット・ユー・コール・タイム,1990,Concerto,Multi-Percussion,5 percussionists & orchestra,,約31分,,ショット・ミュージック,https://marimba.tokyo/articles/toru-takemitsu.html,公開可
+W0023,武満徹,Seasons,四季,1970,Ensemble (Percussion Only),バシェ音響彫刻,4 perc（図形楽譜）,4,,,,https://history-of-music.com/data/toru-takemitsu-works,公開可
+W0024,武満徹,Munari by Munari,ムナーリ・バイ・ムナーリ,,Solo,Multi-Percussion,打楽器奏者ひとりのための図形楽譜,1,,,,https://www.schottjapan.com/composer/takemitsu/works/,公開可
+W0025,武満徹,Stanza I,スタンザ I,1969,Ensemble (Mixed),"Vibraphone, Guitar, Piano, Celesta, Harp, Female Voice","guitar, piano (+ celesta), harp, vibraphone, female voice",5,,,,,公開可
+W0026,武満徹,Gitimalya,ジティマルヤ,1974,Concerto,Marimba,Marimba Solo & Orchestra,,,,Salabert（サラベール）,,公開可
+W0027,武満徹,Rain Spell,雨の呪文,,Ensemble (Mixed),"Vibraphone, Flute, Alto Flute, Clarinet, Harp, Piano","fl（+alt fl）, cl, hp, pf, vib",5,約10分,,ショット・ミュージック（SJ 1011）,https://shop.schottjapan.com/products/sj1011,公開可
+W0028,武満徹,Wavelength,波長（ウェイヴレングス）,,Ensemble (Percussion Only),"Multi-Percussion, Video",2人の打楽器奏者、2人のダンサー、ヴィデオ（未完作）,4,,,ショット・ミュージック,https://www.schottjapan.com/composer/takemitsu/works/electronic_index.html,公開可
+W0029,武満徹,Waves,ウェイブス,1976,Ensemble (Mixed),"Bass Drum, Clarinet, Horn, Trombone",クラリネット独奏、ホルン、2本のトロンボーン、バスドラム,5,,,,,公開可
+W0030,西村朗,HETEROPHONY II Fragment Concertante pour Marimba et 5 exécutants,ヘテロフォニーII マリンバと五奏者のための協奏的断片,,Concerto,"Marimba, Flute, Piccolo, Violin, Double Bass, Piano","mar, picc(2)(=fl), vn, cb, pf",,"12'00""",,全音楽譜出版社,https://www.zen-on.co.jp/publishing/cr/composers/detail/72/works/9445-d/?page=1,公開可
+W0031,西村朗,"MĀTRA, for Solo Marimba, Solo Timpani and Five Percussionists",マートラ 独奏マリンバ、独奏ティンパニと5人の打楽器奏者のための,,Ensemble (Percussion Only),"Marimba, Timpani, Steel Drum, Xylophone, Tubular Bells, Vibraphone, Gongs","timp(marac), mar, perc(5): steel drum(2), xyl(4), tbells, bongo(3), conga(3), vib, chromatic gongs",7,"12'00""",,全音楽譜出版社,https://www.zen-on.co.jp/publishing/cr/composers/detail/72/works/9445-d/?page=1,公開可
+W0032,西村朗,KALA,カーラ 独奏マリンバと6人の打楽器奏者のための,,Ensemble (Percussion Only),"Marimba, Crotales, Steel Drum, Glockenspiel, Vibraphone, Xylophone, Tubular Bells","mar, perc(6): crot, steel drum(2), glock(2), marac, bongo, conga(2), vib(2), xyl(2), tbells, sus.cym(3)",7,"11'00""",,全音楽譜出版社,https://www.zen-on.co.jp/publishing/cr/composers/detail/72/works/9445-d/?page=1,公開可
+W0033,西村朗,"EKTĀL, for Three Marimba Players and Two Percussionists",エクタール 3人のマリンバ奏者と2人の打楽器奏者のための,,Ensemble (Percussion Only),"Marimba, Multi-Percussion","mar(3), perc(2): bongo(4), conga(4)",5,"8'00""",,全音楽譜出版社,https://www.zen-on.co.jp/publishing/cr/composers/detail/72/works/9445-d/?page=1,公開可
+W0034,西村朗,"KECAK, for Six Percussionists",ケチャ 6人の打楽器奏者のための,1979,Ensemble (Percussion Only),"Multi-Percussion, Timpani, Tubular Bells, Tam-Tam","perc(6): bongo(4), conga(4), marac(4), clavs(4), tbells, tam-t(3), slgh-bells, timp(6), sus.cym(2), sizzle cym",6,"11'00""",,全音楽譜出版社,https://www.zen-on.co.jp/publishing/cr/composers/works/detail/309/,公開可
+W0035,西村朗,CONCERTO FOR TIMPANIST and FIVE PERCUSSIONISTS,ティンパニ協奏曲,1988,Concerto,"Timpani, Multi-Percussion",Solo Timpani & 5 Percussionists（個別ページ直リンク未照合）,,,,,,公開可
+W0036,西村朗,"TĀLA, for Six Percussionists",ターラ 6人の打楽器奏者のための,1982,Ensemble (Percussion Only),"Multi-Percussion, Steel Drum, Xylophone, Marimba, Vibraphone, Timpani, Gongs","perc(6): steel drum(2), xyl(2), mar(2), vib, bongo(3), conga(3), sus.cym(3), tam-t(3), tbells(2), chromatic gongs, sizzle cym, timp(4), marac, tree chime, tgl(3)",6,"12'00""",,全音楽譜出版社,https://www.zen-on.co.jp/en/publishing/cr/composers/detail/72/works/?page=1,公開可
+W0037,西村朗,PADMA IN MEDITATION,瞑想のパドマ,1988,Ensemble (Percussion Only),Multi-Percussion,パーカッション・グループ72録音作品（出版社カタログURL未照合）,6,,,,,公開可
+W0038,西村朗,LEGONG,レゴン,1988,Ensemble (Percussion Only),Multi-Percussion,パーカッション・グループ72録音作品（出版社カタログURL未照合）,6,,,,,公開可
+W0039,西村朗,Airscope III for Marimba and Timpani,（未確認）,,Duo (Percussion Only),"Marimba, Timpani","Marimba, Timpani（阿部圭子委嘱・初演リスト言及／公式カタログURL未照合）",2,,,,,公開可
+W0040,西村朗,,愛の三つの断片 独奏マリンバのための,,Solo,Marimba,mar,1,"17'00""","仏教用語の「愛（Piya）」の分類から3つ（1. Rati, 2. Kama, 3. Tanha）を選んだ作品",全音楽譜出版社,https://shop.zen-on.co.jp/item/detail/550247/,公開可
+W0041,西村朗,,覡 十七絃と打楽器のための,1992,Duo (Mixed),"Multi-Percussion, Jushichigen",十七絃と打楽器（菊地悌子委嘱）,2,約14分,,,,公開可
+W0042,西村朗,,ヤントラ 打楽器合奏のための,,Ensemble (Percussion Only),Multi-Percussion,打楽器合奏（パーカッション・グループ72委嘱）,6,約15分,,全音楽譜出版社,,公開可
+W0043,西村朗,,ウォーター・ヴォイス マリンバとピアノのための,,Duo (Mixed),"Marimba, Piano","Marimba, Piano（岩城宏之打楽器リサイタル委嘱）",2,,,全音楽譜出版社,,公開可
+W0044,西村朗,,星辰神楽,1992,Ensemble (Percussion Only),Multi-Percussion,perc(8)（全音カタログPDF掲載）,8,約25分,,全音楽譜出版社,,公開可
+W0045,西村朗,,ペンタ,,Ensemble (Percussion Only),Multi-Percussion,5人の打楽器奏者のための（Wikipedia言及）,5,,,,,公開可
+W0046,西村朗,,キトラ,,Ensemble (Percussion Only),Marimba,8台のマリンバのための（Wikipedia言及）,8,,,,,公開可
+W0047,西村朗,,太陽の声,,Other,Multi-Percussion,打楽器関連作品群として言及（編成・個別URL要確認）,,,,,,公開可
+W0048,西村朗,,月の鏡,,Duo (Mixed),"Multi-Percussion, Flute",横笛と打楽器（Wikipedia言及）,2,,,,,公開可
+W0049,西村朗,,神籬,,Ensemble (Percussion Only),"Marimba, Multi-Percussion",マリンバと打楽器のための（Wikipedia言及）,,,,,,公開可
+W0050,西村朗,,ナタラージャへの前奏曲,,Other,Multi-Percussion,打楽器関連作品群として言及（編成・個別URL要確認）,,,,,,公開可
+W0051,西村朗,,繭,,Ensemble (Mixed),"Marimba, Violin, Viola, Cello",マリンバと弦楽四重奏のための（Wikipedia言及）,5,,,,,公開可
+W0052,西村朗,,時の陽炎,,Ensemble (Mixed),"Multi-Percussion, Shakuhachi, Koto",尺八、箏群と打楽器のための（Wikipedia言及）,,,,,,公開可
+W0053,西村朗,,キールティムカ,,Duo (Mixed),"Marimba, Euphonium",ユーフォニアムとマリンバのための（Wikipedia言及）,2,,,,,公開可
+W0054,西村朗,,デュオローグ,,Duo (Mixed),"Timpani, Piano",ティンパニとピアノのための（Wikipedia言及）,2,,,,,公開可
+W0055,西村朗,,男声合唱と打楽器のための「かつて信仰は地上にあった」,2000,Choral,"Multi-Percussion, Male Choir",男声合唱と打楽器（Wikipedia言及）,,,,,,公開可
+W0056,西村朗,,バガヴァッド・ギーター,,Ensemble (Mixed),"Multi-Percussion, Vocal",二人の歌手と打楽器アンサンブルのための（Wikipedia言及）,,,,,,公開可
+W0057,西村朗,,タパス,,Concerto,"Bassoon, Multi-Percussion, Strings",ファゴット、打楽器と弦楽のための協奏曲（Wikipedia言及）,,,,,,公開可
+W0058,三善晃,"RIN-SAI, for Marimba and Six Percussionists",輪彩 マリンバと6人の打楽器奏者のための,1987,Ensemble (Percussion Only),"Marimba, Multi-Percussion","mar, perc(6)",7,"10'00""",,全音楽譜出版社,https://www.zen-on.co.jp/publishing/cr/composers/works/detail/662/,公開可
+W0059,三善晃,TOMBEAU D'ARC EN CIEL,虹の墓 フルート、クラリネット、マリンバ、パーカッションとコントラバスのための,2001,Ensemble (Mixed),"Marimba, Multi-Percussion, Flute, Clarinet, Double Bass","fl, cl, mar, perc, cb",5,"14'00""",,全音楽譜出版社,https://www.zen-on.co.jp/publishing/cr/composers/works/detail/658/,公開可
+W0060,三善晃,"Suite for Marimba ""Conversation""",組曲「会話」,1962,Solo,Marimba,mar（全5曲：やさしいお話 ほか。『現代日本マリンバ曲集 2』収録）,1,約11分,1962年東京初演。三善晃最初のマリンバ独奏組曲,音楽之友社,https://www.ongakunotomo.co.jp/catalog/detail.php?id=494002,公開可
+W0061,三善晃,Torse III,トルスⅢ（トルス III）,,Solo,Marimba,mar（全4楽章。『現代日本マリンバ曲集 1』収録）,1,約7分,安倍圭子の演奏に触発された日本現代マリンバの代表作,音楽之友社,https://www.ongakunotomo.co.jp/catalog/detail.php?id=494001,公開可
+W0062,三善晃,"RIPPLE, for Marimba Solo",リップル 独奏マリンバのための,1999,Solo,Marimba,mar（4-1/3オクターヴ）,1,"7'30""",第2回世界マリンバコンクール2次予選課題曲として委嘱,全音楽譜出版社,https://www.zen-on.co.jp/en/publishing/cr/composers/works/detail/664/,公開可
+W0063,三善晃,"5 ESQUISSES, pour euphonium et marimba",5つのエスキース（五つの素描）,1990,Duo (Mixed),"Marimba, Euphonium","euph, mar（日本ユーフォニアム・テューバ協会委嘱）",2,"5'30""",,全音楽譜出版社,https://www.zen-on.co.jp/en/publishing/cr/composers/works/detail/641/,公開可
+W0064,三善晃,,混声六部合唱，尺八，打楽器，十七絃のための「変化嘆詠」（一休諸国物語図絵より）,1975,Choral,"Multi-Percussion, Shakuhachi, Jushichigen, Mixed Choir",SMATBB+尺八+十七絃+Perc.,,,1975年東京混声合唱団委嘱・田中信昭指揮初演,全音楽譜出版社,https://shop.zen-on.co.jp/item/detail/718754/,公開可
+W0065,三善晃,"AGON, for Percussion Ensemble",阿含 12人の打楽器奏者のための,,Ensemble (Percussion Only),Multi-Percussion,perc(12)（全音カタログ掲載／再照合・直リンク未確認）,12,"2'00""",,全音楽譜出版社,,公開可
+W0066,三善晃,"TORSE V, for Three Marimbas",トルス V 3台のマリンバのための,,Ensemble (Percussion Only),"Marimba, Vibraphone",3台のマリンバ表記（vib併記の要確認／連作《トルス》）,3,,,全音楽譜出版社,,公開可
+W0068,三善晃,,コントラバスと打楽器のための「リタニア」,,Duo (Mixed),"Double Bass, Multi-Percussion",田中雅彦委嘱作（作曲年・演奏時間・個別URL未確認）,2,,,全音楽譜出版社,,公開可
+W0069,三善晃,"ETUDE CONCERTANTE, for Two Marimbas",（未確認）,,Duo (Percussion Only),Marimba,2台のマリンバのための作品（詳細編成・作曲年・URL要確認）,2,,,全音楽譜出版社,,公開可
+W0070,三善晃,"INVOCATION, for Bass, Marimba, Flute and Percussion",（未確認）,,Ensemble (Mixed),"Marimba, Multi-Percussion, Bass, Flute","《Pray for Bass, Marimba, Flute and Percussion》と同一作・改題の可能性あり（重複統合要判定）",4,,,全音楽譜出版社,,公開可
+W0071,三善晃,"6 PRÉLUDES-ÉTUDES, for Marimba with 2 mallets",六つの練習前奏曲 2本マレットのマリンバのための,,Solo,Marimba,mar（2本マレット指定／個別URL・版情報要確認）,1,"10'00""",,全音楽譜出版社,,公開可
+W0072,三善晃,Concerto pour Marimba et Ensemble a cordes,マリンバと弦楽合奏のための協奏曲,,Concerto,"Marimba, Strings",同一作・改訂版の可能性あり（カタログURL要照合）,,,,,,公開可
+W0073,三善晃,"Concerto for Marimba and Vibraphone, Op. 278",（未確認）,,Concerto,"Marimba, Vibraphone",配信／ディスコグラフィ言及あり（一次カタログでの実在性・作品番号要検証）,,,,,,公開可
+W0074,三善晃,Nocturne for 5 Players,（未確認）,,Ensemble (Mixed),Multi-Percussion,打楽器比重・編成詳細・URL要確認（安倍圭子初演リスト言及）,,,,,,公開可
+W0075,三善晃,,ヤマガラ日記（童声合唱とサヌカイト、マリンバのための）,1991,Choral,"Marimba, Sanukite, Children's Choir",合唱＋サヌカイト・マリンバ（混合比重要確認・URL未照合）,,,,,,公開可
+W0076,三善晃,,ふじさん は ふじさん（童声合唱と太鼓のための）,1994,Choral,"Taiko, Children's Choir",合唱＋太鼓（採用基準・URL要確認）,,,,,,公開可
+W0077,三善晃,,かみさまへのてがみ（童声合唱とマリンバのための）,1985,Choral,"Marimba, Children's Choir",合唱＋マリンバ（採用基準・URL要確認）,,,,,,公開可
+W0079,三善晃,,メッサージュ・ソノール,,Ensemble (Mixed),"Marimba, Multi-Percussion, Flute, Clarinet, Double Bass","fl, cl, cb, mar, perc（個別URL・編成詳細要確認）",5,,,全音楽譜出版社,,公開可
+W0080,ヤニス・クセナキス,Psappha,プサッファ,1975,Solo,Multi-Percussion,perc(1)（5群構成・シルヴィオ・グァルダ献呈）,1,約12',1976年ロンドン初演,Salabert,https://www.percussionsdestrasbourg.com/en/spectacle/psappha-rebonds-okho-iannis-xenakis/,公開可
+W0081,ヤニス・クセナキス,Rebonds (A & B),ルボン A・B,1988,Solo,Multi-Percussion,perc(1)（A・Bの演奏順任意／単曲・連作）,1,約13'（7'+6'）,1988年ローマ初演,Salabert,https://www.percussionsdestrasbourg.com/en/spectacle/psappha-rebonds-okho-iannis-xenakis/,公開可
+W0082,ヤニス・クセナキス,Okho,オコ,1989,Ensemble (Percussion Only),"Djembe, Bass Drum",perc(3)（ジャンベ3・バスドラム等）,3,約12',フランス革命200年委嘱・Trio Le Cercle初演,Salabert,https://www.percussionsdestrasbourg.com/en/spectacle/psappha-rebonds-okho-iannis-xenakis/,公開可
+W0083,ヤニス・クセナキス,Persephassa,ペルセファッサ,1969,Ensemble (Percussion Only),Multi-Percussion,perc(6)（空間配置）,6,約29',1969年シラーズ／ペルセポリス音楽祭初演,,https://www.percussionsdestrasbourg.com/en/spectacle/persephassa-kore/,公開可
+W0084,ヤニス・クセナキス,Pléïades,プレイアデス,,Ensemble (Percussion Only),"Sixxen, Vibraphone, Marimba, Xylophone, Timpani, Multi-Percussion",perc(6)（Sixxen・鍵盤打楽器含む）,6,約43',ストラスブール打楽器群委嘱・録音多数,,https://www.percussionsdestrasbourg.com/en/spectacle/persephassa-kore/,公開可
+W0085,ヤニス・クセナキス,Dmaathen,ドマーテン,1976,Duo (Mixed),"Multi-Percussion, Oboe","ob, perc",2,,オーボエと打楽器の二重奏,,https://en.wikipedia.org/wiki/List_of_compositions_by_Iannis_Xenakis,公開可
+W0086,ヤニス・クセナキス,Komboï,コンボワ,1981,Duo (Mixed),"Multi-Percussion, Harpsichord","hpd(amp), perc",2,,増幅チェンバロと打楽器,,https://en.wikipedia.org/wiki/List_of_compositions_by_Iannis_Xenakis,公開可
+W0087,ヤニス・クセナキス,Oophaa,ウーファ,1989,Duo (Mixed),"Multi-Percussion, Harpsichord","hpd, perc",2,,チェンバロと打楽器,,https://en.wikipedia.org/wiki/List_of_compositions_by_Iannis_Xenakis,公開可
+W0088,ヤニス・クセナキス,Kraanerg,クラーネルグ,1969,Ensemble (Mixed),"Multi-Percussion, Chamber Orchestra, Tape",chamber orch + 4ch tape（編成内打楽器比重要確認）,,,テープ併用作品,,https://en.wikipedia.org/wiki/Kraanerg,公開可
+W0089,ヤニス・クセナキス,Aïs,アイス,1980,Concerto,"Multi-Percussion, Baritone, Orchestra","bar(amp), perc solo, orch",,,打楽器独奏・バリトン・管弦楽,,https://en.wikipedia.org/wiki/List_of_compositions_by_Iannis_Xenakis,公開可
+W0090,ヤニス・クセナキス,O-Mega,オメガ,1997,Concerto,"Multi-Percussion, Chamber Orchestra","perc solo, chamber orch",,,打楽器独奏と室内管弦楽,,https://en.wikipedia.org/wiki/List_of_compositions_by_Iannis_Xenakis,公開可
+W0091,ヤニス・クセナキス,Atrées,（未確認）,1962,Ensemble (Mixed),"Multi-Percussion, Flute, Clarinet, Bass Clarinet, Horn, Trumpet, Trombone, Violin, Cello","fl, cl, bcl, hn, tpt, tbn, perc(2), vn, vc（出版社カタログ個別URL未照合）",9,,,,,公開可
+W0092,ヤニス・クセナキス,Khal Perr,（未確認）,1983,Ensemble (Mixed),"Multi-Percussion, Brass Quintet",金管五重奏と打楽器2（個別URL未照合）,7,,,,,公開可
+W0093,ヤニス・クセナキス,Kassandra,（未確認）,1987,Ensemble (Mixed),"Multi-Percussion, Baritone, Psalterion",バリトン／プサルテリオンと打楽器（《Oresteïa》追加楽章・個別URL未照合）,2,,,,,公開可
+W0094,ヤニス・クセナキス,Palimpsest,（未確認）,1979,Ensemble (Mixed),"Multi-Percussion, Piano, Strings",室内編成＋打楽器・ピアノ・弦五重奏（打楽器の重要度・個別URL要確認）,,,,,調査中,公開可
+W0095,ヤニス・クセナキス,Thalleïn,（未確認）,1984,Ensemble (Mixed),"Multi-Percussion, Piano, Strings",室内編成＋打楽器・ピアノ・弦五重奏（打楽器の重要度・個別URL要確認）,,,,,調査中,公開可
+W0096,ヤニス・クセナキス,Chant des Soleils,（未確認）,1983,Choral,"Multi-Percussion, Choir, Brass",合唱・金管・打楽器（採用基準・URL要確認）,,,,,調査中,公開可
+W0097,ヤニス・クセナキス,Idmen A / Idmen B,（未確認）,1985,Choral,"Multi-Percussion, Choir, Brass",合唱・金管・打楽器（採用基準・URL要確認）,,,,,調査中,公開可
+W0098,カールハインツ・シュトックハウゼン,Zyklus (Nr. 9),ツィクルス,1959,Solo,Multi-Percussion,perc(1)（円形配置・両面譜／任意開始点）,1,約12–15',独奏打楽器の金字塔,Universal Edition / Stockhausen-Verlag,,公開可
+W0099,カールハインツ・シュトックハウゼン,Kontakte (Nr. 12),コンタクテ,,Duo (Mixed),"Piano, Multi-Percussion, Tape","pf, perc, 4-track tape（電子音版あり）",2,約35',ピアノ・打楽器・テープの空間相互作用,Stockhausen-Verlag / UE,,公開可
+W0100,カールハインツ・シュトックハウゼン,Mikrophonie I (Nr. 15),ミクロフォニー I,1964,Ensemble (Mixed),"Multi-Percussion, Live Electronics","tam-tam(1), 2 mics, 2 filters/controllers（6名）",6,約25–30',タムタムの音響をマイクとフィルターで変調,Universal Edition / Stockhausen-Verlag,,公開可
+W0101,カールハインツ・シュトックハウゼン,Musik im Bauch (Nr. 41),腹の中の音楽,1975,Ensemble (Percussion Only),"Music Box, Multi-Percussion",perc(6) + オルゴール群（《Tierkreis》関連）,6,約25–30',打楽器奏者によるオルゴール・打楽器アンサンブル,Stockhausen-Verlag,,公開可
+W0102,カールハインツ・シュトックハウゼン,Kathinkas Gesang als Luzifers Requiem (Nr. 47½),カティンカの歌（《土曜日》より）,,Ensemble (Mixed),"Flute, Multi-Percussion","fl, perc(6)（電子音／舞台演出あり）",7,約30',フルート独奏と6人の打楽器奏者による作品,Stockhausen-Verlag,,公開可
+W0108,カールハインツ・シュトックハウゼン,Tierkreis (Nr. 41½),黄道十二宮,,Other,Open Instrumentation ,旋律楽器＋打楽器／室内楽編曲版の扱い・URL要確認,,,,Stockhausen-Verlag,,公開可
+W0109,カールハインツ・シュトックハウゼン,Plus-Minus (Nr. 14),プラス・マイナス,,Other,Open Instrumentation,プロセス／図形・テキスト譜（打楽器指定での実現例・登録可否要確認）,,,,,,公開可
+W0110,カールハインツ・シュトックハウゼン,Solo (Nr. 19),ソロ,,Solo,Open Instrumentation,プロセス／図形・テキスト譜（打楽器指定での実現例・登録可否要確認）,1,,,,,公開可
+W0111,カールハインツ・シュトックハウゼン,Spiral (Nr. 27),スピラル,,Solo,Open Instrumentation,プロセス／図形・テキスト譜（打楽器指定での実現例・登録可否要確認）,1,,,,,公開可
+W0112,ヘルムート・ラッヘンマン,Intérieur I,インテリオール I,,Solo,Multi-Percussion,perc(1)（独奏打楽器）,1,約14',初期の独奏打楽器重要作（出版社未記載の記録あり）,（未確認）,https://ressources.ircam.fr/en/composer/helmut-lachenmann/worksbykind,公開可
+W0113,ヘルムート・ラッヘンマン,Trio fluido,トリオ・フルイド,1966,Ensemble (Mixed),"Multi-Percussion, Clarinet, Viola","cl, va, perc（フリッツ・ビュヒトガー等献呈）",3,,クラリネット・ヴィオラ・打楽器の三重奏,Breitkopf & Härtel,https://www.breitkopf.com/assets/haendler/samples/9790004188880.pdf,公開可
+W0114,ヘルムート・ラッヘンマン,Air,エール,,Concerto,"Multi-Percussion, Orchestra","perc solo, large orch（EMO版 2015 あり）",,,大管弦楽／アンサンブルと打楽器独奏の協奏的作品,Breitkopf & Härtel,https://www.breitkopf.com/work/3852/air,公開可
+W0115,ヘルムート・ラッヘンマン,Air – EMO-Fassung,（未確認）,2015,Concerto,"Multi-Percussion, Orchestra",アンサンブル近代管弦楽団版（Ensemble (Mixed) / Concerto 区分・個別作品ページ照合要）,,,,Breitkopf & Härtel,,公開可
+W0117,ヘルムート・ラッヘンマン,Mouvement (-vor der Erstarrung),（未確認）,,Ensemble (Mixed),Multi-Percussion,配信・演奏記録で確認済だが、打楽器の編成比重・独立性および一次カタログURLの照合が残存,,,,,,公開可
+W0120,モートン・フェルドマン,The King of Denmark,デンマークの王,1964,Solo,Multi-Percussion,perc(1)（マレット不使用・指／手／腕中心の図形譜）,1,約6',マックス・ノイハウス初演の独奏打楽器代表作,Edition Peters,https://www.brain-shop.net/shop/g/gEP6963/,公開可
+W0121,モートン・フェルドマン,Bass Clarinet and Percussion,バスクラリネットと打楽器,1981,Duo (Mixed),"Bass Clarinet, Cymbals, Gongs, Timpani, Marimba, Xylophone, Vibraphone","bcl, perc(2)",3,,バスクラリネットと2人の打楽器奏者,Universal Edition,https://www.universaledition.com/en/composer/cbc908ef14454c103df35377ff02c8f3/pdf,公開可
+W0122,モートン・フェルドマン,Why Patterns?,なぜパターンか？,1978,Ensemble (Mixed),"Glockenspiel, Vibraphone, Flute, Piano, Celesta","fl, glock/vib, pf/cel",3,,バッファロー大学の奏者群を念頭に書かれた室内楽,,https://www.youtube.com/watch?v=Di6hPZCHY28,公開可
+W0123,モートン・フェルドマン,Crippled Symmetry,不自由な対称性,1983,Ensemble (Mixed),"Multi-Percussion, Flute, Piano","fl, perc, pf",3,,フルート・打楽器・ピアノによる後期長大作,Universal Edition,https://www.sheetmusicplus.com/en/category/composers/m/morton-feldman/,公開可
+W0124,モートン・フェルドマン,For Philip Guston,フィリップ・ガストンのために,1984,Ensemble (Mixed),"Multi-Percussion, Flute, Piano","fl, perc, pf",3,約4時間超,画家フィリップ・ガストンに捧げられた大作,,https://kairos-music.com/products/recording/0022500kai,公開可
+W0125,モートン・フェルドマン,Between Categories,カテゴリーの間で,1969,Ensemble (Mixed),"Chimes, Piano, Violin, Cello","pf(2), chimes(2), vn(2), vc(2)",8,,2台のピアノ・2組のチャイム・弦楽編成,Edition Peters,https://en.wikipedia.org/wiki/List_of_compositions_by_Morton_Feldman,公開可
+W0126,モートン・フェルドマン,The Viola in My Life 1,わが人生のヴィオラ 1,1970,Ensemble (Mixed),"Multi-Percussion, Viola, Flute, Piano, Violin, Cello","va, fl, perc, pf, vn, vc",6,,ヴィオラ独奏を含む室内楽編成,,https://en.wikipedia.org/wiki/List_of_compositions_by_Morton_Feldman,公開可
+W0127,モートン・フェルドマン,Intervals,インターヴァルズ,1961,Ensemble (Mixed),"Vibraphone, Multi-Percussion, Bass-Baritone, Trombone, Cello","bar, tbn, perc, vib, vc",5,,声楽・金管・打楽器・ヴィブラフォン・チェロ,,https://en.wikipedia.org/wiki/List_of_compositions_by_Morton_Feldman,公開可
+W0128,モートン・フェルドマン,Merce,（未確認）,1963,Duo (Mixed),"Multi-Percussion, Piano, Celesta",打楽器とピアノまたはチェレスタ（出版社・個別URL未照合）,2,,,,,公開可
+W0129,モートン・フェルドマン,[Composition] (for percussion and celesta),（未確認）,1963,Duo (Mixed),"Multi-Percussion, Celesta",打楽器とチェレスタ（題名表記・URL要確認）,2,,,,,公開可
+W0130,モートン・フェルドマン,De Kooning,（未確認）,1963,Ensemble (Mixed),"Multi-Percussion, Horn, Piano, Violin, Cello",ホルン、打楽器、ピアノ、ヴァイオリン、チェロ（個別URL未照合）,5,,,,,公開可
+W0131,モートン・フェルドマン,Four Instruments,（未確認）,1965,Ensemble (Mixed),"Chimes, Piano, Violin, Cello",チャイム、ピアノ、ヴァイオリン、チェロ（チャイムの扱い要確認・URL未照合）,4,,,,,公開可
+W0132,モートン・フェルドマン,False Relationships and the Extended Ending,（未確認）,1968,Ensemble (Mixed),"Chimes, Trombone, Piano, Violin, Cello",トロンボーン、ピアノ3、チャイム、ヴァイオリン、チェロ（URL未照合）,7,,,,,公開可
+W0133,モートン・フェルドマン,Samoa,（未確認）,1968,Ensemble (Mixed),"Vibraphone, Flute, Horn, Trumpet, Trombone, Harp, Piano, Cello",フルート、ホルン、トランペット、トロンボーン、ハープ、ヴィブラフォン、ピアノ、チェロ（URL未照合）,8,,,,,公開可
+W0134,モートン・フェルドマン,Durations 5,（未確認）,1961,Ensemble (Mixed),"Vibraphone, Horn, Harp, Piano, Celesta, Violin, Cello",ホルン、ヴィブラフォン、ハープ、ピアノまたはチェレスタ、ヴァイオリン、チェロ（連作《Durations》内の打楽器含有確認要）,6,,,,,公開可
+W0135,モートン・フェルドマン,Followe Thy Faire Sunne,（未確認）,1962,Choral,"Tubular Bells, Chimes, Voice",声楽・合唱＋チューブラーベル／チャイム編成（採用基準・URL要確認）,,,,,,公開可
+W0136,モートン・フェルドマン,For Franz Kline,（未確認）,1962,Choral,"Tubular Bells, Chimes, Voice",声楽・合唱＋チューブラーベル／チャイム編成（採用基準・URL要確認）,,,,,,公開可
+W0137,モートン・フェルドマン,The O'Hara Songs,（未確認）,1962,Choral,"Tubular Bells, Chimes, Voice",声楽・合唱＋チューブラーベル／チャイム編成（採用基準・URL要確認）,,,,,,公開可
+W0138,モートン・フェルドマン,Chorus and Instruments II,（未確認）,1967,Choral,"Tubular Bells, Chimes, Choir",声楽・合唱＋チューブラーベル／チャイム編成（採用基準・URL要確認）,,,,,,公開可
+W0139,ジョン・ケージ,Quartet,打楽器四重奏曲,1935,Ensemble (Percussion Only),Open Instrumentation,perc(4)（楽器指定なし・4楽章構成）,4,約20',シェーンベルク師事期の初期打楽器作品（EP 6790）,Henmar Press / Edition Peters,https://www.wisemusicclassical.com/work/69210/Quartet-for-percussion--John-Cage/,公開可
+W0140,ジョン・ケージ,First Construction (in Metal),第1コンストラクション（金属打楽器のための）,1939,Ensemble (Percussion Only),"Multi-Percussion, Piano",perc(6) + assistant（金属打楽器・ピアノ等）,6,約10',金属音を中心に据えた打楽器アンサンブル代表作,Edition Peters / Henmar Press,https://www.percussionsdestrasbourg.com/en/soixante-ans/cage-john-first-construction-in-metal-2/,公開可
+W0141,ジョン・ケージ,Second Construction,第2コンストラクション,1940,Ensemble (Percussion Only),"Multi-Percussion, Piano",perc(4),4,,コンストラクション連作第2作,Henmar Press,https://www.discogs.com/release/11382366-John-Cage-Quatuor-H%C3%AAlios-Works-For-Percussion,公開可
+W0142,ジョン・ケージ,Third Construction,第3コンストラクション,1941,Ensemble (Percussion Only),Multi-Percussion,perc(4),4,,コンストラクション連作第3作,Henmar Press,https://www.discogs.com/release/11382366-John-Cage-Quatuor-H%C3%AAlios-Works-For-Percussion,公開可
+W0143,ジョン・ケージ,Imaginary Landscape No. 1,イマジナリー・ランドスケープ No. 1,1939,Ensemble (Mixed),"Cymbal, Piano, Turntable",ターンテーブル2・周波数録音・消音ピアノ・シンバル,4,"約6'52""",放送／録音向けの先駆的複合編成,Henmar Press,https://moderecords.com/catalog/229_cagecd/,公開可
+W0144,ジョン・ケージ,Imaginary Landscape No. 2 (March No. 1),イマジナリー・ランドスケープ No. 2,1942,Ensemble (Percussion Only),Multi-Percussion,perc(5)（初期題 Fourth Construction の説あり）,5,"約6'49""",打楽器五重奏,Henmar Press,https://moderecords.com/catalog/229_cagecd/,公開可
+W0145,ジョン・ケージ,Imaginary Landscape No. 3,イマジナリー・ランドスケープ No. 3,1942,Ensemble (Percussion Only),Multi-Percussion,perc(6),6,"約4'06""",打楽器六重奏,Henmar Press,https://moderecords.com/catalog/229_cagecd/,公開可
+W0146,ジョン・ケージ,Living Room Music,リビング・ルーム・ミュージック,1940,Ensemble (Mixed),Speech Quartet,打楽器・朗読四重奏（器楽独奏併用可・EP 6786）,4,,日常環境と打楽器を組み合わせた室内楽,Edition Peters,https://searchworks.stanford.edu/view/3922880,公開可
+W0147,ジョン・ケージ,Credo in Us,クレド・イン・アス,1942,Ensemble (Mixed),"Multi-Percussion, Piano, Radio, Phonograph",打楽器・ピアノ・ラジオ／蓄音機（4奏者）,4,約13–15',版違いあり（Mode 229 収録）,Henmar Press,https://moderecords.com/catalog/229_cagecd/,公開可
+W0148,ジョン・ケージ,Amores,アモレス,1943,Ensemble (Mixed),"Multi-Percussion, Prepared Piano",プリペアド・ピアノ・打楽器,4,,《Trio》第3楽章「Waltz」等を内包,Henmar Press,https://www.discogs.com/release/11382366-John-Cage-Quatuor-H%C3%AAlios-Works-For-Percussion,公開可
+W0149,ジョン・ケージ,Branches,ブランチェス,1976,Ensemble (Percussion Only),"Amplified Plant Materials, Multi-Percussion",増幅された植物素材による打楽器（人数任意）,,約30'（可変）,《Child of Tree》の変奏的展開,Henmar Press,https://www.wisemusicclassical.com/work/69457/Branches--John-Cage/,公開可
+W0150,ジョン・ケージ,One4,ワン・フォー,1990,Solo,Multi-Percussion,ナンバー・ピース（タイム・ブラケット記譜・マイケル・プリエーゼ委嘱／初演・URL要照合）,1,,独奏打楽器のためのナンバー・ピース,Edition Peters / Henmar Press,,公開可
+W0151,ジョン・ケージ,Trio,トリオ,1936,Ensemble (Percussion Only),Multi-Percussion,perc(3)（第3楽章が《Amores》へ組込／URL要確認）,3,,,Henmar Press,,公開可
+W0152,ジョン・ケージ,Double Music,ダブル・ミュージック,1941,Ensemble (Percussion Only),Multi-Percussion,perc(4)（Cage & Lou Harrison 共作・登録ルール要確認）,4,,,Henmar Press,,公開可
+W0153,ジョン・ケージ,The City Wears a Slouch Hat,（未確認）,1942,Ensemble (Mixed),"Multi-Percussion, Narrator",語り手と6人の打楽器奏者（URL要確認）,7,,,Henmar Press,,公開可
+W0154,ジョン・ケージ,Forever and Sunsmell,（未確認）,1942,Ensemble (Mixed),"Multi-Percussion, Voice",声楽と2人の打楽器奏者（URL要確認）,3,,,Henmar Press,,公開可
+W0155,ジョン・ケージ,"27'10.554"" for a Percussionist",（未確認）,1956,Solo,Multi-Percussion,時間表記の独奏打楽器作品（URL要確認）,1,,,Henmar Press,,公開可
+W0156,ジョン・ケージ,Child of Tree,（未確認）,1976,Solo,Amplified Plant Materials,増幅された植物素材による打楽器独奏（URL要確認）,1,,,Henmar Press,,公開可
+W0157,ジョン・ケージ,Five4,（未確認）,1991,Ensemble (Mixed),"Multi-Percussion, Soprano Saxophone, Alto Saxophone",ソプラノサックス、アルトサックス、3人の打楽器奏者（URL要確認）,5,,,Henmar Press,,公開可
+W0158,ジョン・ケージ,Ten,（未確認）,1991,Ensemble (Mixed),"Multi-Percussion, Flute, Oboe, Clarinet, Trombone, Piano, Strings",フルート、木管・金管・打楽器・ピアノ・弦楽五重奏（打楽器比重要確認）,10,,,Henmar Press,,公開可
+W0159,安倍圭子,Frogs,雨蛙,1958,Solo,Marimba,Marimba Solo（1964年東京初演）,1,,初期代表作（Marimba Productions刊あり）,Studio 4 Productions,https://www.keiko-abe.jp/en/composition-list-en/,公開可
+W0160,安倍圭子,Michi,道,1978,Solo,Marimba,Marimba Solo（1979年米国初演）,1,,独奏マリンバの定番曲（Colla Voce刊あり）,Music for Percussion,https://www.keiko-abe.jp/en/composition-list-en/,公開可
+W0161,安倍圭子,Variations on Japanese Children's Songs,日本のわらべ歌による変奏曲,1982,Solo,Marimba,Marimba Solo（1982年オーストリア初演）,1,,『Works for Marimba』収録,Schott Music,https://www.keiko-abe.jp/en/composition-list-en/,公開可
+W0162,安倍圭子,Dream of the Cherry Blossoms,桜の幻影,1984,Solo,Marimba,Marimba Solo（1984年ドイツ初演）,1,約5',桜の情景を描いた人気作（ZM25100）,Musikverlag Zimmermann,https://www.sheetmusicplus.com/en/category/composers/k/keiko-abe/,公開可
+W0163,安倍圭子,Wind in the Bamboo Grove,竹林,1984,Solo,Marimba,Marimba Solo（1984年米国初演）,1,,『Works for Marimba』収録,Schott Music,https://www.keiko-abe.jp/en/composition-list-en/,公開可
+W0164,安倍圭子,Ancient Vase,古代の壺,1986,Solo,Marimba,Marimba Solo（1986年ドイツ初演）,1,,『Works for Marimba』収録,Schott Music,https://www.keiko-abe.jp/en/composition-list-en/,公開可
+W0165,安倍圭子,Memories of the Seashore,海辺の想い出,1986,Solo,Marimba,Marimba Solo（1986年ポーランド初演）,1,,『Works for Marimba』収録,Schott Music,https://www.keiko-abe.jp/en/composition-list-en/,公開可
+W0166,安倍圭子,Little Windows,小さな窓,1986,Solo,Marimba,Marimba Solo（1986年ポーランド初演）,1,,『Works for Marimba』収録,Schott Music,https://www.keiko-abe.jp/en/composition-list-en/,公開可
+W0167,安倍圭子,Prism ~for Solo Marimba~,プリズム,1986,Solo,Marimba,Marimba Solo（1986年ポーランド初演）,1,,独奏代表作,Xebec,https://www.keiko-abe.jp/en/composition-list-en/,公開可
+W0168,安倍圭子,Memories of the Seashore II ~for Two Marimbas~,海辺の想い出 II,1988,Duo (Percussion Only),Marimba,Marimba(2)（5オクターブ／4.5オクターブ）,2,,『Works for Marimba Duo』収録,Schott Music,https://komakimusic.co.jp/en/products/keiko-abe-works-for-marimba-duo-schott-e,公開可
+W0169,安倍圭子,Wind in the Bamboo Grove II,竹林 II,2003,Duo (Percussion Only),Marimba,Marimba(2)（5オクターブ×2）,2,,『Works for Marimba Duo』収録,Schott Music,https://komakimusic.co.jp/en/products/keiko-abe-works-for-marimba-duo-schott-e,公開可
+W0170,安倍圭子,Conversation in the Forest I,森の会話 I,1988,Ensemble (Percussion Only),"Marimba, Multi-Percussion",Solo Marimba + 3 Percussionists,4,,1988年東京初演（ミシガン大打楽器アンサンブル）,Xebec,https://www.keiko-abe.jp/en/composition-list-en/,公開可
+W0171,安倍圭子,Voice of Matsuri Drums,祭りの太鼓の声,1992,Solo,Marimba,Marimba Solo（1992年スウェーデン初演）,1,,独奏マリンバ作品,Xebec,https://www.keiko-abe.jp/en/composition-list-en/,公開可
+W0172,安倍圭子,Wind Across Mountains ~for Solo Marimba~,山を渡る風,1992,Solo,Marimba,Marimba Solo（4マレット／6マレット版あり）,1,,1992年東京初演,Xebec,https://www.keiko-abe.jp/en/composition-list-en/,公開可
+W0173,安倍圭子,Wind Sketch ~for Solo Marimba~,ウィンド・スケッチ,1993,Solo,Marimba,Marimba Solo（1993年米国初演）,1,,独奏マリンバ作品,Xebec,https://www.keiko-abe.jp/en/composition-list-en/,公開可
+W0174,安倍圭子,Itsuki Fantasy for Six Mallets,五木の子守唄幻想曲（6マレット）,1993,Solo,Marimba,Marimba Solo（6マレット）,1,,1993年米国初演,Xebec,https://www.keiko-abe.jp/en/composition-list-en/,公開可
+W0175,安倍圭子,Tambourin Paraphrase ~for Solo Marimba~,タンブラン・パラフレーズ,1993,Solo,Marimba,Marimba Solo（2台版・アンサンブル版あり）,1,,1993年大阪初演,Xebec,https://www.keiko-abe.jp/en/composition-list-en/,公開可
+W0176,安倍圭子,Tambourin Paraphrase ~for Two Marimbas~,タンブラン・パラフレーズ（2台マリンバ版）,1994,Duo (Percussion Only),Marimba,Marimba(2)（1994年フランス初演）,2,,Pascal Zavaro との初演,Xebec,https://www.keiko-abe.jp/en/composition-list-en/,公開可
+W0177,安倍圭子,Prism Rhapsody ~for Solo Marimba and Wind Ensemble~,プリズム・ラプソディ（吹奏楽版）,1995,Concerto,"Marimba, Wind Ensemble",Solo Marimba + Wind Ensemble,,,1995年浜松初演（管弦楽版・ピアノ伴奏版あり）,Xebec,https://www.keiko-abe.jp/en/composition-list-en/,公開可
+W0178,安倍圭子,Prism Rhapsody ~for Solo Marimba and Orchestra~,プリズム・ラプソディ（管弦楽版）,1996,Concerto,"Marimba, Orchestra",Solo Marimba + Orchestra,,,1996年スウェーデン初演,Xebec,https://www.keiko-abe.jp/en/composition-list-en/,公開可
+W0179,安倍圭子,Conversation in the Forest ~for Two Marimbas~,森の会話（2台マリンバ版）,1997,Duo (Percussion Only),Marimba,Marimba(2),2,,1997年東京初演,Xebec,https://www.keiko-abe.jp/en/composition-list-en/,公開可
+W0180,安倍圭子,Wind Across Mountains ~for Two Marimbas~,山を渡る風（2台マリンバ版）,1997,Duo (Percussion Only),Marimba,Marimba(2),2,,1997年東京初演,Xebec,https://www.keiko-abe.jp/en/composition-list-en/,公開可
+W0181,安倍圭子,Marimba d'Amore,マリンバ・ダモーレ,1998,Solo,Marimba,Marimba Solo（1998年スウェーデン初演）,1,,独奏代表作（SJ051）,Schott Music,https://www.keiko-abe.jp/en/composition-list-en/,公開可
+W0182,安倍圭子,Wind Sketch II ~for Two Marimbas~,ウィンド・スケッチ II,1999,Duo (Percussion Only),Marimba,Marimba(2)（2000年ドイツ初演）,2,,Marta Klimasara との初演,Xebec,https://www.keiko-abe.jp/en/composition-list-en/,公開可
+W0183,安倍圭子,Conversation in the Forest III,森の会話 III,2000,Ensemble (Percussion Only),"Marimba, Multi-Percussion",Two Marimbas + 3 Percussionists,5,,2000年英国初演（RNCM）,Xebec,https://www.keiko-abe.jp/en/composition-list-en/,公開可
+W0184,安倍圭子,"Marimba Concertino ""The WAVE""",マリンバ・コンチェルティーノ「ザ・ウェーブ」,2000,Ensemble (Percussion Only),"Marimba, Multi-Percussion",Solo Marimba + 4 Percussionists,5,,打楽器5重奏（吹奏楽／管弦楽版もあり）,Xebec,https://sheetmusic.jp.yamaha.com/collections/%E6%89%93%E6%A5%BD%E5%99%A8%E3%82%A2%E3%83%B3%E3%82%B5%E3%83%B3%E3%83%96%E3%83%AB,公開可
+W0185,安倍圭子,The WAVE Impressions,ザ・ウェーブ・インプレッションズ,2008,Ensemble (Percussion Only),"Marimba, Multi-Percussion",Solo Marimba + 2 Percussionists（他に管弦楽・ガムラン版あり）,3,,独奏マリンバと打楽器2人,Xebec,https://music-color.jp/column/band/ancon-percussion-ensemble.html,公開可
+W0186,安倍圭子,Sea of Galilee for Six Mallets,六本撥によるガレリア湖,1984,Solo,Marimba,Marimba Solo（6本撥）,1,,1984年アメリカ初演（安倍圭子）,未出版,https://www.keiko-abe.jp/composition-list/,公開可
+W0187,安倍圭子,In Praise of Nature ~for Marimba and Tape~,大地への賛歌 ～マリンバとテープのための～,1990,Solo,"Marimba, Tape","Marimba, Tape",1,,1990年東京初演（安倍圭子）,未出版,https://www.keiko-abe.jp/composition-list/,公開可
+W0188,安倍圭子,Sylvan Stanzas ~Mountain Stanzas~,樹の詩 ～遥かなる山の向こうから～,1990,Solo,Marimba,Marimba Solo,1,,1990年東京初演（安倍圭子）,未出版,https://www.keiko-abe.jp/composition-list/,公開可
+W0189,安倍圭子,From the far side of Earth ~for Marimba and Tape~,地球の向こうから ～マリンバとテープのための～,1990,Solo,"Marimba, Tape","Marimba, Tape",1,,1990年東京初演（安倍圭子）,未出版,https://www.keiko-abe.jp/composition-list/,公開可
+W0190,安倍圭子,Prism ~for Two Marimbas~,プリズム ～2台のマリンバのための～,1992,Duo (Percussion Only),Marimba,Marimba(2),2,,1992年大阪初演（安倍圭子・上田邦子）,未出版,https://www.keiko-abe.jp/composition-list/,公開可
+W0191,安倍圭子,"Conversation in the Forest II ~for Marimba, Oboe and 2 Percussionists~",森の会話 II ～マリンバ、アルトサキソフォン、オーボエと2人の打楽器奏者のための～,1993,Ensemble (Mixed),"Marimba, Alto Saxophone, Oboe, Multi-Percussion","Marimba, Alto Saxophone, Oboe, 2 Percussionists",5,,1993年アメリカ初演（安倍圭子・Michigan Chamber Players）,未出版,https://www.keiko-abe.jp/composition-list/,公開可
+W0192,安倍圭子,Ban-ka,挽歌 ～ソロマリンバのための～,1993,Solo,Marimba,Marimba Solo,1,,1993年アメリカ初演（安倍圭子）,未出版,https://www.keiko-abe.jp/composition-list/,公開可
+W0193,安倍圭子,Wind Sketch III,風紋 III ～ソロマリンバと打楽器奏者のための～,1997,Ensemble (Percussion Only),"Marimba, Multi-Percussion",Solo Marimba + Percussionists,3,,1997年東京初演（安倍圭子・Michael Udow・Anthony Disanza）,未出版,https://www.keiko-abe.jp/composition-list/,公開可
+W0194,安倍圭子,Michi II,道 II,1998,Solo,Marimba,Marimba Solo,1,,1998年アメリカ初演（安倍圭子）,未出版,https://www.keiko-abe.jp/composition-list/,公開可
+W0195,安倍圭子,Ancient Letter,古代からの手紙,2000,Solo,Marimba,Marimba Solo,1,,2000年オランダ初演（安倍圭子）,未出版,https://www.keiko-abe.jp/composition-list/,公開可
+W0196,安倍圭子,Mi-chi III ~for Marimba and Voice~,道 III ～マリンバと声のための～,2005,Duo (Mixed),"Marimba, Voice","Marimba, Voice",2,,2006年ベルギー初演（Ludwig Albert・Katrine Druyts）,未出版,https://www.keiko-abe.jp/composition-list/,公開可
+W0197,安倍圭子,Prism Rhapsody II,プリズムラプソディー II ～2台のマリンバとオーケストラのための～,2001,Concerto,"Marimba, Orchestra",2 Marimbas + Orchestra,,,2001年ドイツ初演（Katarzyna Mycka・Frantz Bach、Rundfunk-Sinfonieorchestrer Sarrbrucken）,ジーベック,https://www.keiko-abe.jp/composition-list/,公開可
+W0198,安倍圭子,Prism Variations,プリズム変奏曲 ～マリンバ・アンサンブルと3人の打楽器奏者のための～,2005,Ensemble (Percussion Only),"Marimba, Multi-Percussion",Marimba Ensemble + 3 Percussionists,,,2005年韓国初演（安倍圭子・マリンバアンサンブル「ドロップス」・アカデミー打楽器合奏団）,ジーベック,https://www.keiko-abe.jp/composition-list/,公開可
+W0199,安倍圭子,Variations on Dowland's Lachrimae Pavana,涙のパバーヌ変奏曲～ソロ・マリンバのための～,2007,Solo,Marimba,Marimba Solo,1,,2007年日本初演（安倍圭子）,ジーベック,https://www.keiko-abe.jp/composition-list/,公開可
+W0200,安倍圭子,Conversation in the Forest IV,森の会話 IV ～マリンバ四重奏～,2010,Ensemble (Percussion Only),Marimba,Marimba Quartet (4 Marimbas),4,,2010年福岡初演（安倍圭子、田代佳代子、田島由理、Christopher Hoefer）,ジーベック レンタル,https://www.keiko-abe.jp/composition-list/,公開可
+W0201,安倍圭子,The Breath of the Tree III,樹木の息吹III ～フルートと2台のマリンバのための～,2013,Ensemble (Mixed),"Marimba, Flute",Flute + 2 Marimbas,3,,"2013年東京初演（Mba: Tchiki Duo, Flut:Jose-Saniel Castellon）",ジーベック レンタル,https://www.keiko-abe.jp/composition-list/,公開可
+W0202,安倍圭子,Songs of the Seashore,「浜辺のうた」モノローグ～ソロ・マリンバのための～,2002,Solo,Marimba,Marimba Solo,1,,2002年韓国初演（安倍圭子）,ジーベック,https://www.keiko-abe.jp/composition-list/,公開可
+W0203,安倍圭子,Kazak Lullaby,「コザックの思い出」～ソロ・マリンバのための～,2002,Solo,Marimba,Marimba Solo,1,,2002年ドイツ初演（Katarzyna Mycka）,ジーベック,https://www.keiko-abe.jp/composition-list/,公開可
+W0204,安倍圭子,Piacer d'amor,「愛のよろこび」モノローグ～ソロ・マリンバのための～,2002,Solo,Marimba,Marimba Solo,1,,2002年オーストリア初演（Bogdan Bacanu）,ジーベック,https://www.keiko-abe.jp/composition-list/,公開可
+W0205,安倍圭子,Alone,独り ～マリンバのための～,2003,Solo,Marimba,Marimba Solo,1,,2003年オーストリア初演（Bogdan Bacanu）,ジーベック,https://www.keiko-abe.jp/composition-list/,公開可
+W0206,安倍圭子,Galilee Impressions,ガレリア・インプレッションズ ～6本撥のための～,2004,Solo,Marimba,Marimba Solo（6本撥）,1,,2004年大阪初演（安倍圭子）,ジーベック,https://www.keiko-abe.jp/composition-list/,公開可
+W0207,安倍圭子,MICHI Paraphrase,道・パラフレーズ～ソロ・マリンバのための～,2009,Solo,Marimba,Marimba Solo,1,,2009年名古屋初演（安倍圭子）,ジーベック,https://www.keiko-abe.jp/composition-list/,公開可
+W0208,安倍圭子,Song of Trees,樹木の詩 ～ソロ・マリンバのための～,,Solo,Marimba,Marimba Solo,1,,,,https://www.keiko-abe.jp/composition-list/,公開可
+W0209,安倍圭子,Song of the Soul,（未確認）,,Other,Marimba,作曲年・URL要照合,,,,,,公開可
+W0210,安倍圭子,Reminiscence,（未確認）,,Other,Marimba,作曲年・URL要照合,,,,,,公開可
+W0211,安倍圭子,,山をわたる風の詩 ～6本撥のための～,1992,Solo,Marimba,Marimba Solo（6本撥）,1,,1992年東京初演（安倍圭子）,未出版,https://www.keiko-abe.jp/composition-list/,公開可
+W0212,安倍圭子,,挽歌 ～4人の奏者のための～,1994,Ensemble (Mixed),"Marimba, Multi-Percussion",4 Players,4,,1994年東京初演（安倍圭子・D.Samuels P.McCandless・G.Cronkhite）,未出版,https://www.keiko-abe.jp/composition-list/,公開可
+W0213,安倍圭子,,挽歌 ～ソロマリンバと打楽器群のための～,1994,Ensemble (Percussion Only),"Marimba, Multi-Percussion",Solo Marimba + Percussion Ensemble,,,1994年東京初演（安倍圭子・Nexus）,未出版,https://www.keiko-abe.jp/composition-list/,公開可
+W0214,安倍圭子,,プリズムラプソディー ピアノリダクション～ソロマリンバとオーケストラまたはウィンド・アンサンブルのための～,1995,Duo (Mixed),"Marimba, Piano",Solo Marimba + Piano Reduction,2,,1995年長野初演（安倍圭子・斎木隆）,ジーベック,https://www.keiko-abe.jp/composition-list/,公開可
+W0215,安倍圭子,,遥かな海 ～マリンバ・アンサンブルのための～,1997,Ensemble (Percussion Only),Marimba,Marimba Ensemble,,,1998年鳥取初演（安倍圭子・Sekar Sakura）,ジーベック/日本ショット,https://www.keiko-abe.jp/composition-list/,公開可
+W0216,安倍圭子,,タンブラン・パラフレーズ ～マリンバ・アンサンブルのための～,1997,Ensemble (Percussion Only),Marimba,Marimba Ensemble,,,1997年東京初演（桐朋マリンバアンサンブル）,ジーベック,https://www.keiko-abe.jp/composition-list/,公開可
+W0217,安倍圭子,,森の会話 ～マリンバ・アンサンブルのための～,1998,Ensemble (Percussion Only),Marimba,Marimba Ensemble,,,1998年大阪初演（桐朋マリンバアンサンブル）,未出版,https://www.keiko-abe.jp/composition-list/,公開可
+W0218,安倍圭子,,森の会話 ～マリンバ・アンサンブル、3人の打楽器奏者とガムラン・ジェゴグのための～,1998,Ensemble (Percussion Only),"Marimba, Multi-Percussion, Gamelan Jegog",Marimba Ensemble + 3 Percussionists + Gamelan Jegog,,,1998年鳥取初演（安倍圭子・Sekar Sakura）,未出版,https://www.keiko-abe.jp/composition-list/,公開可
+W0219,安倍圭子,,風紋 IV ～2台のマリンバと2人の打楽器奏者のための～,2001,Ensemble (Percussion Only),"Marimba, Multi-Percussion",2 Marimbas + 2 Percussionists,4,,2001年アメリカ初演（安倍圭子・Michael Udow・Anthony Disanza Christopher Froh）,未出版,https://www.keiko-abe.jp/composition-list/,公開可
+W0220,安倍圭子,,プリズムラプソディー 2nd Edition ～ソロマリンバとオーケストラのための～,2001,Concerto,"Marimba, Orchestra",Solo Marimba + Orchestra,,,2001年韓国初演（安倍圭子・Seoul Philharmoney Orchestra cond:Mark Ermler）,ジーベック,https://www.keiko-abe.jp/composition-list/,公開可
+W0221,安倍圭子,,プリズムラプソディー 2nd Edition ～ソロマリンバとウィンド・アンサンブルのための～,2001,Concerto,"Marimba, Wind Ensemble",Solo Marimba + Wind Ensemble,,,,ジーベック,https://www.keiko-abe.jp/composition-list/,公開可
+W0222,安倍圭子,,ウェーブ インプレッション～マリンバ・アンサンブルと2人の打楽器奏者のための～,2002,Ensemble (Percussion Only),"Marimba, Multi-Percussion",Marimba Ensemble + 2 Percussionists,,,2002年岐阜初演（安倍圭子・岐阜マリンバ・アンサンブル）,未出版,https://www.keiko-abe.jp/composition-list/,公開可
+W0223,安倍圭子,,プリズムラプソディー II ～2台のマリンバとウィンド・アンサンブルのための～,2003,Concerto,"Marimba, Wind Ensemble",2 Marimbas + Wind Ensemble,,,2003年アメリカ初演（安倍圭子・Mark Ford・North Texas Wind Symphony cond:Eugene Corporon）,ジーベック,https://www.keiko-abe.jp/composition-list/,公開可
+W0224,安倍圭子,,プリズムラプソディー II ピアノリダクション～2台のマリンバとオーケストラまたはウィンド・アンサンブルのための～,2003,Ensemble (Mixed),"Marimba, Piano",2 Marimbas + Piano Reduction,3,,,ジーベック,https://www.keiko-abe.jp/composition-list/,公開可
+W0225,安倍圭子,,わらべ歌 リフレクション ～2台のマリンバと打楽器奏者のための～,2003,Ensemble (Percussion Only),"Marimba, Multi-Percussion",2 Marimbas + Percussionists,,,2003年東京初演（infinity）,未出版,https://www.keiko-abe.jp/composition-list/,公開可
+W0226,安倍圭子,,わらべ歌リフレクション II ～2台のマリンバのための～,2003,Duo (Percussion Only),Marimba,2 Marimbas,2,,2003年ドイツ初演（Katarzyna Mycka・Frantz Bach）,ジーベック,https://www.keiko-abe.jp/composition-list/,公開可
+W0227,安倍圭子,,山をわたる風の詩 ～マリンバ・アンサンブルのための～,2003,Ensemble (Percussion Only),Marimba,Marimba Ensemble,,,2003年東京初演（桐朋マリンバアンサンブル）,ジーベック レンタル,https://www.keiko-abe.jp/composition-list/,公開可
+W0228,安倍圭子,,タンブラン・パラフレーズ III ～2台のマリンバと打楽器奏者のための～,2003,Ensemble (Percussion Only),"Marimba, Multi-Percussion",2 Marimbas + Percussionists,,,2003年浜松初演（安倍圭子・mba:金田温子、perc:小島光）,未出版,https://www.keiko-abe.jp/composition-list/,公開可
+W0229,安倍圭子,,わらべ歌 リフレクション III ～2台のマリンバと2人の打楽器奏者のための～,2004,Ensemble (Percussion Only),"Marimba, Multi-Percussion",2 Marimbas + 2 Percussionists,4,,2004年東京初演（マリンバ・アンサンブル・「カデンディア」）,GP Percussion,https://www.keiko-abe.jp/composition-list/,公開可
+W0230,安倍圭子,,ウェーブ インプレッション～マリンバ・アンサンブルとガムラン・ジェゴグのための～,2004,Ensemble (Percussion Only),"Marimba, Gamelan Jegog",Marimba Ensemble + Gamelan Jegog,,,2004年名古屋初演（安倍圭子・Sekar Sakura）,未出版,https://www.keiko-abe.jp/composition-list/,公開可
+W0231,安倍圭子,,プリズムラプソディー II ～2台のマリンバと6人の打楽器奏者のための～,2004,Ensemble (Percussion Only),"Marimba, Multi-Percussion",2 Marimbas + 6 Percussionists,8,,2004年埼玉初演（安倍圭子・藤井むつ子・冬ムジカアンサンブル）,未出版,https://www.keiko-abe.jp/composition-list/,公開可
+W0232,安倍圭子,,遥かな海 III ～マリンバ、打楽器と声のための～,2005,Ensemble (Mixed),"Marimba, Multi-Percussion, Voice","Marimba, Percussion, Voice",3,,2007年ベルギー初演（Ludwig Albert・Chin Cheng Lin・Katrine Druyts）,未出版,https://www.keiko-abe.jp/composition-list/,公開可
+W0233,安倍圭子,,ウェーブ インプレッションズII～マリンバ・アンサンブルと打楽器奏者のための～,2006,Ensemble (Percussion Only),"Marimba, Multi-Percussion",Marimba Ensemble + Percussionists,,,2006年アメリカ初演（安倍圭子・マリンバ・アンサンブル・ジャパン・UNTパーカッション・アンサンブル）,ジーベック レンタル,https://www.keiko-abe.jp/composition-list/,公開可
+W0234,安倍圭子,,森の会話V～マリンバアンサンブルと打楽器奏者のための～,2007,Ensemble (Percussion Only),"Marimba, Multi-Percussion",Marimba Ensemble + Percussionists,,,2007年ベルギー初演（安倍圭子）,ジーベック レンタル,https://www.keiko-abe.jp/composition-list/,公開可
+W0235,安倍圭子,,木霊～ソロ・マリンバのための～,2007,Solo,Marimba,Marimba Solo,1,,2007年浜松初演（安倍圭子）,未出版,https://www.keiko-abe.jp/composition-list/,公開可
+W0236,安倍圭子,,樹木の息吹 II～2台のマリンバのための～,2008,Duo (Percussion Only),Marimba,2 Marimbas,2,,,,https://www.keiko-abe.jp/composition-list/,公開可
+W0237,安倍圭子,,わらべ歌リフレクションズ II ～2台のマリンバのための～,2010,Duo (Percussion Only),Marimba,2 Marimbas,2,,2010年東京初演（野田愛、浜まゆみ）,ジーベック,https://www.keiko-abe.jp/composition-list/,公開可
+W0238,安倍圭子,,プリズム II ～2台のマリンバのための～,2010,Duo (Percussion Only),Marimba,2 Marimbas,2,,2010年東京初演（野田愛、浜まゆみ）,ジーベック,https://www.keiko-abe.jp/composition-list/,公開可
+W0239,安倍圭子,,プリズム変奏曲 ～マリンバ・アンサンブルとティンパニーと3人の打楽器奏者のための～,2010,Ensemble (Percussion Only),"Marimba, Timpani, Multi-Percussion",Marimba Ensemble + Timpani + 3 Percussionists,,,2010年東京初演（安倍圭子、マリンバ・アンサンブル・ジャパン、フェニックス）,ジーベック レンタル,https://www.keiko-abe.jp/composition-list/,公開可
+W0240,安倍圭子,,"""The WAVE"" 独奏マリンバと吹奏楽のための小協奏曲",2013,Concerto,"Marimba, Wind Ensemble",Solo Marimba + Wind Ensemble,,,2013年東京初演（安倍圭子 陸上自衛隊）,ジーベック レンタル,https://www.keiko-abe.jp/composition-list/,公開可
+W0241,安倍圭子,,マリンバ協奏曲「ザ・ウェーブ インプレッションズ」 独奏マリンバとオーケストラのための「ピアノ リダクション」,2013,Duo (Mixed),"Marimba, Piano",Solo Marimba + Piano Reduction,2,,,ジーベック レンタル,https://www.keiko-abe.jp/composition-list/,公開可
+W0242,安倍圭子,,マリンバ協奏曲「ザ・ウェーブ インプレッションズ」 独奏マリンバとオーケストラのための,2013,Concerto,"Marimba, Orchestra",Solo Marimba + Orchestra,,,"2013年サラエボ初演（David Panzl, Sarajevo Philharmonic Orchestra）",ジーベック レンタル,https://www.keiko-abe.jp/composition-list/,公開可
+W0243,安倍圭子,,マリンバ協奏曲「ザ・ウェーブ インプレッションズ」 2台のマリンバとオーケストラのための,2014,Concerto,"Marimba, Orchestra",2 Marimbas + Orchestra,,,2014年ポーランド初演（安倍圭子 と Mark Ford）,ジーベック レンタル,https://www.keiko-abe.jp/composition-list/,公開可
+W0244,安倍圭子,,「ザ・ウェーブ インプレッションズ」 マリンバと打楽器奏者のための,2014,Ensemble (Percussion Only),"Marimba, Multi-Percussion",Marimba + Percussionists,,,"2014年U.S.A.初演（David Panzl, Jeff Queen）",未出版,https://www.keiko-abe.jp/composition-list/,公開可
+W0245,安倍圭子,,「鯨を称える詩」 テッポ ハウタ・アホ 創作テープによる,2014,Solo,"Marimba, Tape",Marimba + Tape,1,,2014年東京初演（安倍圭子）,未出版,https://www.keiko-abe.jp/composition-list/,公開可
+W0246,安倍圭子,,小協奏曲 「山をわたる風の詩」 独奏マリンバと弦楽合奏のための,2015,Concerto,"Marimba, Strings",Solo Marimba + String Orchestra,,,2015年東京初演（野木青依 桐朋学園弦楽オーケストラ）,ジーベック レンタル,https://www.keiko-abe.jp/composition-list/,公開可
+W0247,安倍圭子,,小協奏曲 「山をわたる風の詩」 独奏マリンバと弦楽合奏のための 「マリンバとピアノ版」,2015,Duo (Mixed),"Marimba, Piano",Solo Marimba + Piano,2,,,ジーベック,https://www.keiko-abe.jp/composition-list/,公開可
+W0248,安倍圭子,,"""The WAVE"" 独奏マリンバと吹奏楽のための小協奏曲",2015,Concerto,"Marimba, Wind Ensemble",Solo Marimba + Wind Ensemble,,,,ジーベック レンタル,https://www.keiko-abe.jp/composition-list/,公開可
+W0249,安倍圭子,,"""The WAVE"" 2台のマリンバと吹奏楽のための小協奏曲",2016,Concerto,"Marimba, Wind Ensemble",2 Marimbas + Wind Ensemble,,,2016年韓国初演,ジーベック レンタル,https://www.keiko-abe.jp/composition-list/,公開可
+W0250,安倍圭子,,"""The WAVE"" 独奏マリンバまたは2台のマリンバと吹奏楽のための小協奏曲 「ピアノ リダクション」",2015,Ensemble (Mixed),"Marimba, Piano",1 or 2 Marimbas + Piano Reduction,,,,ジーベック レンタル,https://www.keiko-abe.jp/composition-list/,公開可
+W0251,安倍圭子,,マリンバコンチェルト スペシャル版 「ザ・ウェーブ インプレッションズ」 ～打楽器アンサンブルとオーケストラのための～,2015,Concerto,"Marimba, Multi-Percussion, Orchestra",Percussion Ensemble + Orchestra,,,,未出版,https://www.keiko-abe.jp/composition-list/,公開可
+W0252,安倍圭子,,小協奏曲 「山をわたる風の詩」 2台マリンバと弦楽合奏のための,2016,Concerto,"Marimba, Strings",2 Marimbas + String Orchestra,,,2016年スイス初演（Tchiki Duo）,ジーベック レンタル,https://www.keiko-abe.jp/composition-list/,公開可
+W0253,安倍圭子,,「ザ・ウェーブ インプレッションズ」 マリンバとオーケストラのための,2016,Concerto,"Marimba, Orchestra",Marimba + Orchestra,,,2016年仙台初演（安倍圭子 聖ウルスラ学院英智高等学校オーケストラ 指揮 遠藤正樹）,ジーベック レンタル,https://www.keiko-abe.jp/composition-list/,公開可
+W0254,池辺晋一郎,UTAGE I,うたげ I,,Ensemble (Mixed),Vibraphone,"female voice, vib, hp, vn, va, vc",6,"4'30""",《うたげ》連作,全音楽譜出版社,https://www.zen-on.co.jp/publishing/cr/composers/detail/13/works/?page=1,公開可
+W0255,池辺晋一郎,"ON THE OTHER SIDE OF RAIN, for 4 Percussionists",雨のむこうがわで 4人の打楽器奏者のために,1978,Ensemble (Percussion Only),Multi-Percussion,perc(4),4,"8'30""",打楽器四重奏,全音楽譜出版社,https://www.zen-on.co.jp/publishing/cr/composers/detail/13/works/?page=1,公開可
+W0256,池辺晋一郎,"THE SHAPE OF SOIL, for Drum-Ensemble",土のかたち,1998,Ensemble (Percussion Only),"Multi-Percussion, Drums",drum ensemble,,"13'00""",室内楽（3人以上）・人数未確定,全音楽譜出版社,https://www.zen-on.co.jp/publishing/cr/composers/detail/13/works/?page=4,公開可
+W0257,池辺晋一郎,"TEN・IDATEN, for Ten Percussionists",テンテンイダテン 10人の打楽器奏者のために,1999,Ensemble (Percussion Only),Multi-Percussion,perc(10),10,"12'00""",打楽器アンサンブル,全音楽譜出版社,https://www.zen-on.co.jp/publishing/cr/composers/detail/13/works/?page=4,公開可
+W0258,池辺晋一郎,"""AU FOND D'UN SOIR..."", for Flute, Guitar and Percussion",夕暮れの底深く… フルート、ギターと打楽器のために,,Ensemble (Mixed),"Flute, Guitar, Percussion","fl, gt, perc",3,"12'00""",室内楽（3人以上）,全音楽譜出版社,https://www.zen-on.co.jp/publishing/cr/composers/detail/13/works/?page=4,公開可
+W0259,池辺晋一郎,"THE STEPS OF WOOD, for Marimba",木のあゆみ マリンバのために,2001,Solo,Marimba,mar,1,"9'00""",マリンバ独奏,全音楽譜出版社,https://www.zen-on.co.jp/publishing/cr/composers/detail/13/works/?page=4,公開可
+W0260,池辺晋一郎,"TANADA II, for Six Instruments",タナダ II 6つの楽器のために,,Ensemble (Mixed),Percussion,"fl, cl, perc, pf, vn, vc",6,"10'00""",《タナダ》連作,全音楽譜出版社,https://www.zen-on.co.jp/publishing/cr/composers/detail/13/works/?page=5,公開可
+W0261,池辺晋一郎,"A SNARE GROWLS, AND HE FLIES, for Solo Percussionist",スネアは唸り、そして飛翔する,,Solo,Snare Drum,SD,1,"11'00""",スネアドラム独奏,全音楽譜出版社,https://www.zen-on.co.jp/publishing/cr/composers/detail/13/works/?page=5,公開可
+W0262,池辺晋一郎,"STRATA VII, for Euphonium and Marimba",ストラータ VII ユーフォニアムとマリンバのために,,Duo (Mixed),"Euphonium, Marimba","euph, mar",2,"8'00""",《ストラータ》連作,全音楽譜出版社,https://www.zen-on.co.jp/publishing/cr/composers/detail/13/works/?page=6,公開可
+W0263,池辺晋一郎,"BIVALENCE VII, for Two Percussionists",バイヴァランス VII 2人の打楽器奏者のために,2010,Duo (Percussion Only),Multi-Percussion,perc(2),2,"10'00""",《バイヴァランス》連作,全音楽譜出版社,https://www.zen-on.co.jp/publishing/cr/composers/detail/13/works/?page=6,公開可
+W0264,池辺晋一郎,"IF I WROTE NOTHING, 3 PIECES BY CHUYA NAKAHARA",なんにも書かなかったら－中原中也による3章 ソプラノ、チェロ、ハープと打楽器のために,2009,Ensemble (Mixed),Percussion,"S, vc, hp, perc",4,"10'00""",室内楽（3人以上）,全音楽譜出版社,https://www.zen-on.co.jp/publishing/cr/composers/detail/13/works/?page=6,公開可
+W0265,池辺晋一郎,"THE TIMPANI TALK, AND THEN ANNOUNCE, for Solo Timpani",ティンパニは語り、そして呼びかける,2012,Solo,Timpani,timp,1,"7'00""",ティンパニ独奏,全音楽譜出版社,https://www.zen-on.co.jp/publishing/cr/composers/detail/13/works/?page=6,公開可
+W0266,池辺晋一郎,WHAT CAN BE DONE WITH REED AND LEATHER?,葦と皮で何ができる？,,Duo (Mixed),"Drums, Saxophone","sax, dms",2,"7'00""",《葦と〜で何ができる？》連作,全音楽譜出版社,https://www.zen-on.co.jp/publishing/cr/composers/detail/13/works/?page=8,公開可
+W0267,池辺晋一郎,"THE MIND OF TREE, for Marimba Ensemble",樹の心 マリンバ・アンサンブルのために,,Ensemble (Percussion Only),"Marimba, Xylophone","xyl, mar(3), bsmar",5,"7'00""",マリンバ・アンサンブル,全音楽譜出版社,https://www.zen-on.co.jp/publishing/cr/composers/detail/13/works/?page=8,公開可
+W0268,池辺晋一郎,"WHAT CAN BE DONE WITH REED AND WOOD?, for Saxophone and Percussion",葦と木で何ができる？ サクソフォンと打楽器のために,2025,Duo (Mixed),"Cajon, Saxophone, Multi-Percussion","asax(=ssax), perc: cajon/woodblk/mokusho/wooden tree/clavs/wooden marac/wooden guiro/cast/wooden cabasa/bin-zasara/slapstick",2,"9'30""",《葦と〜で何ができる？》連作,全音楽譜出版社,https://www.zen-on.co.jp/publishing/cr/composers/detail/13/works/?page=8,公開可
+W0269,池辺晋一郎,UTAGE II,うたげ II,,Ensemble (Mixed),Vibraphone,"female voice, vib, hp, vn, va, vc",6,"7'00""",《うたげ》連作,全音楽譜出版社,https://www.zen-on.co.jp/publishing/cr/composers/detail/13/works/9445-d/?page=1,公開可
+W0270,池辺晋一郎,"SPHINX TEMPTATION, Three Little Pieces for Tambourine and Piano",スフィンクスの誘惑 タンブリンとピアノのための3つの小品,1988,Duo (Mixed),"Tambourine, Piano","tamb, pf",2,"約11'00""",3つの小品・ショップ出典のため要照合,全音楽譜出版社,https://shop.zen-on.co.jp/item/detail/550261/,公開可
+W0271,池辺晋一郎,Monovalence IV,モノヴァランス IV マリンバ等のために,,Solo,"Marimba, Multi-Percussion",Marimba Solo + 口楽器（ビードロ等）・照明協働,1,,《モノヴァランス》連作・出典URL未照合,音楽之友社,,公開可
+W0272,北爪道夫,SHADOWS IIIa for Percussion Solo,シャドゥズ IIIa 打楽器ソロのための,1976,Solo,Multi-Percussion,perc,1,"6'00""",《シャドウズ》連作,全音楽譜出版社,https://www.zen-on.co.jp/publishing/cr/composers/detail/38/works/?page=1,公開可
+W0273,北爪道夫,"SLAPPING CROSSING, for Bass Clarinet and Percussion",スラッピング・クロッシング バス・クラリネットと打楽器のための,1976,Duo (Mixed),"Bass Clarinet, Multi-Percussion","bcl, perc:mar/vib/9 cowbells/tam-t/Chinese gong/tom/bongo/3woodblks/wood drum/whip/metronome/sand-glass",2,"9'00""",単曲,全音楽譜出版社,https://www.zen-on.co.jp/publishing/cr/composers/detail/38/works/?page=1,公開可
+W0274,北爪道夫,SHADOWS IIIb for Percussion Solo,シャドゥズ IIIb 打楽器ソロのための,1977,Solo,Multi-Percussion,perc,1,"8'00""",《シャドウズ》連作,全音楽譜出版社,https://www.zen-on.co.jp/publishing/cr/composers/detail/38/works/?page=1,公開可
+W0275,北爪道夫,AIR II for Marimba and Vibraphone,エアII マリンバとヴィブラフォンのための,1983,Duo (Percussion Only),"Marimba, Vibraphone","mar, vib",2,"8'00""",《エア》連作,全音楽譜出版社,https://www.zen-on.co.jp/publishing/cr/composers/detail/38/works/?page=1,公開可
+W0276,北爪道夫,SIDE BY SIDE for Percussion Solo,サイド・バイ・サイド 打楽器ソロのための,1989,Solo,"Multi-Percussion, Drums",perc:conga/bongo/2 tom-t/BD,1,"10'00""",2021年改訂版あり,全音楽譜出版社,https://www.zen-on.co.jp/publishing/cr/composers/detail/38/works/?page=1,公開可
+W0277,北爪道夫,Contagion,コンタジオン,1971,Ensemble (Mixed),"Flute, Percussion","fl(3)(picc), perc(2)",,"11'30""",室内楽,,https://michiokitazume.com/jp_worklist_chamber.htm,公開可
+W0278,北爪道夫,Tact,タクト,1972,Ensemble (Percussion Only),Marimba,mar(3),3,"12'00""",マリンバ三重奏,,https://michiokitazume.com/jp_worklist_chamber.htm,公開可
+W0279,北爪道夫,Relation,レラシオン,1973,Ensemble (Percussion Only),"Multi-Percussion, Tape",perc(2) + テープ(8打楽器),2,"15'00""",テープ共演,音楽之友社,https://michiokitazume.com/jp_worklist_chamber.htm,公開可
+W0280,北爪道夫,Piece for Wood,木片のための小品,1974,Solo,Marimba,prepared mar,1,"10'00""",プリペアド・マリンバ,,https://michiokitazume.com/jp_worklist_chamber.htm,公開可
+W0281,北爪道夫,Arioso I,アリオーゾ I,1979,Ensemble (Mixed),"Flute, Clarinet, Percussion, Harp","fl, cl, perc, hp",4,"8'30""",《アリオーゾ》連作,,https://michiokitazume.com/jp_worklist_chamber.htm,公開可
+W0282,北爪道夫,Color of Words A,ことばの色彩 A,1981,Ensemble (Mixed),"Harp, Violin, Clarinet, Percussion","hp, vn, cl, perc",4,"7'30""",《ことばの色彩》連作,,https://michiokitazume.com/jp_worklist_chamber.htm,公開可
+W0283,北爪道夫,Color of Words B,ことばの色彩 B,1982,Ensemble (Mixed),"Violin, Flute, Clarinet, Percussion, Harp","vn, fl, cl, perc(2), hp",,"11'00""",《ことばの色彩》連作,,https://michiokitazume.com/jp_worklist_chamber.htm,公開可
+W0284,北爪道夫,Wind's Path,風の道,1984,Ensemble (Mixed),"Flute, Clarinet, Violin, Percussion, Harp, Vocal","fl, cl, vn, perc(2), hp, 声",,"10'00""",声楽・打楽器共演,,https://michiokitazume.com/jp_worklist_chamber.htm,公開可
+W0285,北爪道夫,Ei-sho (Chamber/Japanese inst.),映照,1989,Ensemble (Mixed),"Percussion, Biwa, Shamisen","琵琶(2), 細棹, 中棹, 太棹, perc(2)",,,邦楽・打楽器共演,春秋社,,公開可
+W0286,北爪道夫,Monochord,モノコード,1993,Duo (Mixed),"Percussion, Shamisen","太棹, perc(2)",,,邦楽・打楽器共演,,,公開可
+W0287,北爪道夫,Eternity,悠遠 ―鳥によせて―良寛和歌集より,1994,Ensemble (Mixed),"Percussion, Biwa, Koto, Shakuhachi, Vocal","声(3), 琵琶, 箏, 十七絃, 尺八, perc",,,邦楽・声楽・打楽器共演,春秋社,,公開可
+W0288,北爪道夫,Twins,ツインズ,1997,Duo (Mixed),"Violin, Marimba","vn, mar",2,"11'00""",ヴァイオリンとマリンバ,,https://michiokitazume.com/jp_worklist_chamber.htm,公開可
+W0289,北爪道夫,Voice of the Forest,森の声,1997,Ensemble (Percussion Only),Multi-Percussion,perc(12),12,"12'00""",打楽器アンサンブル,,https://michiokitazume.com/jp_worklist_chamber.htm,公開可
+W0290,北爪道夫,Gradation,グラデーション,2002,Ensemble (Percussion Only),Multi-Percussion,perc(8),8,"8'00""",打楽器アンサンブル,,https://michiokitazume.com/jp_worklist_chamber.htm,公開可
+W0291,北爪道夫,Piece for Vibraphone and Harp,ヴィブラフォンとハープのための小品,2004,Duo (Mixed),"Vibraphone, Harp","vib, hp",2,"4'00""",ヴィブラフォンとハープ,,https://michiokitazume.com/jp_worklist_chamber.htm,公開可
+W0292,北爪道夫,Fanfare,ファンファーレ,2004,Duo (Mixed),"Organ, Multi-Percussion","org, 打楽器群",,,オルガンと打楽器群,,https://michiokitazume.com/jp_worklist_chamber.htm,公開可
+W0293,北爪道夫,Stream I,ストリーム I,2007,Duo (Mixed),"Harp, Vibraphone","hp, vib",2,,《ストリーム》連作,,https://michiokitazume.com/jp_worklist_chamber.htm,公開可
+W0294,北爪道夫,Stream III,ストリーム III,2007,Ensemble (Percussion Only),Multi-Percussion,打楽器アンサンブル,,,《ストリーム》連作,,https://michiokitazume.com/jp_worklist_chamber.htm,公開可
+W0295,北爪道夫,Double,ドゥーブル,2013,Duo (Percussion Only),Marimba,mar(2),2,,マリンバデュオ,,,公開可
+W0296,北爪道夫,Side by Side (Revised Version 2021),サイド・バイ・サイド 打楽器ソロのための [2021年改訂版],2021,Solo,"Multi-Percussion, Drums","perc solo（2 tom-t, bongos, conga, BD w/ pedal）",1,"10'00""",1989独奏版の改訂版,全音楽譜出版社,,公開可
+W0297,北爪道夫,Case by Case for solo percussion,ケース・バイ・ケース,2017,Solo,Multi-Percussion,perc solo（使用楽器は演奏者選択）,1,,菅原淳委嘱作。8ブロック・6音高で構成され、演奏順と使用楽器を演奏者が決定。,,https://www.denkibunka-kaikan.jp/sites/denkibunka/files/2025-09/20250907074707.pdf,公開可
+W0298,福士則夫,SILICA for Piano and Vibraphone,シリカ ピアノとビブラフォンのための,1977,Duo (Mixed),"Piano, Vibraphone","pf, vib",2,"8'30""",単曲,全音楽譜出版社,https://www.zen-on.co.jp/publishing/cr/composers/detail/88/works/?page=1,公開可
+W0299,福士則夫,"MICA II for Violin, Flute, Clarinet and Two Percussionists",ミカ II ヴァイオリン、フルート、クラリネットと2人の打楽器奏者のための,1984,Ensemble (Mixed),"Violin, Flute, Clarinet, Percussion","vn, fl, cl, perc(2)",5,"6'20""",《ミカ》連作,全音楽譜出版社,https://www.zen-on.co.jp/publishing/cr/composers/detail/88/works/?page=1,公開可
+W0300,福士則夫,GRAY OF GRAY,グレイ・オブ・グレイ,1987,Solo,"Percussion, Vibraphone",perc:Belle cymbales/vib,1,,単曲,全音楽譜出版社,https://www.zen-on.co.jp/publishing/cr/composers/detail/88/works/?page=1,公開可
+W0301,福士則夫,KAI-RYU for Six Percussionists,海流 6人の打楽器奏者のための,1988,Ensemble (Percussion Only),Multi-Percussion,perc(6),6,"20'00""",CDトラックでI/II分割収録例あり,全音楽譜出版社,https://www.zen-on.co.jp/publishing/cr/composers/detail/88/works/?page=1,公開可
+W0302,福士則夫,ANIMA OF TREE for Solo Percussion,樹霊 ソロ・パーカッションのための,1995,Solo,"Marimba, Multi-Percussion",perc:mar/5 woodblks,1,"13'00""",単曲,全音楽譜出版社,https://www.zen-on.co.jp/publishing/cr/composers/detail/88/works/?page=1,公開可
+W0303,福士則夫,TRIPLEX for Five Percussionists,トリプレクス 5人の打楽器奏者のための,1998,Ensemble (Percussion Only),"Multi-Percussion, Marimba, Vibraphone, Glockenspiel, Xylophone",perc(5):glock/xyl/vib/5 cowbells/5 chromatic gongs/2 Chinese gongs/2 sizzle cyms/3 sus.cyms/2 gongs/2 tam-t/2 Japanese temple bells/tree chime/spring coile/2 mar,5,"10'00""",硬質鍵盤・金属・木質鍵盤の3群構成,全音楽譜出版社,https://shop.zen-on.co.jp/item/detail/550239/,公開可
+W0304,福士則夫,CLAPPING RHYTHM,手のための〈ていろ〉,2000,Ensemble (Percussion Only),"Percussion, Open Instrumentation",perc (the numbers of people are not decided),,"4'30""",人数未定の打楽器作品,全音楽譜出版社,https://www.zen-on.co.jp/publishing/cr/composers/detail/88/works/?page=1,公開可
+W0305,福士則夫,SYUN-RIN,春霖,2001,Ensemble (Mixed),"Flute, Clarinet, Violin, Cello, Vibraphone, Piano","fl, cl, vn, vc, vib, pf",6,"11'00""",単曲,全音楽譜出版社,https://www.zen-on.co.jp/publishing/cr/composers/detail/88/works/?page=1,公開可
+W0306,福士則夫,EQUATORIAL ZEPHYRUS,赤道のゼフィルス,2005,Solo,"Multi-Percussion, Voice",perc:5 Iron plates/3 Kins/4 tgls/2 Chinese Gongs/Sizzle cym/Tibet crotales/sizzle/flex/4 cowbells/4 woodblks/2 pipes/tamb/bongo/tom-t/BD/ratl/toy/foghorn/orgel/rain tree/voice,1,"14'00""",声伴う打楽器独奏,全音楽譜出版社,https://www.zen-on.co.jp/publishing/cr/composers/detail/88/works/?page=1,公開可
+W0307,福士則夫,COUPLE for Two Percussionists,カップル 2人の打楽器奏者のための,2007,Duo (Percussion Only),Multi-Percussion,perc(2),2,"14'00""",単曲,全音楽譜出版社,https://www.zen-on.co.jp/publishing/cr/composers/detail/88/works/?page=1,公開可
+W0308,福士則夫,SKOAL!,スコール！,2017,Solo,Multi-Percussion,perc solo,1,"9'06""",打楽器独奏,全音楽譜出版社,,公開可
+W0309,福士則夫,La Sympathie,感応,1971,Ensemble (Mixed),"Piano, Flute, Violin, Viola, Cello, Percussion","pf, fl, vn, va, vc, 2perc, 2pers",,,室内楽,,,公開可
+W0310,福士則夫,RESONNANCE I,レゾナンス 1,1972,Ensemble (Percussion Only),Marimba,mar(3),3,,《レゾナンス》連作,音楽之友社,,公開可
+W0311,福士則夫,RESONNANCE II,レゾナンス 2,1976,Ensemble (Mixed),"Koto, Percussion","koto(3), perc",,,《レゾナンス》連作,,,公開可
+W0312,福士則夫,MICA I,ミカ 1,1979,Ensemble (Mixed),"Violin, Flute, Clarinet, Percussion","vn, fl, cl, perc",4,,《ミカ》連作（MICA II の前作）,,,公開可
+W0313,福士則夫,RISCONTRO,リスコントロ,1990,Duo (Mixed),"Violin, Percussion","vn, perc",2,,単曲,音楽之友社,,公開可
+W0314,福士則夫,Qu'est-ce qui se passé?,どうしたの、何があったの？,2007,Ensemble (Mixed),"Vibraphone, Open Instrumentation","2vn, 2fl, cl, gt, pf, vib（例示）",,,編成例示あり,,,公開可
+W0315,福士則夫,Oscillatory Wave,振動波,2009,Ensemble (Mixed),"Flute, Clarinet, Marimba, Double Bass, Percussion","fl, cl, mar, cb, perc",5,,単曲,,,公開可
+W0316,福士則夫,THE SOUND OF A BELL CROSSING THE SEA,海を渡る鐘の音,2011,Ensemble (Percussion Only),Multi-Percussion,perc(8),8,"14'57""",打楽器八重奏,,,公開可
+W0317,福士則夫,SEIGAI-HA,青海波,2015,Ensemble (Percussion Only),Multi-Percussion,perc(6),6,"13'33""",打楽器六重奏,,,公開可
+W0318,福士則夫,QUADRILLE,カドリーユ,2019,Ensemble (Mixed),"Horn, Bassoon, Viola, Percussion","hn, bn, va, perc",4,,単曲,,,公開可
+W0319,福士則夫,META,メタ,2021,Duo (Mixed),"Piano, Percussion","pf, perc",2,,単曲,,,公開可
+W0320,福士則夫,Jardin d'EN-KEN,円圏の庭,,Ensemble (Mixed),"Vibraphone, Koto, Flute, Clarinet, Cello, Piano","3gen, fl, cl, vc, vib, pf",,,改訂・再演表記あり,,,公開可
+W0321,福士則夫,Ohara Goko,大原御幸,,Ensemble (Mixed),"Percussion, Koto, Shakuhachi, Vocal","voice(3女・2男), shakuhachi, koto(2), 17-gen, perc",,,1994年作の改訂・拡張版,,,公開可
+W0322,福士則夫,GROUND,グラウンド,1976,Solo,Multi-Percussion,perc solo,1,"14'35""",打楽器独奏,,,公開可
+W0323,黛敏郎,HORS D'OEUVRES pour piano seul ou avec accompagnement rythmique,オール・デウーヴル ピアノ独奏、またはピアノ独奏とドラムス伴奏のための,1947,Duo (Mixed),"Piano, Drums",pf solo or pf solo and drms,2,"10'00""",バレエ《かぐや姫》スケッチ関連,全音楽譜出版社,,公開可
+W0324,黛敏郎,SPHÉNOGRAMMES,スフェノグラム,1950,Ensemble (Mixed),"Marimba, Flute, Alto Saxophone, Voice, Piano, Violin, Cello","fl(=picc), asax, mar, S, pf(2), vn, vc",7,"26'00""",1951年ISCM入選作,全音楽譜出版社,,公開可
+W0325,黛敏郎,Concerto for Percussion and Wind Orchestra,打楽器とウィンド・オーケストラのための協奏曲,1965,Concerto,"Multi-Percussion, Timpani, Wind Orchestra","solo perc(6: 2timp, 4perc), wind orchestra",6,"9'00""",アメリカン・ウィンド・シンフォニー・オーケストラ委嘱作。単一楽章構成。,Edition Peters (EP66059),https://www.youtube.com/watch?v=tpuVhjTjAds,公開可
+W0326,黛敏郎,Concertino for Xylophone and Orchestra,シロフォンと管弦楽のための小協奏曲,1965,Concerto,"Xylophone, Orchestra","solo xyl, orch（ピアノ・リダクション版あり）",1,,独奏シロフォンと管弦楽のための小協奏曲。ピアノ伴奏版も流通。,全音楽譜出版社,,公開可
+W0327,アンドレ・ジョリヴェ,Concerto pour percussion et orchestre,打楽器と管弦楽のための協奏曲,,Concerto,"Percussion, Orchestra","perc, orch",,"17'00""",管弦楽協奏曲枠として収録。作曲年・版違い要確認,Salabert,,公開可
+W0328,アンドレ・ジョリヴェ,Suite française,フランス組曲,,Ensemble (Mixed),"Percussion, Harp, Violin, Viola, Cello","perc, hp, vn, vc, va",,,編成詳細・版違い要確認,Billaudot,,公開可
+W0329,アンドレ・ジョリヴェ,Suite en concert pour flûte et percussion,フルートと打楽器のための協奏的組曲,1965,Ensemble (Mixed),"Flute, Multi-Percussion","fl, perc(4)",5,"16'00""",Stage 1 No.3 と同一作品（統合反映）,Billaudot,,公開可
+W0330,アンドレ・ジョリヴェ,Heptade pour trompette et percussion,エプタード,,Duo (Mixed),"Trumpet, Percussion","tp, perc",2,"16'00""",7楽章構成。1972年パリ初演,Billaudot,https://www.youtube.com/watch?v=Chsjo-HMNDw,公開可
+W0331,ミシェル・カルス,Quatre Inventions pour percussion et piano,4つのインヴェンション（打楽器とピアノのための）,,Duo (Mixed),"Multi-Percussion, Piano","perc, pf（3楽章構成例：アクセサリ＆vib／xyl＆5oct mar／SD＆dms）",2,,パリ音楽院コンクール向け作品表記あり,楽譜販売抜粋,,公開可
+W0332,ミシェル・カルス,"Déchiffrages, Volume 1",デシフラージュ 第1巻,,Solo,"Multi-Percussion, Open Instrumentation",perc（教則・初見練習）,,,曲集／教則シリーズ（親）,Billaudot (GB8063),,公開可
+W0333,ミシェル・カルス,"Déchiffrages, Volume 2",デシフラージュ 第2巻,,Solo,"Multi-Percussion, Open Instrumentation",perc（教則・初見練習）,,,《Déchiffrages》連作（子）,Billaudot (GB8064),,公開可
+W0334,ミシェル・カルス,"Prélude - toccata, pour marimba",前奏曲とトッカータ（マリンバ独奏）,,Solo,Marimba,mar solo,1,,単曲,Billaudot (GB5362),,公開可
+W0335,ミシェル・カルス,Puzzle I (pour ensemble de percussions),パズル I,,Ensemble (Percussion Only),Multi-Percussion,perc(6),6,"5'30""",打楽器6重奏,Alphonse Leduc (AL 25454),,公開可
+W0336,ミシェル・カルス,Puzzle II (pour ensemble de percussions),パズル II,1977,Ensemble (Percussion Only),Multi-Percussion,"perc(4)（tri, claves, maracas, tamb, tam-t, castanets, wood block, temple block）",4,,打楽器4重奏（小物打楽器中心）,Alphonse Leduc,,公開可
+W0337,ミシェル・カルス,Puzzle III (pour ensemble de percussions),パズル III,1977,Ensemble (Percussion Only),"Multi-Percussion, Drums","perc(4)（caisse claire, tambour militaire, cymbales frappées, grosse caisse）",4,,打楽器4重奏（膜鳴・金属中心）,Alphonse Leduc,,公開可
+W0338,ミシェル・カルス,Puzzle IV (pour ensemble de percussions de type claviers),パズル IV（パズル・4）,,Ensemble (Percussion Only),"Marimba, Vibraphone, Xylophone, Glockenspiel","perc(4)（xyl, cloches, vib, mar, glock）",4,,打楽器4重奏（鍵盤打楽器中心）,Alphonse Leduc,,公開可
+W0339,フランソワ・デュパン,"Courtes Pièces, Vol. 1",短い小品集 第1巻（演奏会用小品第1番・6曲構成）,,Duo (Mixed),"Snare Drum, Piano","SD, pf",2,,《Courtes Pièces》連作（親／第1巻。Promenade〜Rue du Milieu）,Alphonse Leduc (AL24556),https://www.youtube.com/watch?v=6y_akT4J13U,公開可
+W0340,フランソワ・デュパン,"Courtes Pièces, Vol. 2",短い小品集 第2巻,,Duo (Mixed),"Percussion, Piano","perc, pf",2,,《Courtes Pièces》連作（子／第2巻）,Alphonse Leduc / Hal Leonard (HL 48182855),,公開可
+W0341,フランソワ・デュパン,"Courtes Pièces, Vol. 3",短い小品集 第3巻,,Solo,"Drums, Mallet Percussion",drums / mallet perc,,,《Courtes Pièces》連作（子／第3巻）,Alphonse Leduc (AL24558),,公開可
+W0342,フランソワ・デュパン,"Courtes Pièces, Vol. 5",演奏会用小品 Vol. 5,,Ensemble (Percussion Only),"Multi-Percussion, Triangle","perc(4–6)（""Les Prudents"" 1: tri 等）",,,《Courtes Pièces》連作（子／第5巻。Vol.4 未取得）,Alphonse Leduc,,公開可
+W0343,フランソワ・デュパン,"Courtes Pièces, Vol. 6",短い小品集 第6巻,,Duo (Mixed),"Snare Drum, Cymbals, Piano","SD, sus.cym, pf",2,,《Courtes Pièces》連作（子／第6巻）,Alphonse Leduc,,公開可
+W0344,フランソワ・デュパン,"Courtes Pièces, Vol. 7",演奏会用小品 第7巻,,Duo (Percussion Only),"Bass Drum, Snare Drum","Pedal BD, SD",,,《Courtes Pièces》連作（子／第7巻）,Alphonse Leduc,,公開可
+W0345,フランソワ・デュパン,Myriades,ミリアード,,Duo (Mixed),"Multi-Percussion, Timpani, Vibraphone, Xylophone, Piano","perc solo, pf（5 timp, SD, tam-t, vib, xyl, tri, tamb, 3 tom-t, bongo, 3 temple blks, 2 cowbells, cym, pedal BD）",2,,パリ音楽院コンクール向け・Jacques Delécluse 献呈,Alphonse Leduc (AL25114),,公開可
+W0346,フランソワ・デュパン,"Sept pièces: Cahier I (Pata-caisse, Drôlerie)",7つの小品 第1集（パタ・ケス、ドロルリー）,1974,Duo (Mixed),"Percussion, Piano","perc, pf (ad lib.)",,,《Sept pièces》連作（Marcel Jorand 併記あり）,Alphonse Leduc (AL 25222),,公開可
+W0347,フランソワ・デュパン,Sept pièces: n°7 variétés,7つの小品 第7番 ヴァリエテ,,Solo,Percussion,perc（詳細要確認）,,,《Sept pièces》連作（n°1–6 未取得）,CMF Media 収録,,公開可
+W0348,フランソワ・デュパン,Dix-Sept Études pour Xylophone,シロフォンのための17のエチュード,,Solo,Xylophone,xyl solo,1,,曲集／教則（16・17番はメシアン引用表記あり）,Alphonse Leduc (AL24547),,公開可
+W0349,フランソワ・デュパン,28 Miniatures Études Préparatoires pour Snare Drum,スネアドラムのための28の小さな準備練習曲,,Solo,Snare Drum,SD solo,1,,曲集／教則,楽譜販売抜粋,,公開可
+W0350,フランソワ・デュパン,75 Déchiffrages pour timbales et percussion,75の初見練習曲（ティンパニと打楽器）,,Solo,"Timpani, Percussion","timp, perc",,,教則・曲集（親）,Alphonse Leduc,,公開可
+W0351,フランソワ・デュパン,Introduction et Allegro,序奏とアレグロ,,Other,Percussion,perc / ensemble,,,単曲（編成・版違い要確認）,Alphonse Leduc,,公開可
+W0352,フランソワ・デュパン,Sonate en trio,トリオ・ソナタ,,Ensemble (Percussion Only),Percussion,perc(3) / chamber,3,,単曲（編成詳細要確認）,楽譜抜粋,,公開可
+W0353,フランソワ・デュパン,Suite en trio,トリオ組曲,,Ensemble (Percussion Only),Percussion,perc(3) / chamber,3,,単曲（編成詳細要確認）,楽譜抜粋,,公開可
+W0354,フランソワ・デュパン,Mouvement,ムーブマン,,Solo,Percussion,perc / solo,1,,単曲（編成詳細要確認）,楽譜抜粋,,公開可
+W0355,フランソワ・デュパン,Kyakou,キャコウ,,Duo (Mixed),"Percussion, Piano","perc, pf",2,,単曲（編成詳細・出版社要確認・抽出漏れ修正分）,,,公開可
+W0356,ケーシー・カンジェロージ,Chakra Shift,チャクラ・シフト,,Solo,Multi-Percussion,perc solo,1,,公式サイト掲載,Cangelosi Publishing,https://www.caseycangelosi.com/,公開可
+W0357,ケーシー・カンジェロージ,Naglfar,ナグルファル,,Solo,Multi-Percussion,perc solo,1,,公式サイト掲載,Cangelosi Publishing,https://www.caseycangelosi.com/,公開可
+W0358,ケーシー・カンジェロージ,Einherjar,アインヘリャル,,Solo,Multi-Percussion,perc solo,1,,公式サイト掲載,Cangelosi Publishing,https://www.caseycangelosi.com/,公開可
+W0359,ケーシー・カンジェロージ,Encore to Einherjar,アインヘリャルへのアンコール,,Solo,Multi-Percussion,perc solo,1,,公式サイト掲載,Cangelosi Publishing,https://www.caseycangelosi.com/,公開可
+W0360,ケーシー・カンジェロージ,Sick 6erpent,シック・サーペント,,Solo,Multi-Percussion,perc solo,1,,公式サイト掲載,Cangelosi Publishing,https://www.caseycangelosi.com/,公開可
+W0361,ケーシー・カンジェロージ,Evil Ernie,イーヴル・アーニー,,Solo,Multi-Percussion,perc solo,1,,公式サイト掲載,Cangelosi Publishing,https://www.caseycangelosi.com/,公開可
+W0362,ケーシー・カンジェロージ,Walking Left Handed,ウォーキング・レフト・ハンデッド,,Solo,"Multi-Percussion, Tape","perc solo, tape, lighting",1,,公式サイト掲載,Cangelosi Publishing,https://www.caseycangelosi.com/,公開可
+W0363,ケーシー・カンジェロージ,Lola Zaza,ローラ・ザザ,,Solo,Multi-Percussion,perc solo,1,,公式サイト掲載,Cangelosi Publishing,https://www.caseycangelosi.com/,公開可
+W0364,ケーシー・カンジェロージ,Iktsuarpok,イクトゥアルポック,2015,Solo,"Multi-Percussion, Electronics","perc solo, electronics",1,,公式サイト掲載（委嘱記録2016表記あり）,Cangelosi Publishing,https://www.caseycangelosi.com/,公開可
+W0365,ケーシー・カンジェロージ,The Gender of Metal,ザ・ジェンダー・オブ・メタル,,Solo,Multi-Percussion,perc solo,1,,公式サイト掲載,Cangelosi Publishing,https://www.caseycangelosi.com/,公開可
+W0366,ケーシー・カンジェロージ,A Stillness That Better Suits This Machine,ア・スティルネス・ザット・ベター・スーツ・ディス・マシーン,2013,Solo,Multi-Percussion,perc solo,1,,公式サイト掲載,Cangelosi Publishing,https://www.caseycangelosi.com/,公開可
+W0367,ケーシー・カンジェロージ,Ogre Ballet,オーガ・バレエ,,Solo,Multi-Percussion,perc solo,1,,公式サイト掲載,Cangelosi Publishing,https://www.caseycangelosi.com/,公開可
+W0368,ケーシー・カンジェロージ,Glamour,グラマー,2012,Solo,"Multi-Percussion, Electronics","perc solo, metronome / audio",1,,公式サイト掲載,Cangelosi Publishing,https://www.caseycangelosi.com/,公開可
+W0369,ケーシー・カンジェロージ,Meditation no.1,瞑想曲 第1番,2011,Solo,Snare Drum,SD solo,1,,公式サイト掲載,Cangelosi Publishing,https://www.caseycangelosi.com/,公開可
+W0370,ケーシー・カンジェロージ,Meditation no.2,瞑想曲 第2番,,Solo,Snare Drum,SD solo,1,,公式サイト掲載,Cangelosi Publishing,https://www.caseycangelosi.com/,公開可
+W0371,ケーシー・カンジェロージ,Sleight of And Evil Hand,スライト・オブ・アンド・イーヴル・ハンド,2013,Solo,Snare Drum,"SD solo, bell metronome",1,,公式サイト掲載,Cangelosi Publishing,https://www.caseycangelosi.com/,公開可
+W0372,ケーシー・カンジェロージ,10/31/09 Prelude,10/31/09 前奏曲,2009,Solo,Snare Drum,SD solo,1,,公式サイト掲載,Cangelosi Publishing,https://www.caseycangelosi.com/,公開可
+W0373,ケーシー・カンジェロージ,3/13/07 Prelude,3/13/07 前奏曲,2007,Solo,Snare Drum,SD solo,1,,公式サイト掲載,Cangelosi Publishing,https://www.caseycangelosi.com/,公開可
+W0374,ケーシー・カンジェロージ,Dubles,デュブルス,,Solo,Snare Drum,SD solo,1,,公式サイト掲載,Cangelosi Publishing,https://www.caseycangelosi.com/,公開可
+W0375,ケーシー・カンジェロージ,Etude in E Minor,ホ短調のエチュード,2011,Solo,Marimba,mar solo,1,,公式サイト掲載,Cangelosi Publishing,https://www.caseycangelosi.com/,公開可
+W0376,ケーシー・カンジェロージ,Etude in A Minor,イ短調のエチュード,,Solo,Marimba,mar solo,1,,公式サイト掲載,Cangelosi Publishing,https://www.caseycangelosi.com/,公開可
+W0377,ケーシー・カンジェロージ,Etude in A Minor no.2,イ短調のエチュード 第2番,,Solo,Marimba,mar solo,1,,公式サイト掲載,Cangelosi Publishing,https://www.caseycangelosi.com/,公開可
+W0378,ケーシー・カンジェロージ,Etude in C Major,ハ長調のエチュード,,Solo,Marimba,mar solo,1,,公式サイト掲載,Cangelosi Publishing,https://www.caseycangelosi.com/,公開可
+W0379,ケーシー・カンジェロージ,Etude in C Major no.2,ハ長調のエチュード 第2番,,Solo,Marimba,mar solo,1,,公式サイト掲載,Cangelosi Publishing,https://www.caseycangelosi.com/,公開可
+W0380,ケーシー・カンジェロージ,Etude in C Minor,ハ短調のエチュード,,Solo,Marimba,mar solo,1,,公式サイト掲載,Cangelosi Publishing,https://www.caseycangelosi.com/,公開可
+W0381,ケーシー・カンジェロージ,Etude in C Sharp Minor,嬰ハ短調のエチュード,,Solo,Marimba,mar solo,1,,公式サイト掲載,Cangelosi Publishing,https://www.caseycangelosi.com/,公開可
+W0382,ケーシー・カンジェロージ,Etude in D Major,ニ長調のエチュード,,Solo,Marimba,mar solo,1,,公式サイト掲載,Cangelosi Publishing,https://www.caseycangelosi.com/,公開可
+W0383,ケーシー・カンジェロージ,"Etude in F Sharp Minor ""Tango""",嬰ヘ短調のエチュード「タンゴ」,,Solo,Marimba,mar solo,1,,公式サイト掲載,Cangelosi Publishing,https://www.caseycangelosi.com/,公開可
+W0384,ケーシー・カンジェロージ,Five Preludes,5つの前奏曲,,Solo,Marimba,mar solo,1,,公式サイト掲載,Cangelosi Publishing,https://www.caseycangelosi.com/,公開可
+W0385,ケーシー・カンジェロージ,F Minor Scherzo,ヘ短調のスケルツォ,,Solo,Marimba,mar solo,1,,公式サイト掲載,Cangelosi Publishing,https://www.caseycangelosi.com/,公開可
+W0386,ケーシー・カンジェロージ,Scherzo in C Minor,ハ短調のスケルツォ,,Solo,Vibraphone,vib solo,1,,公式サイト掲載,Cangelosi Publishing,https://www.caseycangelosi.com/,公開可
+W0387,ケーシー・カンジェロージ,Character no.1,キャラクター 第1番,,Solo,Marimba,mar solo,1,,Two Characters 収録・公式サイト掲載,Cangelosi Publishing,https://www.caseycangelosi.com/,公開可
+W0388,ケーシー・カンジェロージ,Character no.2,キャラクター 第2番,,Solo,Marimba,mar solo,1,,Two Characters 収録・公式サイト掲載,Cangelosi Publishing,https://www.caseycangelosi.com/,公開可
+W0389,ケーシー・カンジェロージ,Character no.3,キャラクター 第3番,,Solo,Marimba,mar solo,1,,公式サイト掲載,Cangelosi Publishing,https://www.caseycangelosi.com/,公開可
+W0390,ケーシー・カンジェロージ,Character no.4,キャラクター 第4番,,Solo,Marimba,mar solo,1,,公式サイト掲載,Cangelosi Publishing,https://www.caseycangelosi.com/,公開可
+W0391,ケーシー・カンジェロージ,"Character no.5 ""Aethyr""",キャラクター 第5番「エーテル」,2010,Solo,Marimba,mar solo,1,,公式サイト掲載,Cangelosi Publishing,https://www.caseycangelosi.com/,公開可
+W0392,ケーシー・カンジェロージ,Character no.6,キャラクター 第6番,2013,Solo,Marimba,mar solo,1,,公式サイト掲載,Cangelosi Publishing,https://www.caseycangelosi.com/,公開可
+W0393,ケーシー・カンジェロージ,White Knuckle Stroll,ホワイト・ナックル・ストロール,2010,Solo,Marimba,mar solo,1,,公式サイト掲載,Cangelosi Publishing,https://www.caseycangelosi.com/,公開可
+W0394,ケーシー・カンジェロージ,Viscosity,ヴィスコシティ,,Solo,Marimba,mar solo,1,,公式サイト掲載,Cangelosi Publishing,https://www.caseycangelosi.com/,公開可
+W0395,ケーシー・カンジェロージ,Rattle and Hum,ラトル・アンド・ハム,,Solo,Marimba,mar solo,1,,公式サイト掲載,Cangelosi Publishing,https://www.caseycangelosi.com/,公開可
+W0396,ケーシー・カンジェロージ,Theatric no.2,セアトリック 第2番,,Solo,Marimba,mar solo,1,,公式サイト掲載,Cangelosi Publishing,https://www.caseycangelosi.com/,公開可
+W0397,ケーシー・カンジェロージ,Little Spat in C Sharp Minor,嬰ハ短調の小悶着,,Solo,Marimba,mar solo (5 oct),1,,公式サイト掲載,Cangelosi Publishing,https://www.caseycangelosi.com/,公開可
+W0398,ケーシー・カンジェロージ,Theogany,セオガニー,,Solo,Marimba,mar solo,1,,公式サイト掲載,Cangelosi Publishing,https://www.caseycangelosi.com/,公開可
+W0399,ケーシー・カンジェロージ,Opening,オープニング,2013,Solo,Marimba,mar solo,1,,公式サイト掲載,Cangelosi Publishing,https://www.caseycangelosi.com/,公開可
+W0400,ケーシー・カンジェロージ,Encore in D Major,ニ長調のアンコール,,Solo,Marimba,mar solo,1,,公式サイト掲載,Cangelosi Publishing,https://www.caseycangelosi.com/,公開可
+W0401,ケーシー・カンジェロージ,Concerto for Marimba and Orchestra no.2,マリンバ協奏曲 第2番,,Concerto,"Marimba, Orchestra","mar solo, orch",,,公式サイト掲載（ピアノ伴奏版あり）,Cangelosi Publishing,https://www.caseycangelosi.com/,公開可
+W0402,ケーシー・カンジェロージ,Andrew Style,アンドリュー・スタイル,,Solo,Xylophone,xyl solo,1,,公式サイト掲載,Cangelosi Publishing,https://www.caseycangelosi.com/,公開可
+W0403,ケーシー・カンジェロージ,Wicca,ウィッカ,,Solo,Vibraphone,vib solo,1,,公式サイト掲載,Cangelosi Publishing,https://www.caseycangelosi.com/,公開可
+W0404,ケーシー・カンジェロージ,Bad Touch,バッド・タッチ,2013,Solo,"Multi-Percussion, Tape","perc solo, audio track",1,,公式サイト掲載,Cangelosi Publishing,https://www.caseycangelosi.com/,公開可
+W0405,ケーシー・カンジェロージ,The Big Audition,ザ・ビッグ・オーディション,2015,Solo,"Multi-Percussion, Audio Track","hand cymbals, playback",1,,公式サイト掲載,Cangelosi Publishing,https://www.caseycangelosi.com/,公開可
+W0406,ケーシー・カンジェロージ,Tap Oratory,タップ・オラトリー,2015,Solo,"Snare Drum, Audio Track","SD, digital playback",1,,公式サイト掲載,Cangelosi Publishing,https://www.caseycangelosi.com/,公開可
+W0407,ケーシー・カンジェロージ,Fanatic,ファナティック,2016,Solo,"Multi-Percussion, Audio Track","perc solo, audio track",1,,公式サイト掲載,Cangelosi Publishing,https://www.caseycangelosi.com/,公開可
+W0408,ケーシー・カンジェロージ,Itches,イッチズ,,Solo,"Triangle, Audio Track","tri, playback",1,,公式サイト掲載,Cangelosi Publishing,https://www.caseycangelosi.com/,公開可
+W0409,ケーシー・カンジェロージ,Big Hair Air Guitar,ビッグ・ヘア・エア・ギター,,Solo,"Hi-Hat, Audio Track","2 hi-hats, playback",1,,公式サイト掲載,Cangelosi Publishing,https://www.caseycangelosi.com/,公開可
+W0410,ケーシー・カンジェロージ,Theatric no.1,セアトリック 第1番,,Duo (Percussion Only),Multi-Percussion,perc(2),2,,公式サイト掲載,Cangelosi Publishing,https://www.caseycangelosi.com/,公開可
+W0411,ケーシー・カンジェロージ,Theatric no.6,セアトリック 第6番,,Duo (Percussion Only),Multi-Percussion,perc(2),2,,公式サイト掲載,Cangelosi Publishing,https://www.caseycangelosi.com/,公開可
+W0412,ケーシー・カンジェロージ,Plato's Cave,プラトンの洞窟,2011,Duo (Percussion Only),Multi-Percussion,perc(2),2,,公式サイト掲載,Cangelosi Publishing,https://www.caseycangelosi.com/,公開可
+W0413,ケーシー・カンジェロージ,Seance,セアンス,2012,Duo (Percussion Only),Multi-Percussion,perc(2),2,,公式サイト掲載,Cangelosi Publishing,https://www.caseycangelosi.com/,公開可
+W0414,ケーシー・カンジェロージ,Two and Single Body,トゥー・アンド・シングル・ボディ,2013,Duo (Percussion Only),Multi-Percussion,perc(2),2,,公式サイト掲載,Cangelosi Publishing,https://www.caseycangelosi.com/,公開可
+W0415,ケーシー・カンジェロージ,Nocturne,ノクターン,2012,Duo (Percussion Only),"Marimba, Vibraphone","mar, vib",2,,公式サイト掲載,Cangelosi Publishing,https://www.caseycangelosi.com/,公開可
+W0416,ケーシー・カンジェロージ,Blink,ブリンク,2024,Duo (Percussion Only),Multi-Percussion,perc(2),2,,公式サイト掲載,Cangelosi Publishing,https://www.caseycangelosi.com/,公開可
+W0417,ケーシー・カンジェロージ,Caprice,カプリース,2020,Duo (Mixed),"Piccolo, Xylophone","picc, xyl",2,,公式サイト掲載,Cangelosi Publishing,https://www.caseycangelosi.com/,公開可
+W0418,ケーシー・カンジェロージ,Ghoul Theater,グール・シアター,2015,Duo (Mixed),"Timpani, Piano","timp, pf",2,,公式サイト掲載,Cangelosi Publishing,https://www.caseycangelosi.com/,公開可
+W0419,ケーシー・カンジェロージ,Metavita,メタヴィータ,,Ensemble (Percussion Only),Multi-Percussion,perc(3),3,,公式サイト掲載,Cangelosi Publishing,https://www.caseycangelosi.com/,公開可
+W0420,ケーシー・カンジェロージ,Ouija,ウィジャ,2010,Ensemble (Percussion Only),Multi-Percussion,perc(4),4,,公式サイト掲載,Cangelosi Publishing,https://www.caseycangelosi.com/,公開可
+W0421,ケーシー・カンジェロージ,Marimba Quartet,マリンバ四重奏曲,2011,Ensemble (Percussion Only),Marimba,mar(4),4,,公式サイト掲載,Cangelosi Publishing,https://www.caseycangelosi.com/,公開可
+W0422,ケーシー・カンジェロージ,Theatric no.4,セアトリック 第4番,,Ensemble (Percussion Only),Multi-Percussion,perc(4),4,,公式サイト掲載,Cangelosi Publishing,https://www.caseycangelosi.com/,公開可
+W0423,ケーシー・カンジェロージ,Jazz on Saturn,ジャズ・オン・サターン,,Ensemble (Percussion Only),Multi-Percussion,perc(5),5,,公式サイト掲載,Cangelosi Publishing,https://www.caseycangelosi.com/,公開可
+W0424,ケーシー・カンジェロージ,Sextet,セクステット,2012,Ensemble (Percussion Only),Multi-Percussion,perc(6),6,,公式サイト掲載,Cangelosi Publishing,https://www.caseycangelosi.com/,公開可
+W0425,ケーシー・カンジェロージ,Theatric no.5,セアトリック 第5番,2008,Ensemble (Percussion Only),Multi-Percussion,perc(7),7,,公式サイト掲載,Cangelosi Publishing,https://www.caseycangelosi.com/,公開可
+W0426,ケーシー・カンジェロージ,Occhio,オッキオ,2011,Ensemble (Percussion Only),Multi-Percussion,perc(11),11,,公式サイト掲載,Cangelosi Publishing,https://www.caseycangelosi.com/,公開可
+W0427,ケーシー・カンジェロージ,Theatric no.3,セアトリック 第3番,,Ensemble (Mixed),"Clarinet, Double Bass, Percussion","cl, cb, perc",3,,公式サイト掲載,Cangelosi Publishing,https://www.caseycangelosi.com/,公開可
+W0428,ケーシー・カンジェロージ,Theatric no.8,セアトリック 第8番,2010,Ensemble (Mixed),"Viola, Piano, Percussion","va, pf, perc",3,,公式サイト掲載,Cangelosi Publishing,https://www.caseycangelosi.com/,公開可
+W0429,ケーシー・カンジェロージ,Theatric no.9,セアトリック 第9番,2012,Duo (Mixed),"Percussion, Cello","perc, vc",2,,公式サイト掲載,Cangelosi Publishing,https://www.caseycangelosi.com/,公開可
+W0430,ケーシー・カンジェロージ,Theatric no.10,セアトリック 第10番,2012,Ensemble (Percussion Only),Multi-Percussion,perc(2+),,,公式サイト掲載（再生リダクション版あり）,Cangelosi Publishing,https://www.caseycangelosi.com/,公開可
+W0431,ケーシー・カンジェロージ,Theatric no.7,セアトリック 第7番,2010,Solo,"Multi-Percussion, Tape","perc, tape",1,,公式サイト掲載,Cangelosi Publishing,https://www.caseycangelosi.com/,公開可
+W0432,ケーシー・カンジェロージ,Steam Punk,スチーム・パンク,,Ensemble (Mixed),"Violin, Guitar, Double Bass, Marimba","vn, gtr, cb, mar",4,,公式サイト掲載,Cangelosi Publishing,https://www.caseycangelosi.com/,公開可
+W0433,ケーシー・カンジェロージ,Toy Ceremony,トイ・セレモニー,2018,Ensemble (Percussion Only),Multi-Percussion,perc ensemble,,,公式サイト掲載,Cangelosi Publishing,https://www.caseycangelosi.com/,公開可
+W0434,ケーシー・カンジェロージ,Divinate,ディヴィネイト,2025,Solo,"Multi-Percussion, Audio Track","perc, audio track",1,,公式サイト委嘱リスト掲載,Cangelosi Publishing,https://www.caseycangelosi.com/,公開可
+W0435,ケーシー・カンジェロージ,Folds,フォールズ,2023,Solo,"Multi-Percussion, Audio Track","perc, audio track",1,,公式サイト委嘱リスト掲載,Cangelosi Publishing,https://www.caseycangelosi.com/,公開可
+W0436,ケーシー・カンジェロージ,Tendrils 1–4,テンドリルズ 1〜4,,Solo,"Multi-Percussion, Audio Track","perc, audio track",1,,公式サイト掲載（4曲連作）,Cangelosi Publishing,https://www.caseycangelosi.com/,公開可
+W0437,ケーシー・カンジェロージ,Scry,スクライ,,Solo,"Multi-Percussion, Audio Track","perc, audio track",1,,公式サイト掲載,Cangelosi Publishing,https://www.caseycangelosi.com/,公開可
+W0438,ケーシー・カンジェロージ,Fight Feature,ファイト・フィーチャー,,Solo,"Multi-Percussion, Audio Track","perc, audio track",1,,公式サイト掲載,Cangelosi Publishing,https://www.caseycangelosi.com/,公開可
+W0439,ケーシー・カンジェロージ,"Timeless Planet Devouring Interkillatic Emmisary Cyber God, or whatever",タイムレス・プラネット・デヴァウアリング・インターキラティック・エミサリー・サイバー・ゴッド,,Solo,"Multi-Percussion, Audio Track","perc, audio track",1,,公式サイト掲載,Cangelosi Publishing,https://www.caseycangelosi.com/,公開可
+W0440,ケーシー・カンジェロージ,"Subscribe, Like, Cringe, Follow",サブスクライブ・ライク・クリンジ・フォロー,,Solo,"Multi-Percussion, Audio Track","perc, audio track",1,,公式サイト掲載,Cangelosi Publishing,https://www.caseycangelosi.com/,公開可
+W0441,ケーシー・カンジェロージ,Autodidact,オートディダクト,,Solo,"Multi-Percussion, Audio Track","perc, audio track",1,,公式サイト掲載,Cangelosi Publishing,https://www.caseycangelosi.com/,公開可
+W0442,ケーシー・カンジェロージ,Strange Joy,ストレンジ・ジョイ,,Solo,"Multi-Percussion, Audio Track","perc, audio track",1,,公式サイト掲載,Cangelosi Publishing,https://www.caseycangelosi.com/,公開可
+W0443,ケーシー・カンジェロージ,A Cool Cadget for Tambourine,ア・クール・ガジェット・フォー・タンバリン,,Solo,"Tambourine, Audio Track","tamb, audio track",1,,公式サイト掲載,Cangelosi Publishing,https://www.caseycangelosi.com/,公開可
+W0444,ケーシー・カンジェロージ,Voodoo Who Do? You Do,ヴードゥー・フー・ドゥー・ユー・ドゥー,,Solo,"Multi-Percussion, Audio Track","perc, audio track",1,,公式サイト掲載,Cangelosi Publishing,https://www.caseycangelosi.com/,公開可
+W0445,ケーシー・カンジェロージ,Real News,リアル・ニュース,,Solo,"Multi-Percussion, Audio Track","perc, audio track",1,,公式サイト掲載,Cangelosi Publishing,https://www.caseycangelosi.com/,公開可
+W0446,ケーシー・カンジェロージ,Shape Lessons,シェイプ・レッスンズ,,Other,Open Instrumentation,method book,,,教則本・公式サイト掲載,Cangelosi Publishing,https://www.caseycangelosi.com/,公開可
+W0447,ケーシー・カンジェロージ,Technical Timing,テクニカル・タイミング,2014,Other,"Snare Drum, Open Instrumentation",method book,,,教則本・公式サイト掲載,Cangelosi Publishing,https://www.caseycangelosi.com/,公開可
+W0448,アンディ・アキホ,Portal,ポータル,2023,Other,"Open Instrumentation, Percussion",Flexible Instrumentation (For 1 or More Players),,"8'00""",編成可変（1人以上）,Aki Rhythm Press,https://andyakiho.com/collections,公開可
+W0449,アンディ・アキホ,Sotogawa,外川,2026,Solo,Timpani,Solo for Timpani,1,"4'00""",ティンパニ独奏,Aki Rhythm Press,https://andyakiho.com/collections,公開可
+W0450,アンディ・アキホ,...or not at all,オア・ノット・アット・オール,2013,Solo,Glockenspiel,Solo for Glockenspiel,1,"5'00""",グロッケンシュピール独奏,Aki Rhythm Press,https://andyakiho.com/collections,公開可
+W0451,アンディ・アキホ,Ceramic,セラミック,2019,Solo,"Ceramic Bowls, Metal Bowls",Solo for Bowls (Ceramic and Metal),1,"8'00""",陶磁器・金属ボウル独奏,Aki Rhythm Press,https://andyakiho.com/collections,公開可
+W0452,アンディ・アキホ,Timpani Concerto,ティンパニ協奏曲,2026,Concerto,"Timpani, Orchestra, Percussion","Timpani, Orch (2+picc.2+ca.3.2+contra | 4.2.2.1 | 3 Perc | Hp | Str)",,"23'00""",ティンパニと管弦楽のための協奏曲,Aki Rhythm Press,https://andyakiho.com/collections,公開可
+W0453,アンディ・アキホ,Rosewood,ローズウッド,2019,Solo,Marimba,Solo for Marimba,1,"6'00""",《Percussion Concerto》第2楽章より,Aki Rhythm Press,https://andyakiho.com/collections,公開可
+W0454,アンディ・アキホ,Longing,ロンギング,2024,Solo,Steel Pan,Solo for Steel Pan,1,"7'00""",スティールパン独奏,Aki Rhythm Press,https://andyakiho.com/collections,公開可
+W0455,アンディ・アキホ,Copper Canvas,コッパー・キャンバス,2025,Ensemble (Mixed),"Percussion, Woodwinds, Brass, Piano, Harp, Strings","fl, ob, cl, bari sax/bsn, hn, 2 perc, pf, hp, 2 vn, va, vc",,"10'00""",2打楽器を含む室内／大編成,Aki Rhythm Press,https://andyakiho.com/collections,公開可
+W0456,アンディ・アキホ,Haiku 2,俳句 2,,Other,"Open Instrumentation, Percussion",Flexible Instrumentation (4 Performers),4,"4'00""",編成可変（4人）,Aki Rhythm Press,https://andyakiho.com/collections,公開可
+W0457,アンディ・アキホ,Seven Pillars,セヴン・ピラーズ,2021,Ensemble (Percussion Only),Percussion,Percussion Quartet,4,"80'00""",打楽器四重奏（全7楽章構成）,Aki Rhythm Press,https://andyakiho.com/collections,公開可
+W0458,アンディ・アキホ,Karakurenai | Crimson,韓紅（クリムゾン）,,Other,"Open Instrumentation, Percussion",Flexible Instrumentation (For 1 or More Players),,"5'00""",編成可変（1人以上）,Aki Rhythm Press,https://andyakiho.com/collections,公開可
+W0459,アンディ・アキホ,Percussion Concerto,打楽器協奏曲,2019,Concerto,"Percussion, Orchestra","Perc, Orch (2+picc.2.2+bass.2+contra | 4.2.2.1 | Timp, 3 Perc | Hp | Str)",,"30'00""",打楽器と管弦楽のための協奏曲,Aki Rhythm Press,https://andyakiho.com/collections,公開可
+W0460,アンディ・アキホ,Aluminous,アルミナス,2019,Ensemble (Mixed),"Vibraphone, Strings","vib, string quartet (2 vn, va, vc)",5,"10'00""",ヴィブラフォンと弦楽四重奏,Aki Rhythm Press,https://andyakiho.com/collections,公開可
+W0461,アンディ・アキホ,Stop Speaking,ストップ・スピーキング,2011,Solo,"Snare Drum, Electronics",Solo for Snare Drum & Digital Playback,1,"5'00""",スネアドラムとデジタル再生,Aki Rhythm Press,https://andyakiho.com/collections,公開可
+W0462,アンディ・アキホ,to wALk Or ruN in wEst harlem (For Chamber Ensemble),ウォーク・オア・ラン・イン・ウェスト・ハーレム（室内楽版）,2008,Ensemble (Mixed),"Vibraphone, Drums, Woodwinds, Strings, Piano","fl, bcl, vn, vc, pf, vib, drums",,"7'00""",室内楽版（版違いあり）,Aki Rhythm Press,https://andyakiho.com/collections,公開可
+W0463,アンディ・アキホ,to wALk Or ruN in wEst harlem (For Percussion Ensemble),ウォーク・オア・ラン・イン・ウェスト・ハーレム（打楽器アンサンブル版）,2008,Ensemble (Percussion Only),"Percussion, Drum Set, Piano","6 perc, drum set, pf",,"7'00""",打楽器アンサンブル版（版違いあり）,Aki Rhythm Press,https://andyakiho.com/collections,公開可
+W0464,アンディ・アキホ,Concerto for Steel Pans & Orchestra,スティールパンと管弦楽のための協奏曲,2012,Concerto,"Steel Pan, Orchestra, Percussion","Steel Pan, Orch (2+picc.2.2+bass.2+contra | 4.2.2.1 | Timp, 3 Perc | Hp | Str)",,"12'00""",スティールパン協奏曲,Aki Rhythm Press,https://andyakiho.com/collections,公開可
+W0465,アンディ・アキホ,Cobalt Canvas,コバルト・キャンバス,2018,Ensemble (Mixed),"Percussion, Woodwinds, Brass, Piano, Strings","fl, 2 cl, bsn, tp, hn, tbn, 1 perc, pf(2), 3 vn, 2 va, 2 vc, cb",,"13'00""",1打楽器を含む大編成,Aki Rhythm Press,https://andyakiho.com/collections,公開可
+W0466,アンディ・アキホ,Ricochet/Ping Pong Concerto,リコシェ／ピンポン協奏曲,2015,Concerto,"Ping Pong, Violin, Percussion, Orchestra","Ping Pong, vn, perc, orch",,"28'00""",ピンポン・ヴァイオリン・打楽器・管弦楽,Aki Rhythm Press,https://andyakiho.com/collections,公開可
+W0467,アンディ・アキホ,Beneath Lighted Coffers,ビーニース・ライテッド・コファーズ,2015,Concerto,"Steel Pan, Orchestra, Percussion","Steel Pan, orch (Timp, 2 Perc)",,"34'00""",スティールパンと管弦楽,Aki Rhythm Press,https://andyakiho.com/collections,公開可
+W0468,アンディ・アキホ,Speaking Tree,スピーキング・ツリー,2013,Ensemble (Mixed),"Percussion, Brass, Strings","brass quintet, string quintet, perc",,"12'00""",金管五重奏・弦楽五重奏・打楽器,Aki Rhythm Press,https://andyakiho.com/collections,公開可
+W0469,アンディ・アキホ,Tarnished Mirrors,ターニッシュド・ミラーズ,2013,Concerto,"Timpani, Percussion, Celesta, Harp, Orchestra","orch (Timp, 2 Perc, cel, hp, str)",,"12'00""",管弦楽（ティンパニ・打楽器指定）,Aki Rhythm Press,https://andyakiho.com/collections,公開可
+W0470,アンディ・アキホ,Oscillate,オシレート,2012,Ensemble (Mixed),"Percussion, Piano, Strings","str orch, pf, 3 perc",,"17'00""",弦楽合奏・ピアノ・3打楽器,Aki Rhythm Press,https://andyakiho.com/collections,公開可
+W0471,アンディ・アキホ,Ki Iro | Yellow,黄色（イエロー）,2009,Ensemble (Mixed),"Percussion, Woodwinds, Strings, Harp, Piano","ww, str, hp, pf, 3 perc",,"5'00""",3打楽器を含む合奏,Aki Rhythm Press,https://andyakiho.com/collections,公開可
+W0472,アンディ・アキホ,Alloy,アロイ,2009,Ensemble (Percussion Only),"Steel Band, Drum Set",Steel Band & Metallic Drumset,,"10'00""",スティールバンドとドラムセット,Aki Rhythm Press,https://andyakiho.com/collections,公開可
+W0473,アンディ・アキホ,LIgNEouS,リグネアス,,Ensemble (Mixed),"Marimba, Strings","mar, string quartet (2 vn, va, vc)",5,"40'00""",マリンバと弦楽四重奏,Aki Rhythm Press,https://andyakiho.com/collections,公開可
+W0474,アンディ・アキホ,In/Exchange,イン／エクスチェンジ,2011,Ensemble (Mixed),"Steel Pan, Strings","steel pan, string quartet (2 vn, va, vc)",5,"11'00""",スティールパンと弦楽四重奏,Aki Rhythm Press,https://andyakiho.com/collections,公開可
+W0475,アンディ・アキホ,Hip-Hopracy,ヒップホプラシー,2001,Ensemble (Percussion Only),Percussion,Percussion Ensemble (9 Players),9,"8'00""",打楽器9重奏,Aki Rhythm Press,https://andyakiho.com/collections,公開可
+W0476,アンディ・アキホ,the rAy's end,ザ・レイズ・エンド,2008,Ensemble (Mixed),"Steel Pan, Trumpet, Violin","tp, vn, steel pan",3,"5'00""",トランペット・ヴァイオリン・スティールパン,Aki Rhythm Press,https://andyakiho.com/collections,公開可
+W0477,アンディ・アキホ,I falleN TwO,アイ・フォールン・トゥー,2008,Ensemble (Mixed),"Steel Pan, Strings","steel pan, string quartet (2 vn, va, vc)",5,"13'00""",スティールパンと弦楽四重奏,Aki Rhythm Press,https://andyakiho.com/collections,公開可
+W0478,アンディ・アキホ,NO one To kNOW one,ノー・ワン・トゥ・ノウ・ワン,2010,Ensemble (Mixed),"Percussion, Vibraphone, Steel Pan, Voice, Winds, Strings, Piano","S, fl, cl(dbl bcl), vc, pf, perc, vib, steel pan",,"7'00""",声楽・管・弦・ピアノ・打楽器,Aki Rhythm Press,https://andyakiho.com/collections,公開可
+W0479,アンディ・アキホ,Erase,イレイス,2011,Ensemble (Mixed),"Percussion, Woodwinds, Strings, Piano","fl, cl(dbl bcl), vn, vc, perc, pf",,"11'00""",打楽器を含む室内楽,Aki Rhythm Press,https://andyakiho.com/collections,公開可
+W0480,アンディ・アキホ,Momo Iro | Pink,桃色（ピンク）,2006,Other,"Steel Pan, Drum Set","Solo: Steel Pan / Combo: Steel Pan, gtr, b, drums",,"4'00""",ソロ版・コンボ版の2種あり,Aki Rhythm Press,https://andyakiho.com/collections,公開可
+W0481,アンディ・アキホ,Hada Iro | Beige,肌色（ベージュ）,2007,Other,"Steel Pan, Drum Set, Harp, Strings","Solo: Steel Pan / Combo: str qt, hp, steel pan, b, drums",,"7'00""",ソロ版・コンボ版の2種あり,Aki Rhythm Press,https://andyakiho.com/collections,公開可
+W0482,アンディ・アキホ,Murasaki | Purple,紫（パープル）,2006,Other,"Steel Pan, Drum Set, Harp, Strings","Solo: Steel Pan / Combo: str qt, hp, cbd, drums",,"6'00""",ソロ版・コンボ版の2種あり,Aki Rhythm Press,https://andyakiho.com/collections,公開可
+W0483,アンディ・アキホ,Daidai Iro | Orange,橙色（オレンジ）,2005,Other,"Steel Pan, Drum Set, Toy Piano, Glockenspiel","Solo: Steel Pan / Combo: steel pan, vc, b, drums (opt. toy pf, glock)",,"3'00""",ソロ版・コンボ版の2種あり,Aki Rhythm Press,https://andyakiho.com/collections,公開可
+W0484,アンディ・アキホ,Aka | Red,赤（レッド）,2006,Other,"Steel Pan, Drum Set, Strings","Solo: Steel Pan / Combo: steel pan, vn(opt.), vc/cb, drums",,"8'00""",ソロ版・コンボ版の2種あり,Aki Rhythm Press,https://andyakiho.com/collections,公開可
+W0485,アンディ・アキホ,-intuition) (Expectation,エクスペクテーション・イントゥイション,2012,Duo (Mixed),"Marimba, Trumpet",Trumpet & Marimba,2,"7'00""",トランペットとマリンバ,Aki Rhythm Press,https://andyakiho.com/collections,公開可
+W0486,アンディ・アキホ,21,21,2009,Duo (Mixed),"Steel Pan, Marimba, Strings",Steel Pan or Marimba + Cello or Viola,2,"10'00""",編成選択式デュオ,Aki Rhythm Press,https://andyakiho.com/collections,公開可
+W0487,アンディ・アキホ,Deciduous,デシデュアス,2014,Duo (Mixed),"Steel Pan, Violin",Violin & Steel Pan,2,"15'00""",ヴァイオリンとスティールパン,Aki Rhythm Press,https://andyakiho.com/collections,公開可
+W0488,アンディ・アキホ,Giant's Causeway,ジャイアンツ・コーズウェイ,2022,Duo (Mixed),"Vibraphone, Piano",Duet for Vibraphone & Piano (or Similar),2,"3'00""",ヴィブラフォンとピアノ,Aki Rhythm Press,https://andyakiho.com/collections,公開可
+W0489,アンディ・アキホ,Phatamachickenlick,ファタマチキンリック,1997,Duo (Percussion Only),Snare Drum,Snare Drum Duet,2,"3'00""",スネアドラム二重奏,Aki Rhythm Press,https://andyakiho.com/collections,公開可
+W0490,アンディ・アキホ,mARImbA,マリンバ,2021,Solo,"Marimba, Vibraphone",Solo for Marimba & Vibraphone,1,"7'00""",《Seven Pillars》Solo #3,Aki Rhythm Press,https://andyakiho.com/collections,公開可
+W0491,アンディ・アキホ,Spiel,シュピール,2020,Solo,Glockenspiel,Solo for Glockenspiel,1,"7'00""",《Seven Pillars》Solo #2,Aki Rhythm Press,https://andyakiho.com/collections,公開可
+W0492,アンディ・アキホ,Amethyst,アメジスト,2020,Solo,Vibraphone,Solo for Vibraphone,1,"7'00""",《Seven Pillars》Solo #1,Aki Rhythm Press,https://andyakiho.com/collections,公開可
+W0493,アンディ・アキホ,carTogRAPh,カートグラフ,2021,Solo,Multi-Percussion,Solo for Multi-Percussion,1,"8'00""",《Seven Pillars》Solo #4,Aki Rhythm Press,https://andyakiho.com/collections,公開可
+W0494,アンディ・アキホ,Umi,海（ウミ）,2018,Solo,"Snare Drum, Electronics",Solo for Snare Drum & Digital Playback,1,"5'00""",スネアドラムとデジタル再生,Aki Rhythm Press,https://andyakiho.com/collections,公開可
+W0495,アンディ・アキホ,Macqueripe,マクリープ,2002,Solo,Steel Pan,Solo Steel Pan,1,"7'00""",スティールパン独奏,Aki Rhythm Press,https://andyakiho.com/collections,公開可
+W0496,アンディ・アキホ,Omnipresent,オムニプレゼント,2003,Solo,Steel Pan,Solo for Steel Pan,1,"4'00""",スティールパン独奏,Aki Rhythm Press,https://andyakiho.com/collections,公開可
+W0497,石井眞木,Prelude and Variations for 9 Players,9奏者のための前奏と変奏,1960,Ensemble (Mixed),"Percussion, Woodwinds, Brass, Piano, Strings","9 inst（fl, cl, bsn, hn, perc, pf, vn, va, vc）",9,,No.1,公式サイト / WP,,公開可
+W0498,石井眞木,Aphorismen I,アフォリスメン I,1963,Ensemble (Mixed),"Percussion, Piano, Strings","vn, va, vc, perc, pf",5,,No.5（《アフォリスメン II》と連作）,公式サイト / WP,,公開可
+W0499,石井眞木,Five Elements,5つのエレメンテ,1967,Ensemble (Mixed),"Percussion, Woodwinds, Strings, Guitar","guit, 6 inst（2 fl, perc, vn, va, vc）",7,,No.11,公式サイト / WP,,公開可
+W0500,石井眞木,Piano Piece,ピアノ曲,1968,Duo (Mixed),"Percussion, Piano","pf, perc",2,,No.12,公式サイト / WP,,公開可
+W0501,石井眞木,Kyō-Sō,響層,1969,Concerto,"Percussion, Orchestra","perc groups, orch",,,No.14,公式サイト / WP,,公開可
+W0502,石井眞木,Marimba Piece with Two Percussionists,マリンバ曲 2人の打楽器奏者をともなう,1969,Ensemble (Percussion Only),"Marimba, Percussion","marb, 2 perc",3,,No.16,公式サイト / WP,,公開可
+W0503,石井眞木,Japanese Suite,Japanese Suite,1970,Ensemble (Mixed),"Percussion, Woodwinds, Strings, Guitar","guit, str, fl, perc",,,作品記号なし,公式サイト / WP,,公開可
+W0504,石井眞木,Sen-Ten,旋転,1971,Solo,"Percussion, Electronics","perc solo, electronic",1,,No.20,公式サイト / WP,,公開可
+W0505,石井眞木,Polaritäten,ポラリテーテン,1973,Concerto,"Percussion, Orchestra","perc, orch",,,No.22,公式サイト,,公開可
+W0506,石井眞木,Synkretismen,シンクレティスメン (響詩),1973,Concerto,"Marimba, Percussion, Orchestra","marb, 7 soloists, orch",,,No.23,公式サイト,,公開可
+W0507,石井眞木,Monochrome,モノクローム,1976,Duo (Percussion Only),"Nihon-taiko, Tam-tam","nihon-taiko, tam-t",2,,No.28,公式サイト / WP,,公開可
+W0508,石井眞木,Mono-Prism,モノプリズム,1976,Concerto,"Nihon-taiko, Orchestra","nihon-taiko, orch",,,No.29（《モノプリズム II》と連作）,公式サイト / WP,,公開可
+W0509,石井眞木,Lost Sounds I (Ver. B),失われた響き I（B版）,1978,Ensemble (Mixed),"Percussion, Piano, Strings","vn, pf, 2 perc",4,,No.32(B)（版違いあり）,公式サイト / WP,,公開可
+W0510,石井眞木,Lost Sounds I (Ver. C),失われた響き I（C版）,1978,Ensemble (Mixed),"Percussion, Woodwinds, Harp, Piano, Strings","vn, pf, 2 perc, hp, cl, fl",6,,No.32(C)（版違いあり）,公式サイト / WP,,公開可
+W0511,石井眞木,Omote,面（おもて）,1978,Other,"Percussion, Electronics, Noh","noh-player, perc, electronic",,,No.35,公式サイト / WP,,公開可
+W0512,石井眞木,Search in Gray II,サーチ・イン・グレイ II,1978,Solo,"Percussion, Tape","perc solo, tape",1,,No.37,公式サイト,,公開可
+W0513,石井眞木,Drifting Island,漂う島,1979,Duo (Mixed),"Percussion, Koto","17-gen koto, perc",2,"12'00""",No.38,全音楽譜出版社 / 公式サイト / WP,,公開可
+W0514,石井眞木,Kumano Fudaraku,音響詩「熊野補陀落」,1980,Other,"Marimba, Percussion, Electronics, Voice","voice (gidayu), marb, perc, electronic",,,No.42（TV版 42b あり）,公式サイト / WP,,公開可
+W0515,石井眞木,In the Cherry-Blossom Forest,桜の花の満開の下で,1981,Other,"Marimba, Percussion, Electronics, Kabuki","Kabuki, gidayu, yokobue, marb, perc, electronic",,,舞台作品,公式サイト / WP,,公開可
+W0516,石井眞木,Nyū-Ha (for Kodō),入破（鼓童のための）,1981,Ensemble (Percussion Only),Percussion,perc ensemble,,,No.46,公式サイト / WP,,公開可
+W0517,石井眞木,Nyū-Ha II,入破 II,1981,Ensemble (Mixed),"Percussion, Woodwinds, Koto","fl, shakuhachi, koto, 17-gen, perc",5,,No.47,公式サイト / WP,,公開可
+W0518,石井眞木,Hiten-Raku,飛天楽,1981,Other,"Percussion, Gagaku, Shomyo","gagaku, hōmyō, reigaku, perc",,,No.48（《飛天生動 I》と連作）,公式サイト / WP,,公開可
+W0519,石井眞木,Afro Concerto (Ver. A / B),アフロ・コンチェルト,1982,Concerto,"Marimba, Percussion, Orchestra","marb, perc, orch",,,No.50(A/B),公式サイト / WP,,公開可
+W0520,石井眞木,Hiten-Seidō II,飛天生動 II,1983,Duo (Percussion Only),Marimba,2 marb,2,,No.55,公式サイト / WP,,公開可
+W0521,石井眞木,A-Bi-Ra-Un-Ken,婀尾羅吽欠,1984,Other,"Percussion, Shomyo","shōmyō, perc",,,No.61b,公式サイト / WP,,公開可
+W0522,石井眞木,Kaguyahime Suite,輝夜姫（かぐやひめ）,1984,Duo (Percussion Only),"Nihon-taiko, Percussion","nihon-taiko, perc",2,,No.56a（バレエ版 56b あり）,公式サイト / WP,,公開可
+W0523,石井眞木,Alternation I,アルタネーション I,1984,Duo (Mixed),"Marimba, Saxophone","a-sax, marb",2,,No.58,公式サイト / WP,,公開可
+W0524,石井眞木,Alternation II,アルタネーション II,1984,Duo (Mixed),"Marimba, Clarinet","b-cl, marb",2,,No.59,公式サイト / WP,,公開可
+W0525,石井眞木,Kaeru no Shōmyō,蛙の声明,1984,Other,"Buddhist Percussion, Shomyo","actor, shōmyō, Buddhist perc",,,No.61（続編 No.67 あり）,公式サイト / WP,,公開可
+W0526,石井眞木,Kaguyahime Ballet,幻想的バレエ「輝夜姫」,1985,Other,"Nihon-taiko, Percussion, Gagaku","dancers, 8 nihon-taiko, 8 perc, gagaku",16,,No.56b,Ricordi / 公式サイト / WP,,公開可
+W0527,石井眞木,Elegy,悲歌,1985,Ensemble (Mixed),"Marimba, Percussion, Woodwinds","yokobue, marb, perc",3,,No.64,公式サイト / WP,,公開可
+W0528,石井眞木,Mono-Prism II,モノプリズム II,1985,Duo (Percussion Only),"Nihon-taiko, Percussion","nihon-taiko, perc",2,,No.65,公式サイト / WP,,公開可
+W0529,石井眞木,Thirteen Drums,サーティーン・ドラムス,1985,Solo,"Drums, Percussion",perc solo,1,,No.66（パラフレーズ《For Lily》あり）,公式サイト / WP,,公開可
+W0530,石井眞木,Kokū,虚空,1987,Duo (Mixed),"Percussion, Woodwinds","ryuteki, perc",2,,No.74,公式サイト / WP,,公開可
+W0531,石井眞木,Hiten-Seidō III,飛天生動 III,1987,Solo,Marimba,marb solo,1,,No.75,WP,,公開可
+W0532,石井眞木,Rōrō no Hibiki,琅琅の響き,1987,Other,"Percussion, Stone","stone, perc, inst",,,No.76,公式サイト / WP,,公開可
+W0533,石井眞木,Concertante,コンチェルタンテ,1988,Ensemble (Percussion Only),"Marimba, Percussion","marb, 6 perc",7,,No.79,公式サイト / WP,,公開可
+W0534,石井眞木,For Lily,For Lily（サーティーンドラムス・パラフレーズ）,1988,Ensemble (Percussion Only),"Marimba, Percussion","marb, 4 perc",5,,No.81,公式サイト / WP,,公開可
+W0535,石井眞木,Saidō-ki,Saidō-ki,1989,Concerto,"Percussion, Orchestra","perc, orch",,,Op.86（《Süden – Feuer – Sommer》構成作）,Ricordi,,公開可
+W0536,石井眞木,Süden – Feuer – Sommer,Süden – Feuer – Sommer,1992,Concerto,"Percussion, Orchestra","perc, orch",,,Op.95（Op.84/85/86 統合・改訂枠）,Ricordi,,公開可
+W0537,石井眞木,Kaleidophon,カレイドホン,1993,Ensemble (Percussion Only),"Nihon-taiko, Marimba, Percussion","nihon-taiko, marb, 2 perc",4,,No.97,公式サイト / WP,,公開可
+W0538,石井眞木,Episode I,エピソーデ I - 堕ちたる神の伝説,1994,Solo,Percussion,perc solo,1,,No.102,公式サイト / WP,,公開可
+W0539,石井眞木,Ningen Nyomu,人間如夢,1998,Ensemble (Mixed),"Marimba, Percussion, Koto, Woodwinds, Strings, Voice","voice, ryuteki, 20-genso, marb, cb, 4 perc",9,,No.110,公式サイト / WP,,公開可
+W0540,石井眞木,Fourteen Percussions,フォーティーン・パーカッションズ,2000,Ensemble (Percussion Only),Percussion,2 perc,2,,No.119,公式サイト / WP,,公開可
+W0541,石井眞木,Beat Essence I / II,ビーテッセンス I / II,2002,Solo,Percussion,perc solo / perc,,,No.123 / 124（I/II 分離要確認）,公式サイト / WP,,公開可
+W0542,細川俊夫,Itsuki no Komori-uta,五木の子守歌（混声合唱と打楽器（または混声合唱、打楽器と笙）のための編曲作品）,,Choral,"Percussion, Chorus, Sho","mixed chorus, perc (or sho)",,,編曲作品（ショット・ミュージック掲載）,ショット・ミュージック,https://www.schottjapan.com/composer/hosokawa/works/,公開可
+W0543,細川俊夫,Sakura,さくら（混声合唱と打楽器（または混声合唱、打楽器と笙）のための編曲作品）,,Choral,"Percussion, Chorus, Sho","mixed chorus, perc (or sho)",,,編曲作品（ショット・ミュージック掲載）,ショット・ミュージック,https://www.schottjapan.com/composer/hosokawa/works/,公開可
+W0544,細川俊夫,Sakura (Marimba),さくら（マリンバのための）,2008,Solo,Marimba,mar solo,1,4',《さくら》編曲版,ショット・ミュージック,https://www.schottjapan.com/composer/hosokawa/works/1-2players.html,公開可
+W0545,細川俊夫,Two Japanese Folk Songs,2つの日本民謡（混声合唱と打楽器（または混声合唱、打楽器と笙）のための編曲作品）,,Choral,"Percussion, Chorus, Sho","mixed chorus, perc (or sho)",,,編曲作品（ショット・ミュージック掲載）,ショット・ミュージック,https://www.schottjapan.com/composer/hosokawa/works/,公開可
+W0546,細川俊夫,Sen Ⅵ,線 Ⅵ,1993,Solo,Percussion,"perc (b.dr, 2congas, 2bongos, cym.ant)",1,12',打楽器独奏（《線》連作）,ショット・ミュージック,https://www.schottjapan.com/composer/hosokawa/works/1-2players.html,公開可
+W0547,細川俊夫,Reminiscence,想起,2008,Solo,Marimba,mar solo,1,4',《想起》連作（Ⅰ）,ショット・ミュージック,https://www.schottjapan.com/composer/hosokawa/works/1-2players.html,公開可
+W0548,細川俊夫,Windscapes,風の姿,1996,Duo (Percussion Only),Percussion,2perc,2,9',打楽器デュオ,ショット・ミュージック,https://www.schottjapan.com/composer/hosokawa/works/1-2players.html,公開可
+W0549,細川俊夫,Reminiscence Ⅱ,想起 Ⅱ,2023,Duo (Percussion Only),Marimba,2mar,2,12',《想起》連作（Ⅱ）,ショット・ミュージック,https://www.schottjapan.com/composer/hosokawa/works/1-2players.html,公開可
+W0550,細川俊夫,Silent Sea,沈黙の海,2002,Concerto,"Percussion, Piano, Strings","Pf,Strings,Per",,,独奏＋弦楽＋打楽器,ショット・ミュージック,https://ja.wikipedia.org/wiki/%E7%B4%B0%E5%B7%9D%E4%BF%8A%E5%A4%AB%E3%81%AE%E4%BD%9C%E5%93%81%E4%B8%80%E8%A6%A7,公開可
+W0551,細川俊夫,Herbst Wanderer,秋の旅人,2005,Concerto,"Percussion, Saxophone, Piano, Strings","Sax,Pf,Per,Strings",,,独奏＋鍵盤＋打楽器＋弦楽,ショット・ミュージック,https://ja.wikipedia.org/wiki/%E7%B4%B0%E5%B7%9D%E4%BF%8A%E5%A4%AB%E3%81%AE%E4%BD%9C%E5%93%81%E4%B8%80%E8%A6%A7,公開可
+W0552,細川俊夫,Lied Ⅴ,リート Ⅴ,,Concerto,"Percussion, Cello, Harp, Strings","Vc,Strings,Hrp,Per",,,《リート》連作,ショット・ミュージック,https://ja.wikipedia.org/wiki/%E7%B4%B0%E5%B7%9D%E4%BF%8A%E5%A4%AB%E3%81%AE%E4%BD%9C%E5%93%81%E4%B8%80%E8%A6%A7,公開可
+W0553,細川俊夫,Voyage Ⅶ,旅 Ⅶ,2005,Ensemble (Mixed),"Percussion, Trumpet, Strings","Solo-Trp,Strings,Per",,,《旅》連作,ショット・ミュージック,https://ja.wikipedia.org/wiki/%E7%B4%B0%E5%B7%9D%E4%BF%8A%E5%A4%AB%E3%81%AE%E4%BD%9C%E5%93%81%E4%B8%80%E8%A6%A7,公開可
+W0554,細川俊夫,Voyage Ⅸ,旅 Ⅸ -目覚め-,2007,Ensemble (Mixed),"Percussion, Guitar, Strings","Solo-Guit,Strings,2Per",,,《旅》連作,ショット・ミュージック,https://ja.wikipedia.org/wiki/%E7%B4%B0%E5%B7%9D%E4%BF%8A%E5%A4%AB%E3%81%AE%E4%BD%9C%E5%93%81%E4%B8%80%E8%A6%A7,公開可
+W0555,細川俊夫,Renka Ⅱ,恋歌 Ⅱ,1987,Ensemble (Mixed),"Percussion, Voice, Flute, Harp, Celesta","Sop,2fl,2per,2hrp,cel",8,,《恋歌》連作,ショット・ミュージック,https://ja.wikipedia.org/wiki/%E7%B4%B0%E5%B7%9D%E4%BF%8A%E5%A4%AB%E3%81%AE%E4%BD%9C%E5%93%81%E4%B8%80%E8%A6%A7,公開可
+W0556,平義久,Convergence I,コンヴァージェンス I,1975,Solo,Marimba,mar solo,1,約10–12',マリンバ独奏（《Convergence》連作）,Éditions Musicales Transatlantiques,https://en.wikipedia.org/wiki/Yoshihisa_Taira,公開可
+W0557,平義久,Monodrame I,モノドラマ I,1984,Solo,Percussion,perc solo,1,,打楽器独奏（《Monodrame》連作）,,https://en.wikipedia.org/wiki/Yoshihisa_Taira,公開可
+W0558,平義久,Dimorphie,ディモルフィ,1980,Duo (Percussion Only),Percussion,2 perc,2,,打楽器デュオ,Éditions Musicales Transatlantiques,https://ja.wikipedia.org/wiki/%E5%B9%B3%E7%BE%A9%E4%B9%85,公開可
+W0559,平義久,Hiérophonie V,イエロフォニー V,1974,Ensemble (Percussion Only),Percussion,"6 perc (mar, vib, xylo, glock, timp, tam-tam, cym, tom-toms, b.dr 等)",6,約18–20',打楽器六重奏（《Hiérophonie》連作）,Éditions du Rideau Rouge,https://ml.naxos.jp/composer/21554,公開可
+W0560,平義久,Trichromie,トリクロミー,1992,Ensemble (Percussion Only),Percussion,3 perc,3,,打楽器三重奏,Éditions Musicales Transatlantiques,https://ml.naxos.jp/composer/21554,公開可
+W0561,平義久,Ignescences,イグネッセンス,1972,Ensemble (Mixed),"Percussion, Piano","2 pf, 1 perc",3,,2台ピアノと打楽器,Éditions du Rideau Rouge,https://ja.wikipedia.org/wiki/%E5%B9%B3%E7%BE%A9%E4%B9%85,公開可
+W0562,平義久,Fusion,フュージョン,1971,Ensemble (Mixed),"Percussion, Flute","2 fl, 3 perc",5,,フルート二重奏と打楽器,,https://ja.wikipedia.org/wiki/%E5%B9%B3%E7%BE%A9%E4%B9%85,公開可
+W0563,平義久,Hiérophonie II,イエロフォニー II,1970,Ensemble (Mixed),"Percussion, Flute, Viola, Double Bass, Piano, Harp","3 fl, 4 va, 2 cb, pf, hp, 4 perc",15,,《Hiérophonie》連作（4打楽器含有）,,https://ja.wikipedia.org/wiki/%E5%B9%B3%E7%BE%A9%E4%B9%85,公開可
+W0564,平義久,Ressac,レスサック,1981,Ensemble (Mixed),"Percussion, Woodwinds, Brass, Strings, Harp, Piano","fl, ob, cl, bn, hn, 2 perc, hp, pf, 2 vn, va, vc",13,,室内アンサンブル（2打楽器含有）,Éditions Musicales Transatlantiques,https://ja.wikipedia.org/wiki/%E5%B9%B3%E7%BE%A9%E4%B9%85,公開可
+W0565,平義久,Delta,デルタ,1982,Concerto,"Percussion, Woodwinds, Strings","chamber orch (pic, ob, cl, bn, 3 perc, va, vc, cb)",,,室内管弦楽（3打楽器含有）,Éditions Musicales Transatlantiques,https://ja.wikipedia.org/wiki/%E5%B9%B3%E7%BE%A9%E4%B9%85,公開可
+W0566,平義久,Tourbillon,トゥールビヨン,1984,Concerto,"Percussion, Orchestra","6 perc, orch",,,6打楽器協奏曲,,https://en.wikipedia.org/wiki/Yoshihisa_Taira,公開可
+W0567,髙橋悠治,Nozuchi no Uta,のづちのうた,1982,Solo,Percussion,perc solo,1,,打楽器独奏,,https://www.suigyu.com/yuji/list-of-compositions,公開可
+W0568,髙橋悠治,Turn the Corner of the Morning,朝のまがりかどまがれ,1986,Solo,Percussion,perc solo,1,,打楽器独奏（PDF譜あり）,水牛書房 / suigyu.com,https://suigyu.com/yuji_takahashi/2019/05/18/chamber-music-%E5%AE%A4%E5%86%85%E6%A5%BD1-7-inst/,公開可
+W0569,髙橋悠治,Lullaby,子守唄,1985,Solo,"Marimba, Open Instrumentation",marimba or piano,1,,マリンバ／ピアノ選択版あり,水牛書房 / suigyu.com,https://suigyu.com/yuji_takahashi/2019/05/18/chamber-music-%E5%AE%A4%E5%86%85%E6%A5%BD1-7-inst/,公開可
+W0570,髙橋悠治,Wolf,狼,1988,Solo,Percussion,perc solo,1,,打楽器独奏,水牛書房 / suigyu.com,https://suigyu.com/yuji_takahashi/2019/05/18/chamber-music-%E5%AE%A4%E5%86%85%E6%A5%BD1-7-inst/,公開可
+W0571,髙橋悠治,Coyote Melody,コヨーテ・メロディー,2008,Solo,Percussion,perc solo,1,,打楽器独奏,水牛書房 / suigyu.com,https://suigyu.com/yuji_takahashi/2019/05/18/chamber-music-%E5%AE%A4%E5%86%85%E6%A5%BD1-7-inst/,公開可
+W0572,髙橋悠治,Amarilli addomesticata,飼いならされたアマリリス,2013,Solo,Xylophone,xylophone solo,1,,シロフォン独奏（PDF譜あり）,水牛書房 / suigyu.com,https://suigyu.com/yuji_takahashi/2019/05/18/chamber-music-%E5%AE%A4%E5%86%85%E6%A5%BD1-7-inst/,公開可
+W0573,髙橋悠治,While I Am Crossing the Bridge (Marimba),橋をわたって（マリンバ版）,1984,Solo,Marimba,marimba solo,1,,十七絃・二十五絃版あり,水牛書房 / suigyu.com,https://suigyu.com/yuji_takahashi/2019/05/18/chamber-music-%E5%AE%A4%E5%86%85%E6%A5%BD1-7-inst/,公開可
+W0574,髙橋悠治,mandar obedeciendo,mandar obedeciendo,2004,Duo (Percussion Only),Percussion,2 perc,2,,打楽器二重奏,水牛書房 / suigyu.com,https://suigyu.com/yuji_takahashi/2019/05/18/chamber-music-%E5%AE%A4%E5%86%85%E6%A5%BD1-7-inst/,公開可
+W0575,髙橋悠治,Flower World,花の世界,2008,Duo (Mixed),"Percussion, Piano","pf, perc",2,,ピアノと打楽器,水牛書房 / suigyu.com,https://suigyu.com/yuji_takahashi/2019/05/18/chamber-music-%E5%AE%A4%E5%86%85%E6%A5%BD1-7-inst/,公開可
+W0576,髙橋悠治,Bàttiti bachiani,打バッハ,2008,Duo (Mixed),"Percussion, Piano","pf, perc",2,,ピアノと打楽器,水牛書房 / suigyu.com,https://suigyu.com/yuji_takahashi/2019/05/18/chamber-music-%E5%AE%A4%E5%86%85%E6%A5%BD1-7-inst/,公開可
+W0577,髙橋悠治,Letter to God from Children of Palestine,パレスチナのこどもたちのかみさまへのてがみ,1983,Duo (Mixed),"Percussion, Toy Piano","toy pf, perc",2,,トイピアノと打楽器,,https://www.suigyu.com/yuji/list-of-compositions,公開可
+W0578,髙橋悠治,Apoha,Apoha,1965,Ensemble (Percussion Only),Percussion,4 or 2 perc,,,打楽器アンサンブル,,https://www.suigyu.com/yuji/list-of-compositions,公開可
+W0579,髙橋悠治,Ten'i-ada,天依阿那,1992,Ensemble (Percussion Only),Percussion,3 perc,3,,打楽器三重奏,,https://www.suigyu.com/yuji/list-of-compositions,公開可
+W0580,髙橋悠治,ウツ,ウツ,1994,Ensemble (Percussion Only),Percussion,20 perc,20,,20打楽器のための作品,,https://www.suigyu.com/yuji/list-of-compositions,公開可
+W0581,髙橋悠治,Bridges I,ブリッジズ I,1968,Ensemble (Mixed),"Percussion, Cello, Electronics","elc.hpsch, perc, vc",3,,電気チェンバロ・増幅vc・BD/カスタネット,C.F. Peters P66234,https://www.suigyu.com/yuji/list-of-compositions,公開可
+W0582,髙橋悠治,Chromamorphe I,クロマモルフ I,1964,Ensemble (Mixed),"Vibraphone, Woodwinds, Brass, Strings","fl, hrn, trp, trb, vibr, vn, cb",7,,ヴィブラフォン含む室内楽,C.F. Peters P66236,https://www.suigyu.com/yuji/list-of-compositions,公開可
+W0583,髙橋悠治,Als ich im weißem Krankenzimmer der Charité,慈善病院の白い病室で私が,1989,Ensemble (Mixed),"Marimba, Steel Drum, Violin, Open Instrumentation","vn, marimba, steel drum (solo/duo/trio)",,,編成選択可の室内楽,水牛書房 / suigyu.com,https://suigyu.com/yuji_takahashi/2019/05/18/chamber-music-%E5%AE%A4%E5%86%85%E6%A5%BD1-7-inst/,公開可
+W0584,髙橋悠治,Einstein Fantasy,Einstein Fantasy,1994,Ensemble (Mixed),"Percussion, Strings, Clarinet, Electronics","vn, vc, cl, perc, computer",,,ダンス音楽・コンピュータ併用,,https://www.suigyu.com/yuji/list-of-compositions,公開可
+W0585,髙橋悠治,Mi,み,2000,Ensemble (Mixed),"Percussion, Accordion, Woodwinds, Brass, Strings","acc, 2ob, 2hn, 2vc, hpschd, perc",9,,チェンバー・コンチェルト,,https://www.suigyu.com/yuji/list-of-compositions,公開可
+W0586,髙橋悠治,L'ombilic des limbes,冥界のへそ,1963,Ensemble (Mixed),"Percussion, Tape, Woodwinds, Strings","bcl, cbsn, 2cb, perc, tape",5,,打楽器＋テープ,C.F. Peters / Diskunion,https://www.suigyu.com/yuji/list-of-compositions,公開可
+W0587,髙橋悠治,Michiyuki,道行,1971,Choral,"Percussion, Voice, Chorus, Cello","S, Bar, mixed chor, 2perc, vc",,,声楽・合唱・打楽器,,https://www.suigyu.com/yuji/list-of-compositions,公開可
+W0588,髙橋悠治,Kiku / Piano 1b,きく / ピアノ 1b,,Duo (Mixed),"Percussion, Voice, Piano","voice+perc, pf",2,,改訂版あり,,https://www.suigyu.com/yuji/list-of-compositions,公開可
+W0589,髙橋悠治,Mono-Gatari,霊語り,1995,Choral,"Percussion, Chorus, Shamisen","mixed chor, shamisen, perc",,,合唱・三味線・打楽器,,https://www.suigyu.com/yuji/list-of-compositions,公開可
+W0590,髙橋悠治,Hiru wa moetsukita,昼は燃えつきた,1994,Ensemble (Mixed),"Percussion, Voice, Koto","13-gen koto, 17-gen koto, voice, 打物",4,,邦楽器・声・打物,,https://www.suigyu.com/yuji/list-of-compositions,公開可
+W0591,髙橋悠治,Play Potlatch,Play Potlatch,1989,Concerto,"Percussion, Orchestra","perc solo, 2-0-0-2, 4-1picc.trp, 3-0, str",,,打楽器独奏＋管弦楽,,https://www.suigyu.com/yuji/list-of-compositions,公開可
+W0592,松平頼暁,Assemblages,アッサンブラージュ,1968,Solo,"Percussion, Tape",perc solo (or tape 併用要確認),1,,打楽器独奏代表作,全音楽譜出版社,,公開可
+W0593,松平頼暁,Simulation,シミュレーション,1974,Solo,Marimba,mar solo,1,10',マリンバ独奏,全音楽譜出版社,http://www.komp.jp/yoriaki.html,公開可
+W0594,松平頼暁,E-m,E-m,1985,Solo,"Marimba, Vibraphone",mar solo (or vib 要確認),1,,鍵盤打楽器独奏,,,公開可
+W0595,松平頼暁,Resonance,レゾナンス,1994,Solo,"Percussion, Vibraphone",perc solo (or vib 要確認),1,,打楽器独奏,全音楽譜出版社,,公開可
+W0596,松平頼暁,WooDruM.et.al.,WooDruM.et.al.,1996,Solo,Percussion,perc,1,,打楽器独奏,,http://www.komp.jp/yoriaki.html,公開可
+W0597,松平頼暁,Repetition,レペティション,1988,Duo (Percussion Only),"Marimba, Percussion",2 mar (or perc duo 要確認),2,,デュオ,,,公開可
+W0598,松平頼暁,Counterpoint,カウンターポイント,1996,Duo (Percussion Only),Percussion,2 perc,2,,打楽器デュオ,全音楽譜出版社,,公開可
+W0599,松平頼暁,Rhymes for Gazzelloni,ガッツェローニのための韻,,Duo (Mixed),"Percussion, Flute","fl, (perc)",2,7',フルートと打楽器,Edizioni Suvini Zerboni,http://www.komp.jp/yoriaki.html,公開可
+W0600,松平頼暁,Crystal,クリスタル,,Ensemble (Mixed),"Glass Harp, Percussion","グラスハープ, 2 perc",,約7',グラスハープと2打楽器,,http://www.komp.jp/yoriaki.html,公開可
+W0601,松平頼暁,Salve Regina,サルヴェ・レジーナ,1981,Ensemble (Mixed),"Marimba, Vibraphone, Vocoder, Keyboard","2 key, vocorder（別表記：mar, vib, vocoder）",,約8',版・楽器表記の混在あり（要突合）,,http://www.komp.jp/yoriaki.html,公開可
+W0602,松平頼暁,Tenkai,展開,1981,Ensemble (Percussion Only),Percussion,perc ens.,,,打楽器アンサンブル,,http://www.komp.jp/yoriaki.html,公開可
+W0603,松平頼暁,Cores,コアーズ,1984,Ensemble (Percussion Only),Percussion,perc ensemble (要人数確認),,,打楽器アンサンブル,全音楽譜出版社,,公開可
+W0604,松平頼暁,Spectrum,スペクトラム,1998,Ensemble (Mixed),Percussion,chamber ens (含 perc),,,打楽器含有アンサンブル,全音楽譜出版社,,公開可
+W0605,松平頼暁,Archaeology,考古学,1981,Duo (Mixed),"Percussion, Voice",sop (perc),,7',声楽＋打楽器指定あり,Tokyo Art Service,http://www.komp.jp/yoriaki.html,公開可
+W0606,松平頼暁,Oscillation,オシレーション,1977,Concerto,"Marimba, Orchestra","mar, 3 orch",,16',マリンバ＋調律をずらした3群のオーケストラ（尾高賞）,,http://www.komp.jp/yoriaki.html,公開可
+W0607,権代敦彦,Wood Still Says Nothing (The Trees Still Say Nothing),木はやはりなにも言わない,,Solo,Marimba,"mar solo (5 oct., 4 mallets)",1,約13',第2版（5オクターブ改訂）あり,Schott Music (SJ 1155),https://www.schottjapan.com/news/2017/170512_181157.html,公開可
+W0608,権代敦彦,"Liebster Jesu, wir sind hier (Op.64)",最愛なるイエスよ、我等ここに集いて,2001,Solo,Marimba,mar solo,1,,加藤訓子委嘱初演,,https://www.kanagawa-ongakudo.com/d/kuniko2025_2,公開可
+W0609,権代敦彦,Omphalos (Op.100),臍,2006,Solo,Percussion,perc solo,1,,吉原すみれ委嘱初演,,https://www.kanagawa-ongakudo.com/d/kuniko2025_2,公開可
+W0610,権代敦彦,Light Vibration (Op.152),光のヴァイブレーション,2016,Solo,Vibraphone,vib solo,1,,會田瑞樹委嘱初演,,https://www.kanagawa-ongakudo.com/d/kuniko2025_2,公開可
+W0611,権代敦彦,Spiritual Voice of Rosewood (Op.189),ローズウッド霊歌,2022,Solo,Marimba,mar solo,1,,岩見玲奈委嘱初演,,https://www.kanagawa-ongakudo.com/d/kuniko2025_2,公開可
+W0612,権代敦彦,Vigilate! ~ choral for the End of Time (Op.190),世の終わりのためのコラール,2022,Solo,Marimba,mar solo,1,,マリンバ独奏,,https://www.kanagawa-ongakudo.com/d/kuniko2025_2,公開可
+W0613,権代敦彦,"Gone, gone, gone beyond (Op.192)","Gone, gone, gone beyond",2023,Solo,Percussion,perc solo,1,,新野将之委嘱初演,,https://www.kanagawa-ongakudo.com/d/kuniko2025_2,公開可
+W0614,権代敦彦,KODAMA (Op.84),木霊,2003,Duo (Percussion Only),Marimba,2 mar,2,,マリンバデュオ,,https://www.kanagawa-ongakudo.com/d/kuniko2025_2,公開可
+W0615,権代敦彦,"Au-delà de ""Si"" (Op.181)",”シ”の彼方に,2021,Duo (Percussion Only),"Marimba, Vibraphone","mar, vib",2,,マリンバ＆ヴィブラフォン,,https://www.kanagawa-ongakudo.com/d/kuniko2025_2,公開可
+W0616,権代敦彦,Libera Me (Op.4),リベラ・メ,1986,Duo (Mixed),"Percussion, Voice","sop, perc",2,,ソプラノと打楽器,,https://www.kanagawa-ongakudo.com/d/kuniko2025_2,公開可
+W0617,権代敦彦,Sæwol for Vibraphone and Strings Orchestra,Sæwol,,Concerto,"Vibraphone, Strings","vib solo, str orch",,,ヴィブラフォン独奏＋弦楽合奏,,https://www.youtube.com/watch?v=aYFV1Pfi794,公開可
+W0618,ペア・ノアゴー,Waves,ウェーヴス,1969,Solo,Percussion,perc solo,1,15',打楽器独奏代表作,Edition Wilhelm Hansen,https://www.wisemusicclassical.com/work/21730/Waves--Per-N%C3%B8rg%C3%A5rd/,公開可
+W0619,ペア・ノアゴー,Poème,ポエム,,Solo,"Marimba, Percussion",marimba or any percussion (1987 ded. Einar Nielsen),1,25',版・年次（1986/1987）要突合,Edition Wilhelm Hansen,https://www.wisemusicclassical.com/work/21735/Poeme--Per-N%C3%B8rg%C3%A5rd/,公開可
+W0620,ペア・ノアゴー,Arabesques,アラベスク,2011,Solo,Percussion,perc solo (ded. Christian Martinez),1,,打楽器独奏,Edition Wilhelm Hansen,https://www.sheetmusicplus.com/en/product/arabesques-22227894.html,公開可
+W0621,ペア・ノアゴー,I Ching,易経,1982,Solo,"Percussion, Vibraphone, Timpani","perc solo (4 movs: vib, timp, tomtoms, gongs)",1,,4楽章構成の打楽器独奏,Edition Wilhelm Hansen,https://www.wisemusicclassical.com/work/21734/I-Ching--Per-N%C3%B8rg%C3%A5rd/,公開可
+W0622,ペア・ノアゴー,A Drummer's Tale – Episode One,ドラマーの物語 第1話,,Solo,Percussion,perc solo,1,,連作・抜粋要確認,Edition Wilhelm Hansen,,公開可
+W0623,ペア・ノアゴー,Re-Percussion,リ・パーカッション,1991,Duo (Percussion Only),Percussion,2 perc (ded. Safri Duo),2,,打楽器二重奏（Echo-Zone関連）,Edition Wilhelm Hansen,https://www.all-sheetmusic.com/Sheetmusic/Per-Norgard-Percussion-Sheet-Music/,公開可
+W0624,ペア・ノアゴー,The Well-Tempered Percussionists,平均律打楽器奏者たち,,Duo (Percussion Only),Percussion,2 perc (3 pieces),2,,打楽器二重奏曲集,Edition Wilhelm Hansen,,公開可
+W0625,ペア・ノアゴー,Echo-Zone I–III,エコー・ゾーン I–III,,Duo (Percussion Only),Percussion,"2 perc (Resonances, Re-Percussion, Reminder)",2,,打楽器二重奏連作,Edition Wilhelm Hansen,https://www.all-sheetmusic.com/Sheetmusic/Per-Norgard-Percussion-Sheet-Music/,公開可
+W0626,ペア・ノアゴー,Sol møder måne: Dansen mellem stjerner,太陽と月の出会い：星々の間の踊り,2005,Ensemble (Mixed),Percussion,"2 perc, dancers",2,5',2打楽器とダンサー,Edition Wilhelm Hansen,https://www.all-sheetmusic.com/Sheetmusic/Per-Norgard-Percussion-Sheet-Music/,公開可
+W0627,ペア・ノアゴー,Tribute to Bali,バリへのオマージュ,,Ensemble (Percussion Only),Percussion,3 perc (orig. pf),3,約5-6',ピアノ原曲からの編曲,Edition Wilhelm Hansen,,公開可
+W0628,ペア・ノアゴー,Square and Round,スクエア・アンド・ラウンド,,Ensemble (Percussion Only),Percussion,6 perc (2 dances),6,約10-12',6打楽器アンサンブル,Edition Wilhelm Hansen,https://www.all-sheetmusic.com/Sheetmusic/Per-Norgard-Percussion-Sheet-Music/,公開可
+W0629,ペア・ノアゴー,Rondo for Six,6人のためのロンド,,Ensemble (Percussion Only),Percussion,6 perc,6,,6打楽器アンサンブル,Edition Wilhelm Hansen,,公開可
+W0630,ペア・ノアゴー,En Lys Time / A Light Hour,光の時間（Lys Time）,39692,Ensemble (Percussion Only),"Percussion, Open Instrumentation",variable perc ens (min. 10 players),10,約60',無限級数に基づく大規模打楽器アンサンブル,Edition Wilhelm Hansen,https://www.sheetmusicplus.com/en/product/light-hour-for-percussion-ensemble-21329858.html,公開可
+W0631,ペア・ノアゴー,Gendhing,ゲンディン,1980,Ensemble (Percussion Only),Percussion,perc ens,,,打楽器アンサンブル,Edition Wilhelm Hansen,,公開可
+W0632,ペア・ノアゴー,Ground (Solen er rund),グラウンド,1982,Ensemble (Percussion Only),Percussion,perc ens (orig. choral song),,,合唱曲からの編曲,Edition Wilhelm Hansen,,公開可
+W0633,ペア・ノアゴー,Zig Zag Sextet,ジグザグ・セクステット,1981,Ensemble (Percussion Only),Percussion,perc ens,,,打楽器アンサンブル,,,公開可
+W0634,ペア・ノアゴー,Arcana,アルカナ,1970,Ensemble (Mixed),"Percussion, Electronics","perc, el-guit, acc",,,打楽器含有室内楽,,,公開可
+W0635,ペア・ノアゴー,Proteus,プロテウス,1980,Duo (Mixed),"Percussion, Flute","fl, perc",2,,フルートと打楽器,,,公開可
+W0636,ペア・ノアゴー,Winter Music,冬の音楽,1998,Ensemble (Mixed),"Percussion, Organ","fl, cl, perc, org, guit, vc",,,打楽器含有室内楽,,,公開可
+W0637,ペア・ノアゴー,Libra,リーブラ,1973,Choral,"Vibraphone, Voice, Chorus","ten, choir, guit, 2 vib",,,声楽・合唱＋2ヴィブラフォン,,,公開可
+W0638,ペア・ノアゴー,For a Change (Til en forandring - Slagtøjskoncert nr. 1),打楽器協奏曲第1番,,Concerto,"Percussion, Orchestra","perc solo, orch (2.2.2.2/4.3.3.0/str)",1,26',易経に基づく打楽器協奏曲,Edition Wilhelm Hansen,https://www.wisemusicclassical.com/work/21643/For-a-Change--Per-N%C3%B8rg%C3%A5rd/,公開可
+W0639,ペア・ノアゴー,Bach to the Future,打楽器協奏曲第2番,1997,Concerto,"Percussion, Orchestra","2 perc, orch",2,,2打楽器協奏曲,Edition Wilhelm Hansen,,公開可
+W0640,三木稔,Time for Marimba,マリンバの時,1968,Solo,Marimba,marimba solo,1,10',世界的定番のマリンバ独奏,音楽之友社,http://www.m-miki.com/jp/work/list_marimba.html,公開可
+W0641,三木稔,Kite's Dream,カイトの見た夢,,Solo,Sanukite,sanukite solo,1,"6'20""",サヌカイト独奏（臼杵美智代委嘱）,三木音楽舎,http://www.m-miki.com/jp/work/list_marimba.html,公開可
+W0642,三木稔,To (Dotoh),擣（とう）,1967,Duo (Percussion Only),"Percussion, Nihon-taiko","2 perc（木鉦4, びんざさら, 大鼓, 大太鼓, 桶胴2, 締太鼓2, 妙八, 撥）",2,"5'30""",《四群のための形象》第4曲。国際版 Dotoh あり,全音楽譜出版社,http://www.m-miki.com/jp/work/list_marimba.html,公開可
+W0643,三木稔,"Participation I, II, III","パーティシペイション I, II, III",1972,Ensemble (Mixed),"Percussion, Japanese Instruments",日本楽器の二重奏（打楽器を加えると三重奏）,,各3',"邦楽器合奏教本（IV, V, VIと連作）",,http://www.m-miki.com/jp/work/list_marimba.html,公開可
+W0644,三木稔,"Participation IV, V, VI","パーティシペイション IV, V, VI",1973,Ensemble (Mixed),"Percussion, Japanese Instruments",日本楽器の二重奏（打楽器を加えると三重奏）,,各3',邦楽器合奏教本（I〜IIIの続編）,,http://www.m-miki.com/jp/work/list_marimba.html,公開可
+W0645,三木稔,Marimba Spiritual,マリンバ・スピリチュアル,1984,Ensemble (Percussion Only),"Marimba, Percussion","mar, 3 perc",4,15',1)魂鎮め 2)魂振り。世界的に上演される代表作,全音楽譜出版社,http://www.m-miki.com/jp/work/list_marimba.html,公開可
+W0646,三木稔,Cassiopeia Marimbana,Cassiopeia Marimbana,,Ensemble (Percussion Only),Marimba,5 mar,5,15',《カシオペア21》より2006年改定,GO FISH MUSIC,http://www.m-miki.com/jp/work/list_marimba.html,公開可
+W0647,三木稔,Z Conversion,Z 改造計画,2005,Ensemble (Percussion Only),"Percussion, Marimba, Vibraphone, Timpani",8 perc（Perc.1〜8詳細指定あり）,8,11',《Z協奏曲》関連の8打楽器編成,日本作曲家協議会 / GO FISH MUSIC,http://www.m-miki.com/jp/work/list_marimba.html,公開可
+W0648,三木稔,Tabai no Rondo,田舞のロンド,1980,Ensemble (Mixed),"Percussion, Japanese Instruments","fue, 3 shami, 8 perc",,7',邦楽器＋8打楽器,,http://www.m-miki.com/jp/work/list2.html,公開可
+W0649,三木稔,Awa no Tanuki-bayashi,阿波の狸囃子,1980,Ensemble (Mixed),"Percussion, Japanese Instruments, Voice","fue, shami, Japanese perc (Oo-danuko, Mame-danuko, Mokugyo)",,7',1982・83年に曲追加,,http://www.m-miki.com/jp/work/list_marimba.html,公開可
+W0650,三木稔,Yoshitsune-daiko,義経太鼓,1991,Ensemble (Percussion Only),"Nihon-taiko, Percussion","ほら貝, びんざさら・妙八, 締太鼓, 大太鼓, ウチワ太鼓",,4'以上,太鼓・邦打楽器作品,GO FISH MUSIC,http://www.m-miki.com/jp/work/list3.html,公開可
+W0651,三木稔,Kincho-daiko,金長太鼓,1991,Ensemble (Mixed),"Nihon-taiko, Japanese Instruments","尺八・篠笛, 鉦, 木魚, 豆狸鼓, 大狸鼓",,4'以上,太鼓・邦打楽器作品,GO FISH MUSIC,http://www.m-miki.com/jp/work/list3.html,公開可
+W0653,三木稔,East Arc,東の弧,2001,Ensemble (Mixed),"Marimba, Percussion, Strings","pipa, vn, vc, marimba-percussion",4,29',5楽章構成,,http://www.m-miki.com/jp/work/list_marimba.html,公開可
+W0654,三木稔,Somon III,相聞III,1988,Ensemble (Mixed),"Marimba, Voice","mar, pf, sop",3,15',語りと歌＋マリンバ・ピアノ,日本作曲家協議会 / GO FISH MUSIC,http://www.m-miki.com/jp/work/list_marimba.html,公開可
+W0655,三木稔,THE MOLE'S TALE,もぐらの物語,,Choral,"Percussion, Chorus","male chorus, perc",,"25'00""",男声合唱＋打楽器,全音楽譜出版社,,公開可
+W0656,三木稔,Concerto for Marimba and Orchestra,マリンバとオーケストラの協奏曲,1969,Concerto,"Marimba, Orchestra","marimba solo, orch (3-3-3-2, 4-3-3-1, 4 perc, hp, str)",1,23',第2楽章エンディングA/Bあり,Norsk Musikforlag,http://www.m-miki.com/jp/work/list_marimba.html,公開可
+W0658,三木稔,Concerto Z,Z協奏曲,1992,Concerto,"Marimba, Percussion, Orchestra","mar solo, perc solo, orch (3-3-3-3, 4-3-3-1, perc, hp, str)",2,17'-22',Safri Duo 関連の二重協奏的編成,Norsk Musikforlag,http://www.m-miki.com/jp/work/list3.html,公開可
+W0660,伊福部昭,Pastoral Dialogue on Ainu Epics,アイヌの叙事詩による対話体牧歌,,Duo (Mixed),"Timpani, Voice","sop, timp (4台／当初コンガ構想)",2,,アイヌ伝承詩による独唱＋ティンパニ,,https://www.youtube.com/watch?v=z2WQ5qbkJq8,公開可
+W0662,伊福部昭,Lauda Concertata,オーケストラとマリムバのためのラウダ・コンチェルタータ,1976,Concerto,"Marimba, Orchestra","mar solo, orch (picc, 2fl, 2ob, ca, 2cl, bcl, 2fg, cfg, 4hn, 3tpt, 3tbn, tba, timp, 3 tom-tom, BD, str 等)",1,,安倍圭子委嘱・初演,音楽之友社,https://shinkyo.org/notes/p224-4,公開可
+W0663,伊福部昭,Rondo in Burlesque,倭太鼓とオーケストラのためのロンド・イン・ブーレスク,1983,Concerto,"Nihon-taiko, Orchestra","倭太鼓, orch",1,,1972年吹奏楽版からの編作,,http://salida1.web.fc2.com/ifukubeakiranozyunnongakurondoinburlesque.html,公開可
+W0664,伊福部昭,"Japanese Drums ""Jakomoko Janko"" (Concert Ver.)",日本の太鼓「ジャコモコ・ジャンコ」,1984,Concerto,"Nihon-taiko, Percussion, Orchestra","日本の太鼓 / perc, orch",,,1951年バレエ音楽の演奏会用改作,,,公開可
+W0665,一柳慧,Portrait of Forest,森の肖像,1983,Solo,Marimba,mar solo,1,,マリンバ独奏代表作,Schott Music,,公開可
+W0666,一柳慧,The Source,源流,1989,Solo,Marimba,mar solo,1,,マリンバ独奏,Schott Music,,公開可
+W0667,一柳慧,Paganini Personal (Chamber),パガニーニ・パーソナル,1982,Duo (Mixed),"Marimba, Piano","mar, pf",2,,1983–86年オケ版・2011年vn+pf版へ展開,Schott Music,,公開可
+W0668,一柳慧,Dimensions,ディメンションズ,1979,Duo (Mixed),"Organ, Percussion","org, perc",2,,オルガンと打楽器の二重奏,Schott Music,,公開可
+W0669,一柳慧,"Time in Tree, Time in Water",樹の時・水の時,1981,Duo (Mixed),"Percussion, Piano","perc, pf",2,,打楽器とピアノの二重奏,,,公開可
+W0670,一柳慧,Cosmos of Coexistence,共生のコスモス,1992,Duo (Mixed),"Marimba, Piano","mar, pf",2,,マリンバとピアノの二重奏,,,公開可
+W0671,一柳慧,Wind Trace,風の軌跡,1984,Ensemble (Percussion Only),"Marimba, Vibraphone, Percussion","3 keyboard perc (P1 mar/vib/cym, P2 mar, P3 mar/cym)",3,13',SJ 1031。3人打楽器アンサンブル,Schott Music,,公開可
+W0672,一柳慧,Perspectives II,パースペクティヴ II,1996,Ensemble (Percussion Only),"Marimba, Vibraphone, Percussion","perc (cym/glsp, mar, mokusho, roto-tom, tam-t, 2 tom-t, vib)",,,SJ 1097。打楽器作品,Schott Music,,公開可
+W0673,一柳慧,"Variation ""White Nights""",変奏曲「白夜」,2006,Ensemble (Percussion Only),Percussion,perc ensemble,,,打楽器アンサンブル,,,公開可
+W0674,一柳慧,Trio Interlink,トリオ・インターリンク,1990,Ensemble (Mixed),"Violin, Piano, Vibraphone, Marimba, Percussion","vn, pf, perc (vib, tom-t, mar, cym, tam-t, mokusho)",3,13',SJ 1068。室内楽三重奏,Schott Music,,公開可
+W0675,一柳慧,Recurrence,リカレンス,1979,Ensemble (Mixed),"Flute, Clarinet, Harp, Piano, Strings, Percussion","fl, cl, perc, hp, pf, vn, vc",7,14',室内楽編成,Schott Music,,公開可
+W0676,一柳慧,Wa,和,1981,Ensemble (Mixed),"Japanese Instruments, Piano, Percussion","13-koto, 17-koto, pf, perc",4,,邦楽器＋ピアノ＋打楽器,,,公開可
+W0677,一柳慧,Aquascape,アクアスケープ,1992,Ensemble (Mixed),"Marimba, Flute, Piano, Percussion","mar, fl, pf, 2 perc",5,,マリンバ・2打楽器を含む五重奏,,,公開可
+W0678,一柳慧,Circular Space,サーキュラー・スペース,2008,Ensemble (Mixed),"Flute, Clarinet, Cello, Piano, Percussion","fl, cl, vc, pf, perc",5,,打楽器を含む五重奏,,,公開可
+W0679,一柳慧,In the Reflection of Lighting Image,光の反映,1980,Concerto,"Percussion, Orchestra","perc, orch",,,打楽器とオーケストラ,Schott Music,,公開可
+W0680,一柳慧,Time Surrounding,時の輪郭,1984,Concerto,"Percussion, Orchestra","perc, orch",,,打楽器とオーケストラ,Schott Music,,公開可
+W0681,一柳慧,Paganini Personal (Orchestra),パガニーニ・パーソナル（管弦楽版）,,Concerto,"Marimba, Orchestra","mar, orch",1,,1982年デュオ版の管弦楽展開,Schott Music,,公開可
+W0682,一柳慧,Concertino,コンチェルティーノ,,Concerto,"Percussion, Strings","2 perc (timp, xyl, vib, mar, sus cym, tam-t, s.d, b.d, flex, r.toms), str (max.12.10.8.6.4)",2,18',2打楽器＋弦楽合奏,Schott Music,,公開可
+W0683,一柳慧,Double Concerto for Violin and Shamisen with strings and percussion,ヴァイオリンと三味線のための二重協奏曲,2021,Concerto,"Violin, Shamisen, Percussion, Strings","vn, 三味線, 4 perc (xyl, vib, mar, cym, tam-t, s.d, b.d), str",2,18',4打楽器群を含む二重協奏曲,Schott Music,,公開可
+W0684,糀場富美子,THE LETTERS OF PORTUGUESE NUN,ぽるとがるぶみ メゾソプラノと打楽器のために,,Duo (Mixed),"Percussion, Mezzo-Soprano","MS, perc",2,"17'00""",メゾソプラノ＋打楽器,全音楽譜出版社,https://www.zen-on.co.jp/movie/detail/512/,公開可
+W0685,糀場富美子,MAY THE SEA SLUMBER for Vibraphone,ねむりの海へ ヴィブラフォンのために,2013,Solo,Vibraphone,vib,1,"7'00""",2014年5月8日初演,全音楽譜出版社,https://sheetmusic.jp.yamaha.com/products/4511005086488,公開可
+W0686,糀場富美子,Paracelsus's Laboratory,パラケルススの部屋 —フルートと打楽器のために—,2005,Duo (Mixed),"Flute, Percussion","fl, perc",2,"9'00""",2005年3月6日初演。2025年2月個展演奏記録あり,,https://www.suntory.co.jp/sfa/music/publication/pdf/list2006.pdf,公開可
+W0687,糀場富美子,Tokaidochu Hizakurige,東海道中膝栗毛――発端から日坂まで,1998,Ensemble (Mixed),"Percussion, Piano, Voice","sop, ten, bar, perc, pf",5,,声楽3＋打楽器1＋ピアノ1,,,公開可
+W0690,Michael Burritt,Caritas,,,Solo,Marimba,mar solo,1,,3楽章構成の独奏マリンバ作品,Mostly Marimba / TekPercussion,https://mostlymarimba.com/composer/michael-burritt/,公開可
+W0691,Michael Burritt,Azure,,,Solo,Marimba,mar solo,1,,マリンバ独奏,TekPercussion,"http://perctek.com/index.php?title=Burritt,_Michael",公開可
+W0692,Michael Burritt,Fermo,,,Solo,Marimba,mar solo,1,,マリンバ独奏,TekPercussion,"http://perctek.com/index.php?title=Burritt,_Michael",公開可
+W0693,Michael Burritt,Four Movements for Marimba,,,Solo,Marimba,mar solo,1,,LudwigMasters,Alfred Music / TekPercussion,https://www.alfred.com/collections/michael-burritt-sheet-music,公開可
+W0694,Michael Burritt,I Gabbiani,,,Solo,Marimba,mar solo,1,,マリンバ独奏,TekPercussion,"http://perctek.com/index.php?title=Burritt,_Michael",公開可
+W0695,Michael Burritt,Marimbetudes,,,Solo,Marimba,mar solo,1,,練習曲集,TekPercussion,"http://perctek.com/index.php?title=Burritt,_Michael",公開可
+W0696,Michael Burritt,Marimbetudes II,,,Solo,Marimba,mar solo,1,,連作（第2集）,TekPercussion,"http://perctek.com/index.php?title=Burritt,_Michael",公開可
+W0697,Michael Burritt,October Night,,1986,Solo,Marimba,mar solo (4.3-oct),1,c. 9:00,LudwigMasters,Alfred Music / TekPercussion,http://perctek.com/index.php?title=October_Night,公開可
+W0698,Michael Burritt,Preludes 1–5,,,Solo,Marimba,mar solo,1,,連作（Prelude 6＝The Offering 参照）,TekPercussion,"http://perctek.com/index.php?title=Burritt,_Michael",公開可
+W0699,Michael Burritt,The Offering (Prelude 6),,,Solo,Marimba,mar solo（伴奏版あり）,1,,Scirocco とともに伴奏＋Halu 付随版あり,Mostly Marimba / TekPercussion,https://mostlymarimba.com/composer/michael-burritt/,公開可
+W0700,Michael Burritt,Scirocco,,,Solo,Marimba,mar solo（伴奏版あり）,1,,The Offering とともに伴奏＋Halu 付随版あり,Mostly Marimba / TekPercussion,https://mostlymarimba.com/composer/michael-burritt/,公開可
+W0701,Michael Burritt,Etude No. 4,,,Solo,Marimba,"mar (4.5-oct, 4-mallet)",1,"2'00""","連作（Etudes No. 4, 5, 6 参照）",C. Alan Publications,,公開可
+W0702,Michael Burritt,"Etudes No. 5, 6",,,Solo,Marimba,mar solo,1,,連作,TekPercussion,"http://perctek.com/index.php?title=Burritt,_Michael",公開可
+W0703,Michael Burritt,Shadow Chaser (Solo),,,Solo,Marimba,mar solo,1,,アンサンブル版（Shadow Chasers）あり,TekPercussion,"http://perctek.com/index.php?title=Burritt,_Michael",公開可
+W0704,Michael Burritt,Cooper,,,Solo,Snare Drum,SD solo,1,,スネアドラム独奏,TekPercussion,"http://perctek.com/index.php?title=Burritt,_Michael",公開可
+W0705,Michael Burritt,Solo for Snare Drum (2012 Atlanta Competition),,2012,Solo,Snare Drum,SD solo,1,,限定版（Cooper との同異要確認）,Mostly Marimba,https://mostlymarimba.com/composer/michael-burritt/,公開可
+W0706,Michael Burritt,Sticks of Eloquence,,,Solo,Multi-Percussion,multi-perc solo,1,,LudwigMasters,Alfred Music / TekPercussion,https://www.alfred.com/collections/michael-burritt-sheet-music,公開可
+W0707,Michael Burritt,The Fragile Corridor,,,Solo,"Marimba, Vibraphone, Electronics","mar/vib solo, electronics",1,,電子音響併用ソロ,Mostly Marimba,https://mostlymarimba.com/composer/michael-burritt/,公開可
+W0708,Michael Burritt,Out of the Blue,,,Duo (Mixed),"Marimba, Piano","mar, pf",2,,マリンバ＋ピアノ,TekPercussion,"http://perctek.com/index.php?title=Burritt,_Michael",公開可
+W0709,Michael Burritt,Clear Midnight,,,Duo (Mixed),"Marimba, Percussion","mar, perc duo（Escape X 委嘱）",2,,デュオ作品,Mostly Marimba,https://mostlymarimba.com/composer/michael-burritt/,公開可
+W0710,Michael Burritt,Tuscany,,,Duo (Percussion Only),Marimba,mar(2),2,,マリンバ二重奏,Mostly Marimba,https://mostlymarimba.com/composer/michael-burritt/,公開可
+W0711,Michael Burritt,Fandango13,,,Ensemble (Percussion Only),Percussion,perc(6),6,,6人打楽器アンサンブル,,,公開可
+W0712,Michael Burritt,Shadow Chasers (Ensemble),,,Ensemble (Percussion Only),"Marimba, Vibraphone, Crotales, Percussion","mar solo, perc(4–6)",,"12'00""",Shadow Chaser のアンサンブル版,C. Alan / Steve Weiss,https://www.steveweissmusic.com/products/burritt-shadow-chaserssp-m-b-v-crotales-p,公開可
+W0713,Michael Burritt,Rounders,,,Ensemble (Percussion Only),"Marimba, Percussion","mar, perc(3)",4,,マリンバ＋打楽器三重奏,TekPercussion,"http://perctek.com/index.php?title=Burritt,_Michael",公開可
+W0714,Michael Burritt,Timeless (Percussion Ensemble Version),,,Ensemble (Percussion Only),"Marimba, Percussion","mar (5-oct) / solo perc, perc ensemble",,"15'30""",打楽器アンサンブル版,C. Alan Publications,,公開可
+W0715,Michael Burritt,To the Nines,,,Ensemble (Percussion Only),"Marimba, Percussion","mar, perc(3)",4,,マリンバ＋打楽器三重奏,TekPercussion,"http://perctek.com/index.php?title=Burritt,_Michael",公開可
+W0716,Michael Burritt,Willow,,,Ensemble (Percussion Only),"Marimba, Percussion","mar, perc(4)",5,,マリンバ＋打楽器四重奏,TekPercussion,"http://perctek.com/index.php?title=Burritt,_Michael",公開可
+W0717,Michael Burritt,MAG7: Rhapsody No. 1,,,Ensemble (Percussion Only),Percussion,perc(7),7,,2017年PASIC初演・打楽器七重奏,Mostly Marimba / TekPercussion,https://mostlymarimba.com/composer/michael-burritt/,公開可
+W0718,Michael Burritt,Marimba Quartet,,,Ensemble (Percussion Only),Marimba,mar(4),4,,マリンバ四重奏,Mostly Marimba,https://mostlymarimba.com/composer/michael-burritt/,公開可
+W0719,Michael Burritt,180,,,Ensemble (Percussion Only),Marimba,mar(4),4,,マリンバ四重奏,Mostly Marimba,https://mostlymarimba.com/composer/michael-burritt/,公開可
+W0721,Michael Burritt,Dex for Percussion Quartet,,,Ensemble (Percussion Only),Percussion,perc(4),4,,打楽器四重奏,Mostly Marimba,https://mostlymarimba.com/composer/michael-burritt/,公開可
+W0722,Michael Burritt,Waking Dreams,,,Ensemble (Percussion Only),"Marimba, Percussion","mar, perc(5)",6,,マリンバ＋打楽器五重奏,TekPercussion,"http://perctek.com/index.php?title=Burritt,_Michael",公開可
+W0723,Michael Burritt,Home,,,Ensemble (Percussion Only),Percussion,perc ensemble（Nexus 委嘱・3楽章）,,c. 20:00,Home Trilogy の母体作品,Mostly Marimba,https://mostlymarimba.com/product/home-trilogy-by-michael-burritt/,公開可
+W0724,Michael Burritt,White Pines (Home Trilogy Mov. 2 / Sextet Ver.),,2015,Ensemble (Percussion Only),"Marimba, Vibraphone, Bells, Crotales, Percussion","mar solo, perc(6)",7,,Home 第2楽章のPASIC 2015六重奏版,Mostly Marimba,https://mostlymarimba.com/product/white-pines-marimba-and-percussion-sextet-by-michael-burritt/,公開可
+W0725,Michael Burritt,Traveling Music,,,Ensemble (Mixed),"Percussion, Horn","perc(8), hn",9,,打楽器八重奏＋ホルン,TekPercussion,"http://perctek.com/index.php?title=Burritt,_Michael",公開可
+W0726,Michael Burritt,Spero,,,Ensemble (Mixed),"Snare Drum, Percussion, Piano","SD solo, perc(4), pf",6,,ソロドラマー＋打楽器四重奏＋ピアノ,Mostly Marimba,https://mostlymarimba.com/composer/michael-burritt/,公開可
+W0727,Michael Burritt,Concerto for Marimba and Chamber Orchestra,,,Concerto,"Marimba, Chamber Orchestra","mar solo, chamber orch (6+ players)",1,,ピアノ伴奏譜版あり,Mostly Marimba,https://mostlymarimba.com/product/concerto-for-marimba-and-chamber-orchestra-by-michael-burritt/,公開可
+W0728,Michael Burritt,Duo Concertante (Concerto for Percussion and Clarinet),,,Concerto,"Percussion, Clarinet, Wind Ensemble","perc, cl, wind ensemble",2,,pf還元譜版あり,Mostly Marimba / TekPercussion,"http://perctek.com/index.php?title=Burritt,_Michael",公開可
+W0729,吉松隆,"Birdscape, Op.20",バードスケイプ,1984,Solo,Marimba,mar solo,1,,Op.20。マリンバ独奏作品,要照合,https://ja.wikipedia.org/wiki/%E5%90%89%E6%9D%BE%E9%9A%86%E3%81%AE%E6%A5%BD%E6%9B%B2%E4%B8%80%E8%A6%A7,公開可
+W0730,吉松隆,"Bird Rhythm, Op.46",鳥リズム,1991,Ensemble (Percussion Only),Percussion,perc(3),3,,Op.46。3打楽器アンサンブル,要照合,https://ja.wikipedia.org/wiki/%E5%90%89%E6%9D%BE%E9%9A%86%E3%81%AE%E6%A5%BD%E6%9B%B2%E4%B8%80%E8%A6%A7,公開可
+W0731,吉松隆,"Mimic Bird Comic, Op.63",ミミックバード・コミック,1995,Ensemble (Mixed),"Horn, Percussion","hn, perc",2,,Op.63。ホルンと打楽器,要照合,https://ja.wikipedia.org/wiki/%E5%90%89%E6%9D%BE%E9%9A%86%E3%81%AE%E6%A5%BD%E6%9B%B2%E4%B8%80%E8%A6%A7,公開可
+W0732,吉松隆,"While the Angels are Dozing..., Op.73",天使はまどろみながら...,1998,Ensemble (Mixed),"Percussion, Strings","perc, str",,,Op.73。打楽器と弦楽,要照合,https://ja.wikipedia.org/wiki/%E5%90%89%E6%9D%BE%E9%9A%86%E3%81%AE%E6%A5%BD%E6%9B%B2%E4%B8%80%E8%A6%A7,公開可
+W0733,吉松隆,"Three Exotic Songs, Op.89a",3つの異郷の歌,2002,Ensemble (Mixed),"Saxophone, Guitar, Shakuhachi, Shamisen, Koto, Percussion","sax, gt, shakuhachi, shamisen, 20-gen koto, perc",6,,Op.89a。混合アンサンブル,要照合,https://ja.wikipedia.org/wiki/%E5%90%89%E6%9D%BE%E9%9A%86%E3%81%AE%E6%A5%BD%E6%9B%B2%E4%B8%80%E8%A6%A7,公開可
+W0734,吉松隆,"Cheshire-Cat-like Partita, Op.94",チェシャねこ風パルティータ,2005,Duo (Mixed),"Percussion, Piano","perc, pf",2,,Op.94。打楽器とピアノ,要照合,https://ja.wikipedia.org/wiki/%E5%90%89%E6%9D%BE%E9%9A%86%E3%81%AE%E6%A5%BD%E6%9B%B2%E4%B8%80%E8%A6%A7,公開可
+W0735,吉松隆,"Bird Polyrhythm, Op.106",鳥ポリリズム,2008,Solo,Percussion,perc solo,1,,Op.106。打楽器独奏,要照合,https://ja.wikipedia.org/wiki/%E5%90%89%E6%9D%BE%E9%9A%86%E3%81%AE%E6%A5%BD%E6%9B%B2%E4%B8%80%E8%A6%A7,公開可
+W0736,吉松隆,"Marimba Concerto ""Bird Rhythmics"", Op.109",マリンバ協奏曲〈バードリズミクス〉,2010,Concerto,"Marimba, Percussion, Orchestra","solo mar, 2.2.2.2-4.2.3.0-perc(4)-str",1,"25'00""",三村奈々絵委嘱（2010年11月27日初演・DENON録音）,全音楽譜出版社,https://www.zen-on.co.jp/publishing/cr/composers/works/detail/1510/,公開可
+W0737,岸野末利加,Satsuki (May),,2000,Ensemble (Mixed),"Percussion, Brass, Mixed Choir","mixed choir, 2 trumpets, trombone, 2 percussionists",,,Phase 2 確定候補（原典）,SZ Sugar,https://malika-kishino.com/,公開可
+W0738,岸野末利加,Himmelwärts / Vers le ciel,,2006,Ensemble (Mixed),"Percussion, Woodwinds, Strings","flute, percussion, violin, viola and cello",5,,Phase 2 確定候補（原典・親作品）,SZ Sugar,https://malika-kishino.com/,公開可
+W0739,岸野末利加,Himmelwärts II / Vers Le Ciel II,,2007,Ensemble (Mixed),"Percussion, Woodwinds, Strings","flute, percussion and 16 strings",,,Phase 2 確定候補（編曲・親：Himmelwärts）,SZ Sugar,https://malika-kishino.com/,公開可
+W0740,岸野末利加,Erwachen,,2007,Ensemble (Mixed),"Percussion, Woodwinds, Koto","great bass recorder, bass koto and percussion",3,,Phase 2 確定候補（原典・親作品）,SZ Sugar,https://malika-kishino.com/,公開可
+W0741,岸野末利加,Erwachen II,,2008,Ensemble (Mixed),"Percussion, Woodwinds, Koto","bass flute, bass koto and percussion",3,,Phase 2 確定候補（改訂/編曲・親：Erwachen）,SZ Sugar,https://malika-kishino.com/,公開可
+W0742,岸野末利加,Lebensfunke,,2007,Solo,"Percussion, Electronics",bass drum and electronics,1,,Phase 2 確定候補（原典・親作品）,SZ Sugar,https://malika-kishino.com/,公開可
+W0743,岸野末利加,Lebensfunke II,,2010,Solo,"Percussion, Electronics","bass drum, 8-ch live electronics",1,,Phase 2 確定候補（改訂/編曲・親：Lebensfunke）,Edizioni Suvini Zerboni（要照合）,https://en.wikipedia.org/wiki/Malika_Kishino,公開可
+W0744,岸野末利加,Rayons Crépusculaires,薄明光線,,Ensemble (Mixed),"Percussion, Electronics","bass drum, large ensemble in 3 groups and 8-channel live electronics",15,,Phase 2 確定候補（原典）,SZ Sugar,https://malika-kishino.com/,公開可
+W0745,岸野末利加,Aqua vitae,,2008,Ensemble (Mixed),"Percussion, Piano, Electronics","two pianos, two (water) percussions and 8-channel live electronics",4,,Phase 2 確定候補（原典）,SZ Sugar,https://malika-kishino.com/,公開可
+W0746,岸野末利加,Vague de Passion,,2010,Duo (Percussion Only),"Marimba, Vibraphone",marimbaphone and vibraphone,2,,Phase 2 確定候補（原典）,SZ Sugar,https://malika-kishino.com/,公開可
+W0747,岸野末利加,Ichimai-Kishohmon,,2011,Ensemble (Mixed),"Percussion, Koto, Woodwinds, Strings, Mixed Choir","mixed choir, Buddhist priests, Sho, Hichiriki, 20-string Koto, percussion, string trio",,,Phase 2 確定候補（原典）,SZ Sugar,https://malika-kishino.com/,公開可
+W0748,岸野末利加,Monochromer Garten III,単彩の庭 III,2011,Solo,Timpani,timpani,1,,Phase 2 確定候補（原典・連作 Monochromer Garten）,SZ Sugar,https://www.stretta-music.de/en/kishino-monochromer-garten-iii-2011-per-timpani-8-ca-nr-832716.html,公開可
+W0749,岸野末利加,Monochromer Garten VII,単彩の庭 VII,2015,Duo (Mixed),"Percussion, Recorder",recorder and percussion,2,,Phase 2 確定候補（原典・連作 Monochromer Garten）,SZ Sugar,https://malika-kishino.com/,公開可
+W0750,岸野末利加,"Holz, Fell, Metall",,2026,Concerto,Percussion,percussion and 8 players,9,,TROMP国際打楽器コンクール2026 ファイナル課題曲,SZ Sugar,https://malika-kishino.com/,公開可
+W0751,岸野末利加,Lebensfunke (rev. 2010),,2010,Solo,"Percussion, Electronics","bass drum, electronics",1,,Phase 2 要判定（△）保留分。2007年原典の改訂版。Lebensfunke II との重複・親子関係要確認,Edizioni Suvini Zerboni（要照合）,https://en.wikipedia.org/wiki/Malika_Kishino,公開可
+W0756,岸野末利加,Viola,ヴィオラ（菫）〜打楽器独奏のための,,Solo,Percussion,for percussion,1,,Phase 3 逆引き追補・保留分。2016年11月初演記録あり。作曲年・演奏時間・出版／レンタル先要確認,SZ Sugar,https://malika-kishino.com/,公開可
+W0757,岸野末利加,Oud,,,Concerto,"Marimba, Piano, Ensemble","Double Concerto for Marimba, Piano and Ensemble",,,,SZ Sugar,https://malika-kishino.com/,公開可
+W0758,岸野末利加,Percussion Concerto,打楽器コンチェルト,,Concerto,"Percussion, Orchestra",for percussion and orchestra,,,フィルハーモニー・エッセン委嘱,SZ Sugar,https://malika-kishino.com/,公開可
+W0759,岸野末利加,Oud II,,,Concerto,"Marimba, Piano, Ensemble","Double Concerto for Marimba, Piano and Ensemble",,,,SZ Sugar,https://malika-kishino.com/,公開可
+W0760,岸野末利加,Sensitive Chaos,,,Ensemble (Mixed),"Electric Guitar, Trumpet, Trombone, Percussion, Piano, Cello","for electric guitar, trumpet, trombone, 2 percussionists, piano and cello",7,,,SZ Sugar,https://malika-kishino.com/,公開可
+W0761,岸野末利加,Sange,散華 ―平義久の追憶に―,2016,Ensemble (Percussion Only),Percussion,for six percussionists,6,"15'00""",フランス文化省委嘱・ストラスブール打楽器グループ初演,SZ Sugar,https://malika-kishino.com/,公開可
+W0762,岸野末利加,Air Song II,,,Ensemble (Mixed),"Organ, Japanese Traverse Flute, Hichiriki, Sho, Percussion","for organ, Japanese traverse flute, Hichiriki, Sho and 2 Japanese percussionists",6,,,SZ Sugar,https://malika-kishino.com/,公開可
+W0763,岸野末利加,Aqua Vitae II,,,Ensemble (Mixed),"Alto Flute, Bass Clarinet, Percussion, Violin, Cello","for alto flute, bass clarinet, percussion, violin and cello",5,,,SZ Sugar,https://malika-kishino.com/,公開可
+W0764,岸野末利加,Cosmic Tree,,,Ensemble (Mixed),"Marimba, Strings",for Marimba and String Quartet,5,,,SZ Sugar,https://malika-kishino.com/,公開可
+W0765,岸野末利加,Monochromer Garten XI,単彩の庭 XI,,Ensemble (Mixed),"Recorder, Organ, Percussion","for recorder, organ and 2 Japanese percussionists",4,,,SZ Sugar,https://malika-kishino.com/,公開可
+W0766,岸野末利加,Ha-Mon (Ripples),波紋,,Ensemble (Mixed),"Shamisen, Shakuhachi, Koto, Japanese Percussion","for Shamisen, Shakuhachi, 25-stringed Koto and Japanese Percussion (Hōgaku Hayashi)",,,,SZ Sugar,https://malika-kishino.com/,公開可
+W0767,岸野末利加,Fragrant Wood,,,Solo,Marimba,for marimba solo,1,,,SZ Sugar,https://malika-kishino.com/,公開可
+W0768,岸野末利加,SHADES,,,Other,"Flute, Percussion, Dancers, Video, Lighting","Sept états entre l'ombre et la lumière · for flute, percussion, dancers, video and lighting",,,,SZ Sugar,https://malika-kishino.com/,公開可
