@@ -1,0 +1,1318 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>打楽器作品データベース</title>
+  <style>
+    :root {
+      --bg:#f5f7fb;
+      --card:#fff;
+      --text:#111827;
+      --muted:#6b7280;
+      --accent:#1d4ed8;
+      --accent-soft:#eff6ff;
+      --border:#e5e7eb;
+      --fav:#d97706;
+      --fav-soft:#fef3c7;
+    }
+    * { box-sizing: border-box; }
+    body { margin:0; font-family: system-ui, -apple-system, sans-serif; background:var(--bg); color:var(--text); }
+
+    /* 上部固定ナビ */
+    .topbar {
+      background:#fff; border-bottom:1px solid var(--border);
+      position:sticky; top:0; z-index:20; padding:10px 16px;
+    }
+    .wrap { max-width:980px; margin:0 auto; }
+    .topbar-inner {
+      display:flex; align-items:center; justify-content:space-between; gap:10px; flex-wrap:wrap;
+    }
+    .site-title {
+      margin:0; font-size:1.1rem; font-weight:800; cursor:pointer; color:var(--text);
+    }
+    .nav-tabs { display:flex; gap:6px; }
+    .nav-tab {
+      border:1px solid var(--border); background:#f9fafb; color:#374151;
+      border-radius:999px; padding:6px 13px; font-size:0.84rem; font-weight:600; cursor:pointer;
+    }
+    .nav-tab.active { background:var(--accent); color:#fff; border-color:var(--accent); }
+
+    /* フィルターパネル */
+    .filter-panel {
+      background:#fff; border-bottom:1px solid var(--border); padding:14px 16px;
+    }
+    .controls { display:grid; grid-template-columns:1fr; gap:8px; }
+    @media (min-width:640px) {
+      .controls { grid-template-columns: 2fr 1fr 1fr; }
+    }
+    @media (min-width:860px) {
+      .controls { grid-template-columns: 2fr 1fr 1fr 1fr 1fr; }
+    }
+    input, select {
+      width:100%; padding:10px 12px; border:1px solid var(--border);
+      border-radius:10px; font-size:0.94rem; background:#fff; color:var(--text);
+    }
+
+    .sub-controls {
+      display:flex; gap:8px; margin-top:10px; flex-wrap:wrap; align-items:center;
+    }
+    .sub-controls select { width:auto; min-width:170px; padding:7px 10px; font-size:0.84rem; }
+    .action-btn {
+      border:1px solid var(--border); background:#fff; color:#374151;
+      border-radius:9px; padding:7px 11px; font-size:0.82rem; font-weight:600;
+      cursor:pointer; display:inline-flex; align-items:center; gap:5px;
+    }
+    .action-btn:hover { background:#f9fafb; }
+    .action-btn.fav-active {
+      background:var(--fav-soft); border-color:#f59e0b; color:#92400e;
+    }
+    .action-btn.primary {
+      border-color:var(--accent); color:var(--accent); background:var(--accent-soft);
+    }
+
+    /* タグエリア */
+    .tags-bar {
+      display:flex; align-items:center; justify-content:space-between; gap:8px;
+      margin-top:12px; flex-wrap:wrap;
+    }
+    .tags-label { font-size:0.78rem; color:var(--muted); font-weight:600; }
+    .tags-actions { display:flex; gap:6px; }
+    .mini-btn {
+      border:1px solid var(--border); background:#f9fafb; color:#374151;
+      border-radius:8px; padding:4px 9px; font-size:0.76rem; cursor:pointer;
+    }
+    .tags {
+      display:flex; gap:6px; margin-top:6px;
+      overflow-x:auto; padding-bottom:4px; -webkit-overflow-scrolling:touch;
+    }
+    .tags.expanded { flex-wrap:wrap; overflow-x:visible; }
+    .tag-btn {
+      flex:0 0 auto;
+      border:1px solid var(--border); background:#fff; color:#374151;
+      border-radius:999px; padding:6px 11px; font-size:0.8rem; cursor:pointer;
+      display:inline-flex; align-items:center; gap:5px; transition:.15s;
+    }
+    .tag-btn .cnt { color:var(--muted); font-size:0.74rem; }
+    .tag-btn.active {
+      background:var(--accent); color:#fff; border-color:var(--accent); font-weight:600;
+    }
+    .tag-btn.active .cnt { color:#dbeafe; }
+
+    /* メイン領域 */
+    main { padding:16px; }
+    .meta {
+      color:var(--muted); font-size:0.88rem; margin-bottom:12px;
+      display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:8px;
+    }
+    .banner {
+      background:var(--fav-soft); border:1px solid #fcd34d; color:#78350f;
+      border-radius:10px; padding:10px 12px; font-size:0.84rem; margin-bottom:12px;
+      display:flex; align-items:center; justify-content:space-between; gap:8px; flex-wrap:wrap;
+    }
+    .list { display:grid; gap:10px; }
+
+    /* 作品カード */
+    .card {
+      background:var(--card); border:1px solid var(--border); border-radius:12px;
+      padding:14px; cursor:pointer; position:relative;
+    }
+    .card:hover { border-color:#bfdbfe; }
+    .card-head { display:flex; align-items:flex-start; justify-content:space-between; gap:10px; }
+    .card-title { font-weight:700; font-size:1rem; line-height:1.4; }
+    .card-sub { color:var(--muted); font-size:0.86rem; margin-top:4px; display:flex; flex-wrap:wrap; gap:6px; align-items:center; }
+    .composer-link {
+      color:var(--accent); font-weight:600; text-decoration:none; border-bottom:1px dotted transparent;
+    }
+    .composer-link:hover { border-bottom-color:var(--accent); }
+    .fav-btn {
+      flex:0 0 auto; border:1px solid var(--border); background:#fff; color:#9ca3af;
+      border-radius:8px; width:34px; height:34px; font-size:1.1rem; line-height:1;
+      cursor:pointer; display:inline-flex; align-items:center; justify-content:center;
+    }
+    .fav-btn.active { background:var(--fav-soft); border-color:#f59e0b; color:var(--fav); }
+
+    .pills { display:flex; flex-wrap:wrap; gap:6px; margin-top:8px; }
+    .pill { background:var(--accent-soft); color:#1e40af; border-radius:6px; padding:3px 8px; font-size:0.76rem; }
+    .pill.size { background:#f3f4f6; color:#374151; font-weight:600; }
+    .pill.dur { background:#ecfdf5; color:#065f46; font-weight:600; }
+
+    /* 作曲家一覧グリッド */
+    .composer-grid {
+      display:grid; grid-template-columns:1fr; gap:10px;
+    }
+    @media (min-width:640px) {
+      .composer-grid { grid-template-columns:repeat(2, 1fr); }
+    }
+    @media (min-width:900px) {
+      .composer-grid { grid-template-columns:repeat(3, 1fr); }
+    }
+    .composer-card {
+      background:#fff; border:1px solid var(--border); border-radius:12px;
+      padding:14px; cursor:pointer; display:flex; flex-direction:column; gap:6px;
+    }
+    .composer-card:hover { border-color:#bfdbfe; }
+    .composer-name { font-weight:700; font-size:1.02rem; }
+    .composer-subname { font-size:0.82rem; color:var(--muted); }
+    .composer-meta { font-size:0.8rem; color:#4b5563; display:flex; flex-wrap:wrap; gap:6px; margin-top:auto; padding-top:4px; }
+
+    /* 作曲家詳細ページ */
+    .profile-card {
+      background:#fff; border:1px solid var(--border); border-radius:14px;
+      padding:18px; margin-bottom:16px;
+    }
+    .profile-top {
+      display:flex; justify-content:space-between; align-items:center; gap:8px;
+      flex-wrap:wrap; margin-bottom:14px;
+    }
+    .profile-title { margin:0; font-size:1.35rem; line-height:1.3; }
+    .profile-sub { color:var(--muted); font-size:0.9rem; margin-top:4px; }
+    .profile-badges { display:flex; flex-wrap:wrap; gap:6px; margin-top:10px; }
+    .section-heading {
+      margin:20px 0 10px; font-size:1rem; font-weight:700;
+      display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:8px;
+    }
+
+    .more-wrap { text-align:center; margin:18px 0 28px; }
+    .more-btn {
+      border:1px solid var(--accent); background:#fff; color:var(--accent);
+      border-radius:10px; padding:10px 22px; font-size:0.92rem; font-weight:600; cursor:pointer;
+    }
+    .more-btn:hover { background:var(--accent-soft); }
+
+    /* モーダル */
+    dialog {
+      border:none; border-radius:14px; max-width:660px; width:calc(100% - 24px);
+      padding:18px; box-shadow:0 20px 40px rgba(0,0,0,.22);
+    }
+    dialog::backdrop { background:rgba(0,0,0,.45); }
+    .modal-actions {
+      display:flex; justify-content:flex-end; gap:8px; margin-bottom:8px;
+    }
+    .close-btn { border:1px solid var(--border); background:#fff; border-radius:8px; padding:6px 12px; cursor:pointer; font-size:0.85rem; }
+    dl { margin:12px 0 0; }
+    dt { font-size:0.78rem; color:var(--muted); margin-top:10px; font-weight:600; }
+    dd { margin:3px 0 0; white-space:pre-wrap; word-break:break-word; line-height:1.55; }
+    .composer-box { margin-top:16px; padding-top:12px; border-top:1px solid var(--border); }
+    .composer-box h3 { margin:0 0 6px; font-size:0.95rem; color:#1e3a8a; }
+
+    /* トースト通知 */
+    .toast {
+      position:fixed; bottom:20px; left:50%; transform:translateX(-50%);
+      background:#111827; color:#fff; padding:10px 18px; border-radius:999px;
+      font-size:0.86rem; font-weight:600; z-index:100; opacity:0; pointer-events:none;
+      transition:opacity .2s; box-shadow:0 8px 24px rgba(0,0,0,.2);
+    }
+    .toast.show { opacity:1; }
+  </style>
+</head>
+<body>
+  <nav class="topbar">
+    <div class="wrap topbar-inner">
+      <h1 class="site-title" id="siteHome">打楽器作品データベース</h1>
+      <div class="nav-tabs">
+        <button type="button" class="nav-tab active" id="tabWorks">作品検索</button>
+        <button type="button" class="nav-tab" id="tabComposers">作曲家一覧</button>
+      </div>
+    </div>
+  </nav>
+
+  <!-- 作品検索ビュー -->
+  <div id="worksView">
+    <section class="filter-panel">
+      <div class="wrap">
+        <div class="controls">
+          <input id="q" type="search" placeholder="作品名・作曲家・解説で検索..." />
+          <select id="cat"><option value="">すべての編成カテゴリ</option></select>
+          <select id="sizeFilter">
+            <option value="">すべての人数・編成規模</option>
+            <option value="1">ソロ（1人）</option>
+            <option value="2">デュオ（2人）</option>
+            <option value="3+">アンサンブル（3人以上）</option>
+            <option value="3-4">3〜4人</option>
+            <option value="5-7">5〜7人</option>
+            <option value="8+">8人以上</option>
+          </select>
+          <select id="durFilter">
+            <option value="">すべての演奏時間</option>
+            <option value="0-5">5分以内</option>
+            <option value="5-10">5〜10分</option>
+            <option value="10-20">10〜20分</option>
+            <option value="10+">10分以上</option>
+            <option value="20+">20分以上</option>
+          </select>
+          <select id="composer"><option value="">すべての作曲家</option></select>
+        </div>
+
+        <div class="sub-controls">
+          <select id="sortOrder">
+            <option value="default">並び替え：登録順</option>
+            <option value="year_desc">作曲年：新しい順</option>
+            <option value="year_asc">作曲年：古い順</option>
+            <option value="dur_asc">演奏時間：短い順</option>
+            <option value="dur_desc">演奏時間：長い順</option>
+            <option value="title_asc">作品名順</option>
+          </select>
+          <button type="button" class="action-btn" id="favFilterBtn">☆ お気に入りのみ (<span id="favCount">0</span>)</button>
+          <button type="button" class="action-btn primary" id="shareWorksBtn">🔗 検索結果のURLをコピー</button>
+          <button type="button" class="action-btn" id="resetAll">条件リセット</button>
+        </div>
+
+        <div class="tags-bar">
+          <span class="tags-label" id="tagsStatus">主要楽器タグ（複数選択ですべて含む曲に絞り込み）</span>
+          <div class="tags-actions">
+            <button type="button" class="mini-btn" id="clearTag" style="display:none;">タグ解除</button>
+            <button type="button" class="mini-btn" id="toggleTags">もっと見る</button>
+          </div>
+        </div>
+        <div id="tags" class="tags"></div>
+      </div>
+    </section>
+
+    <main class="wrap">
+      <div id="sharedFavBanner" class="banner" style="display:none;">
+        <span id="sharedFavText"></span>
+        <button type="button" class="mini-btn" id="exitSharedFav">通常の全件表示に戻す</button>
+      </div>
+      <div id="meta" class="meta">データを読み込み中...</div>
+      <div id="list" class="list"></div>
+      <div class="more-wrap" id="moreWrap" style="display:none;">
+        <button type="button" class="more-btn" id="loadMore">もっと見る</button>
+      </div>
+    </main>
+  </div>
+
+  <!-- 作曲家一覧ビュー -->
+  <div id="composersView" style="display:none;">
+    <section class="filter-panel">
+      <div class="wrap">
+        <div class="controls" style="grid-template-columns:2fr 1fr;">
+          <input id="cq" type="search" placeholder="作曲家名（原語・日本語・読み）・国籍・作風で検索..." />
+          <select id="cRegion">
+            <option value="">すべての国籍</option>
+            <option value="jp">日本</option>
+            <option value="intl">海外</option>
+          </select>
+        </div>
+      </div>
+    </section>
+    <main class="wrap">
+      <div id="cMeta" class="meta"></div>
+      <div id="composerGrid" class="composer-grid"></div>
+    </main>
+  </div>
+
+  <!-- 作曲家詳細ページビュー -->
+  <div id="composerDetailView" style="display:none;">
+    <main class="wrap">
+      <div class="profile-top">
+        <div style="display:flex; gap:8px; flex-wrap:wrap;">
+          <button type="button" class="action-btn" id="backToComposers">← 作曲家一覧へ</button>
+          <button type="button" class="action-btn" id="backToWorks">← 作品検索へ</button>
+        </div>
+        <button type="button" class="action-btn primary" id="shareComposerBtn">🔗 この作曲家ページのURLをコピー</button>
+      </div>
+      <div id="composerProfile"></div>
+      <div class="section-heading">
+        <span id="composerWorksTitle">登録作品一覧</span>
+        <select id="composerWorkCat" style="width:auto; min-width:170px; padding:6px 10px; font-size:0.84rem;">
+          <option value="">すべての編成カテゴリ</option>
+        </select>
+      </div>
+      <div id="composerWorksList" class="list"></div>
+    </main>
+  </div>
+
+  <!-- 作品詳細モーダル -->
+  <dialog id="modal">
+    <div class="modal-actions">
+      <button type="button" class="action-btn" id="modalFavBtn">☆ お気に入りに追加</button>
+      <button type="button" class="close-btn" id="closeModal">閉じる</button>
+    </div>
+    <div id="modalBody"></div>
+  </dialog>
+
+  <div id="toast" class="toast"></div>
+
+  <script>
+    // =========================================================
+    // スプレッドシートの「ウェブに公開（CSV）」URL
+    // =========================================================
+    const WORKS_CSV_URL = 'https://docs.google.com/spreadsheets/d/e/2PACX-1vRXLHz7g6nN2yoPW_pwh_bD7Uq0kz0AbUqlYWD0yP9WfwvR_I5nuRsZOJsXla_9b8p-ZMpTgutpJlvN/pub?gid=465981193&single=true&output=csv';
+    const COMPOSERS_CSV_URL = 'https://docs.google.com/spreadsheets/d/e/2PACX-1vRXLHz7g6nN2yoPW_pwh_bD7Uq0kz0AbUqlYWD0yP9WfwvR_I5nuRsZOJsXla_9b8p-ZMpTgutpJlvN/pub?gid=62397966&single=true&output=csv';
+    // =========================================================
+
+    const PAGE_SIZE = 50;
+    const FAV_STORAGE_KEY = 'percussion_db_favorites_v1';
+
+    function resolveUrl(configUrl, fallbackPath) {
+      if (!configUrl || configUrl.includes('ここに')) return fallbackPath;
+      const sep = configUrl.includes('?') ? '&' : '?';
+      return configUrl + sep + 'v=' + Date.now();
+    }
+
+    function parseCSV(text) {
+      const clean = String(text ?? '').replace(/^\uFEFF/, '');
+      const rows = [];
+      let row = [], val = '', inQuotes = false;
+      for (let i = 0; i < clean.length; i++) {
+        const c = clean[i], next = clean[i + 1];
+        if (inQuotes) {
+          if (c === '"' && next === '"') { val += '"'; i++; }
+          else if (c === '"') { inQuotes = false; }
+          else { val += c; }
+        } else {
+          if (c === '"') inQuotes = true;
+          else if (c === ',') { row.push(val); val = ''; }
+          else if (c === '\n' || c === '\r') {
+            if (c === '\r' && next === '\n') i++;
+            row.push(val); val = '';
+            if (row.some(v => v !== '')) rows.push(row);
+            row = [];
+          } else { val += c; }
+        }
+      }
+      if (val !== '' || row.length) { row.push(val); rows.push(row); }
+      if (!rows.length) return { headers: [], rows: [] };
+      const headers = rows[0].map(h => h.replace(/^\uFEFF/, '').trim());
+      const records = rows.slice(1).map(r => {
+        const obj = {};
+        headers.forEach((h, idx) => {
+          if (h) obj[h] = (r[idx] ?? '').trim();
+        });
+        return obj;
+      });
+      return { headers, rows: records };
+    }
+
+    function pick(obj, keys) {
+      if (!obj) return '';
+      for (const k of keys) {
+        if (obj[k]) return obj[k];
+      }
+      return '';
+    }
+
+    // 国籍判定：日本以外は原語名で表示
+    function isJapaneseComposer(comp) {
+      const nat = pick(comp, ['国籍・出身', '国籍']);
+      return /^日本/.test(nat.trim());
+    }
+
+    function getComposerPrimaryName(comp) {
+      if (!comp || !Object.keys(comp).length) return '';
+      if (isJapaneseComposer(comp)) {
+        return pick(comp, ['作曲家名（日本語表記）', '作曲家名']) || pick(comp, ['作曲家名（原語・英語表記）']);
+      }
+      return pick(comp, ['作曲家名（原語・英語表記）']) || pick(comp, ['作曲家名（日本語表記）', '作曲家名']);
+    }
+
+    function getComposerSecondaryName(comp) {
+      if (!comp || !Object.keys(comp).length) return '';
+      const primary = getComposerPrimaryName(comp);
+      const alt = isJapaneseComposer(comp)
+        ? pick(comp, ['作曲家名（原語・英語表記）'])
+        : pick(comp, ['作曲家名（日本語表記）', '作曲家名']);
+      return alt && alt !== primary ? alt : '';
+    }
+
+    function getComposerDisplayName(w, comp) {
+      return getComposerPrimaryName(comp) || pick(w, ['作曲家名', '作曲家', '作曲家ID']) || '';
+    }
+
+    function getComposerKey(w, comp) {
+      return pick(comp, ['作曲家ID', 'ID']) || getComposerDisplayName(w, comp);
+    }
+
+    function getWorkKey(w) {
+      return pick(w, ['作品ID', 'ID']) || `${pick(w, ['作曲家名'])}::${pick(w, ['原題', '邦題'])}`;
+    }
+
+    // 演奏時間の分換算（範囲・"以上"・時間表記に完全対応）
+    function parseDurationMinutes(raw) {
+      const s = String(raw ?? '').trim();
+      if (!s) return null;
+      const clean = s.replace(/[（(].*?[)）]/g, '').trim();
+
+      const mHr = clean.match(/(\d+(?:\.\d+)?)\s*時間(?:\s*(\d+)\s*分)?/);
+      if (mHr) {
+        const mins = parseFloat(mHr[1]) * 60 + (mHr[2] ? parseFloat(mHr[2]) : 0);
+        const isOver = /超|以上|\+/.test(clean);
+        return { min: mins, max: isOver ? Infinity : mins };
+      }
+
+      const mRange1 = clean.match(/(\d+)'\s*(\d+)?"?\s*[-–〜~]\s*(\d+)'\s*(\d+)?"?/);
+      if (mRange1) {
+        const t1 = parseInt(mRange1[1], 10) + (mRange1[2] ? parseInt(mRange1[2], 10) / 60 : 0);
+        const t2 = parseInt(mRange1[3], 10) + (mRange1[4] ? parseInt(mRange1[4], 10) / 60 : 0);
+        return { min: Math.min(t1, t2), max: Math.max(t1, t2) };
+      }
+
+      const mRange2 = clean.match(/(\d+)\s*[-–〜~]\s*(\d+)\s*(?:'|’|分|min)/i);
+      if (mRange2) {
+        const t1 = parseFloat(mRange2[1]);
+        const t2 = parseFloat(mRange2[2]);
+        return { min: Math.min(t1, t2), max: Math.max(t1, t2) };
+      }
+
+      const mColon = clean.match(/(\d+)\s*:\s*(\d{2})/);
+      if (mColon) {
+        const t = parseInt(mColon[1], 10) + parseInt(mColon[2], 10) / 60;
+        const isOver = /超|以上|\+/.test(clean);
+        return { min: t, max: isOver ? Infinity : t };
+      }
+
+      const mSingle = clean.match(/(\d+)\s*(?:'|’|分|min)(?:\s*(\d+)\s*(?:"|”|秒)?)?/i);
+      if (mSingle) {
+        const t = parseInt(mSingle[1], 10) + (mSingle[2] ? parseInt(mSingle[2], 10) / 60 : 0);
+        const isOver = /超|以上|\+/.test(clean);
+        return { min: t, max: isOver ? Infinity : t };
+      }
+      return null;
+    }
+
+    function matchesDurationFilter(w, filterVal) {
+      if (!filterVal) return true;
+      const d = parseDurationMinutes(pick(w, ['演奏時間', 'Duration']));
+      if (!d) return false;
+      if (filterVal === '0-5') return d.min <= 5;
+      if (filterVal === '5-10') return d.min <= 10 && d.max >= 5;
+      if (filterVal === '10-20') return d.min <= 20 && d.max >= 10;
+      if (filterVal === '10+') return d.max >= 10;
+      if (filterVal === '20+') return d.max >= 20;
+      return true;
+    }
+
+    function getPlayerInfo(w) {
+      const explicit = pick(w, ['人数', '奏者数', 'Players', 'Ensemble Size']);
+      if (explicit) {
+        const rangeMatch = explicit.match(/^(\d+)\s*[-〜~]\s*(\d+)$/);
+        if (rangeMatch) {
+          const min = parseInt(rangeMatch[1], 10);
+          const max = parseInt(rangeMatch[2], 10);
+          return { min, max, label: `${min}〜${max}人` };
+        }
+        const num = parseInt(explicit, 10);
+        if (!Number.isNaN(num) && num > 0) return { min: num, max: num, label: `${num}人` };
+        return { min: null, max: null, label: explicit };
+      }
+
+      const cat = pick(w, ['編成カテゴリ', 'Category']).toLowerCase();
+      const detail = pick(w, ['編成詳細', 'Instrumentation']);
+      const patterns = [
+        /(\d+)\s*(?:players?|perc(?:ussion)?|soli|musicians?)/i,
+        /(\d+)\s*(?:重奏|人)/,
+        /(?:trio|3重奏)/i,
+        /(?:quartet|4重奏)/i,
+        /(?:quintet|5重奏)/i,
+        /(?:sextet|6重奏)/i,
+        /(?:septet|7重奏)/i,
+        /(?:octet|8重奏)/i
+      ];
+      for (const re of patterns) {
+        const m = detail.match(re);
+        if (m) {
+          let n = m[1] ? parseInt(m[1], 10) : null;
+          if (!n) {
+            if (/trio|3重奏/i.test(m[0])) n = 3;
+            else if (/quartet|4重奏/i.test(m[0])) n = 4;
+            else if (/quintet|5重奏/i.test(m[0])) n = 5;
+            else if (/sextet|6重奏/i.test(m[0])) n = 6;
+            else if (/septet|7重奏/i.test(m[0])) n = 7;
+            else if (/octet|8重奏/i.test(m[0])) n = 8;
+          }
+          if (n) return { min: n, max: n, label: `${n}人目安` };
+        }
+      }
+
+      if (cat.includes('solo')) return { min: 1, max: 1, label: '1人目安' };
+      if (cat.includes('duo')) return { min: 2, max: 2, label: '2人目安' };
+      if (cat.includes('ensemble')) return { min: 3, max: 99, label: '3人以上' };
+      return { min: null, max: null, label: '' };
+    }
+
+    function matchesSizeFilter(w, filterVal) {
+      if (!filterVal) return true;
+      const info = getPlayerInfo(w);
+      const cat = pick(w, ['編成カテゴリ', 'Category']).toLowerCase();
+      if (filterVal === '1') return (info.min === 1 && info.max === 1) || cat.includes('solo');
+      if (filterVal === '2') return (info.min !== null && info.min <= 2 && info.max >= 2) || cat.includes('duo');
+      if (filterVal === '3+') return (info.max !== null && info.max >= 3) || cat.includes('ensemble');
+      if (filterVal === '3-4') return info.min !== null && info.min <= 4 && info.max >= 3;
+      if (filterVal === '5-7') return info.min !== null && info.min <= 7 && info.max >= 5;
+      if (filterVal === '8+') return info.max !== null && info.max >= 8;
+      return true;
+    }
+
+    function parseYearNum(y) {
+      const m = String(y ?? '').match(/(1[789]\d{2}|20\d{2})/);
+      return m ? parseInt(m[1], 10) : null;
+    }
+
+    function loadFavorites() {
+      try {
+        const raw = localStorage.getItem(FAV_STORAGE_KEY);
+        const arr = raw ? JSON.parse(raw) : [];
+        return new Set(Array.isArray(arr) ? arr : []);
+      } catch {
+        return new Set();
+      }
+    }
+
+    function saveFavorites() {
+      try {
+        localStorage.setItem(FAV_STORAGE_KEY, JSON.stringify([...state.favorites]));
+      } catch {}
+    }
+
+    const state = {
+      works: [],
+      composers: [],
+      composersById: new Map(),
+      composersByName: new Map(),
+      workCountByComposer: new Map(),
+      favorites: loadFavorites(),
+      sharedFavIds: null, // URL共有されたお気に入りリスト
+      view: 'works',      // 'works' | 'composers' | 'composer'
+      activeComposerId: '',
+      composerWorkCat: '',
+      q: '',
+      cat: '',
+      size: '',
+      dur: '',
+      composer: '',
+      tags: new Set(),
+      onlyFavs: false,
+      sort: 'default',
+      tagsExpanded: false,
+      visibleCount: PAGE_SIZE,
+      cq: '',
+      cRegion: '',
+      modalWork: null
+    };
+
+    function findComposer(w) {
+      const id = pick(w, ['作曲家ID', 'Composer ID']);
+      const name = pick(w, ['作曲家名', '作曲家名（日本語表記）', '作曲家']);
+      return (id && state.composersById.get(id))
+        || (name && state.composersByName.get(name))
+        || {};
+    }
+
+    function getTitle(w) {
+      const jp = pick(w, ['邦題', '日本語タイトル', 'Title (JP)']);
+      const orig = pick(w, ['原題', '作品名', 'タイトル', 'Title']);
+      if (jp && orig && jp !== orig) return `${jp} / ${orig}`;
+      return jp || orig || pick(w, ['作品ID', 'ID']) || '(無題)';
+    }
+
+    function getTags(w) {
+      const raw = pick(w, ['主要楽器(タグ)', '主要楽器（タグ）', '主要楽器', 'Tags']);
+      return raw.replace(/、/g, ',').split(',').map(s => s.trim()).filter(Boolean);
+    }
+
+    function escapeHtml(s) {
+      return String(s ?? '').replace(/[&<>"']/g, m => ({ '&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;' }[m]));
+    }
+
+    function linkifyHtml(s) {
+      const escaped = escapeHtml(s);
+      return escaped.replace(/(https?:\/\/[^\s<>"'（）()、。]+)/g, url =>
+        `<a href="${url}" target="_blank" rel="noopener">${url}</a>`
+      );
+    }
+
+    let toastTimer = null;
+    function showToast(msg) {
+      const el = document.getElementById('toast');
+      el.textContent = msg;
+      el.classList.add('show');
+      clearTimeout(toastTimer);
+      toastTimer = setTimeout(() => el.classList.remove('show'), 2200);
+    }
+
+    async function copyToClipboard(text) {
+      try {
+        await navigator.clipboard.writeText(text);
+        showToast('URLをコピーしました');
+      } catch {
+        const ta = document.createElement('textarea');
+        ta.value = text;
+        ta.style.position = 'fixed';
+        ta.style.opacity = '0';
+        document.body.appendChild(ta);
+        ta.select();
+        document.execCommand('copy');
+        document.body.removeChild(ta);
+        showToast('URLをコピーしました');
+      }
+    }
+
+    // URLパラメータの構築・同期・復元
+    function buildShareUrl() {
+      const url = new URL(location.href);
+      url.search = '';
+      const p = url.searchParams;
+
+      if (state.view === 'composer' && state.activeComposerId) {
+        p.set('view', 'composer');
+        p.set('cid', state.activeComposerId);
+        if (state.composerWorkCat) p.set('ccat', state.composerWorkCat);
+      } else if (state.view === 'composers') {
+        p.set('view', 'composers');
+        if (state.cq) p.set('cq', state.cq);
+        if (state.cRegion) p.set('region', state.cRegion);
+      } else {
+        if (state.q) p.set('q', state.q);
+        if (state.cat) p.set('cat', state.cat);
+        if (state.size) p.set('size', state.size);
+        if (state.dur) p.set('dur', state.dur);
+        if (state.composer) p.set('composer', state.composer);
+        if (state.tags.size) p.set('tags', [...state.tags].join(','));
+        if (state.sort && state.sort !== 'default') p.set('sort', state.sort);
+        if (state.sharedFavIds && state.sharedFavIds.size) {
+          p.set('favs', [...state.sharedFavIds].join(','));
+        } else if (state.onlyFavs && state.favorites.size) {
+          p.set('favs', [...state.favorites].slice(0, 120).join(','));
+        }
+      }
+      return url.toString();
+    }
+
+    function syncUrl(pushHistory = false) {
+      const nextUrl = buildShareUrl();
+      if (nextUrl === location.href) return;
+      if (pushHistory) history.pushState(null, '', nextUrl);
+      else history.replaceState(null, '', nextUrl);
+    }
+
+    function applyUrlState() {
+      const p = new URLSearchParams(location.search);
+      const view = p.get('view') || 'works';
+      state.view = (view === 'composer' || view === 'composers') ? view : 'works';
+      state.activeComposerId = p.get('cid') || '';
+      state.composerWorkCat = p.get('ccat') || '';
+      state.q = (p.get('q') || '').trim().toLowerCase();
+      state.cat = p.get('cat') || '';
+      state.size = p.get('size') || '';
+      state.dur = p.get('dur') || '';
+      state.composer = p.get('composer') || '';
+      state.sort = p.get('sort') || 'default';
+      state.cq = (p.get('cq') || '').trim().toLowerCase();
+      state.cRegion = p.get('region') || '';
+
+      state.tags = new Set((p.get('tags') || '').split(',').map(s => s.trim()).filter(Boolean));
+
+      const favsParam = p.get('favs');
+      if (favsParam) {
+        state.sharedFavIds = new Set(favsParam.split(',').map(s => s.trim()).filter(Boolean));
+        state.onlyFavs = false;
+      } else {
+        state.sharedFavIds = null;
+      }
+
+      // 入力要素へ反映
+      document.getElementById('q').value = p.get('q') || '';
+      document.getElementById('cat').value = state.cat;
+      document.getElementById('sizeFilter').value = state.size;
+      document.getElementById('durFilter').value = state.dur;
+      document.getElementById('composer').value = state.composer;
+      document.getElementById('sortOrder').value = state.sort;
+      document.getElementById('cq').value = p.get('cq') || '';
+      document.getElementById('cRegion').value = state.cRegion;
+    }
+
+    function toggleFavorite(workKey) {
+      if (state.favorites.has(workKey)) {
+        state.favorites.delete(workKey);
+        showToast('お気に入りから外しました');
+      } else {
+        state.favorites.add(workKey);
+        showToast('お気に入りに追加しました');
+      }
+      saveFavorites();
+      updateFavUI();
+      if (state.view === 'works') renderWorks();
+      if (state.view === 'composer') renderComposerDetail();
+      if (state.modalWork && getWorkKey(state.modalWork) === workKey) {
+        updateModalFavButton(workKey);
+      }
+    }
+
+    function updateFavUI() {
+      document.getElementById('favCount').textContent = state.favorites.size;
+      const btn = document.getElementById('favFilterBtn');
+      btn.classList.toggle('fav-active', state.onlyFavs);
+      btn.innerHTML = `${state.onlyFavs ? '★' : '☆'} お気に入りのみ (<span id="favCount">${state.favorites.size}</span>)`;
+    }
+
+    function updateModalFavButton(workKey) {
+      const btn = document.getElementById('modalFavBtn');
+      const isFav = state.favorites.has(workKey);
+      btn.classList.toggle('fav-active', isFav);
+      btn.textContent = isFav ? '★ お気に入り済み' : '☆ お気に入りに追加';
+    }
+
+    function switchView(nextView, composerId = '', pushHistory = true) {
+      state.view = nextView;
+      if (nextView === 'composer') {
+        state.activeComposerId = composerId;
+        state.composerWorkCat = '';
+      }
+      syncUrl(pushHistory);
+      renderView();
+      window.scrollTo({ top: 0, behavior: 'instant' });
+    }
+
+    function renderView() {
+      document.getElementById('worksView').style.display = state.view === 'works' ? 'block' : 'none';
+      document.getElementById('composersView').style.display = state.view === 'composers' ? 'block' : 'none';
+      document.getElementById('composerDetailView').style.display = state.view === 'composer' ? 'block' : 'none';
+
+      document.getElementById('tabWorks').classList.toggle('active', state.view === 'works');
+      document.getElementById('tabComposers').classList.toggle('active', state.view === 'composers' || state.view === 'composer');
+
+      if (state.view === 'works') {
+        renderTags();
+        renderWorks();
+      } else if (state.view === 'composers') {
+        renderComposersList();
+      } else if (state.view === 'composer') {
+        renderComposerDetail();
+      }
+    }
+
+    async function init() {
+      const worksUrl = resolveUrl(WORKS_CSV_URL, './works.csv?v=' + Date.now());
+      const composersUrl = resolveUrl(COMPOSERS_CSV_URL, './composers.csv?v=' + Date.now());
+
+      const [wRes, cRes] = await Promise.all([
+        fetch(worksUrl),
+        fetch(composersUrl).catch(() => null)
+      ]);
+      if (!wRes.ok) throw new Error(`作品CSVの取得に失敗しました (${wRes.status})`);
+
+      const parsedWorks = parseCSV(await wRes.text());
+
+      if (cRes && cRes.ok) {
+        const parsedComposers = parseCSV(await cRes.text());
+        state.composers = parsedComposers.rows.filter(c => pick(c, ['作曲家ID', '作曲家名（日本語表記）', '作曲家名（原語・英語表記）']));
+        for (const c of state.composers) {
+          const id = pick(c, ['作曲家ID', 'ID']);
+          const nameJp = pick(c, ['作曲家名（日本語表記）', '作曲家名']);
+          const nameEn = pick(c, ['作曲家名（原語・英語表記）']);
+          if (id) state.composersById.set(id, c);
+          if (nameJp) state.composersByName.set(nameJp, c);
+          if (nameEn) state.composersByName.set(nameEn, c);
+        }
+      }
+
+      const statusFiltered = parsedWorks.rows.filter(w => {
+        const st = pick(w, ['ステータス', 'Status']);
+        return !st || ['公開可', '確認済'].includes(st);
+      });
+      state.works = statusFiltered.length ? statusFiltered : parsedWorks.rows;
+
+      // 作曲家別の作品数集計
+      state.workCountByComposer.clear();
+      state.works.forEach(w => {
+        const key = getComposerKey(w, findComposer(w));
+        if (key) state.workCountByComposer.set(key, (state.workCountByComposer.get(key) || 0) + 1);
+      });
+
+      setupFilters();
+      applyUrlState();
+      updateFavUI();
+      renderView();
+    }
+
+    function setupFilters() {
+      const cats = [...new Set(state.works.map(w => pick(w, ['編成カテゴリ', 'Category'])).filter(Boolean))].sort();
+      const catEl = document.getElementById('cat');
+      cats.forEach(c => catEl.add(new Option(c, c)));
+
+      // 作曲家セレクト（日本人以外は原語表記、IDをvalueにする）
+      const compMap = new Map();
+      state.works.forEach(w => {
+        const comp = findComposer(w);
+        const key = getComposerKey(w, comp);
+        const label = getComposerDisplayName(w, comp);
+        if (key && label && !compMap.has(key)) compMap.set(key, label);
+      });
+      const compEl = document.getElementById('composer');
+      [...compMap.entries()]
+        .sort((a, b) => a[1].localeCompare(b[1], 'ja'))
+        .forEach(([key, label]) => compEl.add(new Option(label, key)));
+
+      const updateWorks = () => {
+        state.visibleCount = PAGE_SIZE;
+        syncUrl(false);
+        renderWorks();
+      };
+
+      document.getElementById('q').oninput = e => { state.q = e.target.value.trim().toLowerCase(); updateWorks(); };
+      catEl.onchange = e => { state.cat = e.target.value; updateWorks(); };
+      document.getElementById('sizeFilter').onchange = e => { state.size = e.target.value; updateWorks(); };
+      document.getElementById('durFilter').onchange = e => { state.dur = e.target.value; updateWorks(); };
+      compEl.onchange = e => { state.composer = e.target.value; updateWorks(); };
+      document.getElementById('sortOrder').onchange = e => { state.sort = e.target.value; updateWorks(); };
+
+      document.getElementById('favFilterBtn').onclick = () => {
+        state.sharedFavIds = null;
+        state.onlyFavs = !state.onlyFavs;
+        updateFavUI();
+        updateWorks();
+      };
+
+      document.getElementById('exitSharedFav').onclick = () => {
+        state.sharedFavIds = null;
+        updateWorks();
+      };
+
+      document.getElementById('shareWorksBtn').onclick = () => {
+        copyToClipboard(buildShareUrl());
+      };
+
+      document.getElementById('clearTag').onclick = () => {
+        state.tags.clear();
+        renderTags();
+        updateWorks();
+      };
+
+      document.getElementById('toggleTags').onclick = () => {
+        state.tagsExpanded = !state.tagsExpanded;
+        renderTags();
+      };
+
+      document.getElementById('resetAll').onclick = () => {
+        state.q = ''; state.cat = ''; state.size = ''; state.dur = '';
+        state.composer = ''; state.tags.clear(); state.onlyFavs = false;
+        state.sharedFavIds = null; state.sort = 'default';
+        document.getElementById('q').value = '';
+        catEl.value = '';
+        document.getElementById('sizeFilter').value = '';
+        document.getElementById('durFilter').value = '';
+        compEl.value = '';
+        document.getElementById('sortOrder').value = 'default';
+        updateFavUI();
+        renderTags();
+        updateWorks();
+      };
+
+      document.getElementById('loadMore').onclick = () => {
+        state.visibleCount += PAGE_SIZE;
+        renderWorks();
+      };
+
+      // 作曲家一覧のフィルター
+      document.getElementById('cq').oninput = e => {
+        state.cq = e.target.value.trim().toLowerCase();
+        syncUrl(false);
+        renderComposersList();
+      };
+      document.getElementById('cRegion').onchange = e => {
+        state.cRegion = e.target.value;
+        syncUrl(false);
+        renderComposersList();
+      };
+
+      // 作曲家詳細内のカテゴリ絞り込み
+      document.getElementById('composerWorkCat').onchange = e => {
+        state.composerWorkCat = e.target.value;
+        syncUrl(false);
+        renderComposerWorksOnly();
+      };
+
+      // ナビゲーション
+      document.getElementById('siteHome').onclick = () => switchView('works');
+      document.getElementById('tabWorks').onclick = () => switchView('works');
+      document.getElementById('tabComposers').onclick = () => switchView('composers');
+      document.getElementById('backToComposers').onclick = () => switchView('composers');
+      document.getElementById('backToWorks').onclick = () => switchView('works');
+      document.getElementById('shareComposerBtn').onclick = () => copyToClipboard(buildShareUrl());
+
+      // モーダル操作
+      document.getElementById('closeModal').onclick = () => document.getElementById('modal').close();
+      document.getElementById('modalFavBtn').onclick = () => {
+        if (state.modalWork) toggleFavorite(getWorkKey(state.modalWork));
+      };
+
+      window.addEventListener('popstate', () => {
+        applyUrlState();
+        updateFavUI();
+        renderView();
+      });
+    }
+
+    function renderTags() {
+      const tagCounts = new Map();
+      state.works.forEach(w => getTags(w).forEach(t => tagCounts.set(t, (tagCounts.get(t) || 0) + 1)));
+      const sorted = [...tagCounts.entries()].sort((a, b) => b[1] - a[1]);
+
+      // 折りたたみ時でも選択中のタグは必ず表示する
+      let visible;
+      if (state.tagsExpanded) {
+        visible = sorted;
+      } else {
+        const top = sorted.slice(0, 10);
+        const topSet = new Set(top.map(([t]) => t));
+        const extraSelected = sorted.filter(([t]) => state.tags.has(t) && !topSet.has(t));
+        visible = [...extraSelected, ...top];
+      }
+
+      const tagsEl = document.getElementById('tags');
+      tagsEl.classList.toggle('expanded', state.tagsExpanded);
+      tagsEl.innerHTML = '';
+
+      visible.forEach(([tag, count]) => {
+        const active = state.tags.has(tag);
+        const btn = document.createElement('button');
+        btn.type = 'button';
+        btn.className = 'tag-btn' + (active ? ' active' : '');
+        btn.innerHTML = `<span>${escapeHtml(tag)}</span><span class="cnt">${count}</span>`;
+        btn.onclick = () => {
+          if (state.tags.has(tag)) state.tags.delete(tag);
+          else state.tags.add(tag);
+          state.visibleCount = PAGE_SIZE;
+          renderTags();
+          syncUrl(false);
+          renderWorks();
+        };
+        tagsEl.appendChild(btn);
+      });
+
+      document.getElementById('clearTag').style.display = state.tags.size ? 'inline-block' : 'none';
+      document.getElementById('toggleTags').textContent = state.tagsExpanded ? '折りたたむ' : `もっと見る (${sorted.length})`;
+      document.getElementById('tagsStatus').textContent = state.tags.size
+        ? `選択中（すべて含む）：${[...state.tags].join(' × ')}`
+        : '主要楽器タグ（複数選択ですべて含む曲に絞り込み）';
+    }
+
+    function createWorkCard(w, showComposerLink = true) {
+      const comp = findComposer(w);
+      const compId = pick(comp, ['作曲家ID', 'ID']);
+      const compName = getComposerDisplayName(w, comp);
+      const year = pick(w, ['作曲年', 'Year']);
+      const cat = pick(w, ['編成カテゴリ', 'Category']);
+      const durText = pick(w, ['演奏時間', 'Duration']);
+      const pInfo = getPlayerInfo(w);
+      const title = getTitle(w);
+      const wKey = getWorkKey(w);
+      const isFav = state.favorites.has(wKey);
+
+      const card = document.createElement('article');
+      card.className = 'card';
+
+      const compHtml = showComposerLink && compId
+        ? `<a href="?view=composer&cid=${encodeURIComponent(compId)}" class="composer-link" data-cid="${escapeHtml(compId)}">${escapeHtml(compName)}</a>`
+        : `<span>${escapeHtml(compName)}</span>`;
+
+      card.innerHTML = `
+        <div class="card-head">
+          <div>
+            <div class="card-title">${escapeHtml(title)}</div>
+            <div class="card-sub">
+              ${compHtml}
+              ${year ? `<span>(${escapeHtml(year)})</span>` : ''}
+            </div>
+          </div>
+          <button type="button" class="fav-btn ${isFav ? 'active' : ''}" title="お気に入り">${isFav ? '★' : '☆'}</button>
+        </div>
+        <div class="pills">
+          ${cat ? `<span class="pill">${escapeHtml(cat)}</span>` : ''}
+          ${pInfo.label ? `<span class="pill size">${escapeHtml(pInfo.label)}</span>` : ''}
+          ${durText ? `<span class="pill dur">⏱ ${escapeHtml(durText)}</span>` : ''}
+          ${getTags(w).map(t => `<span class="pill">${escapeHtml(t)}</span>`).join('')}
+        </div>
+      `;
+
+      card.querySelector('.fav-btn').onclick = e => {
+        e.stopPropagation();
+        toggleFavorite(wKey);
+      };
+
+      const link = card.querySelector('.composer-link');
+      if (link) {
+        link.onclick = e => {
+          e.preventDefault();
+          e.stopPropagation();
+          switchView('composer', link.dataset.cid);
+        };
+      }
+
+      card.onclick = () => openModal(w, comp, pInfo);
+      return card;
+    }
+
+    function renderWorks() {
+      const banner = document.getElementById('sharedFavBanner');
+      if (state.sharedFavIds && state.sharedFavIds.size) {
+        banner.style.display = 'flex';
+        document.getElementById('sharedFavText').textContent = `共有されたお気に入りリスト（指定 ${state.sharedFavIds.size} 件）を表示しています`;
+      } else {
+        banner.style.display = 'none';
+      }
+
+      let filtered = state.works.filter(w => {
+        const wKey = getWorkKey(w);
+        if (state.sharedFavIds && state.sharedFavIds.size && !state.sharedFavIds.has(wKey)) return false;
+        if (state.onlyFavs && !state.favorites.has(wKey)) return false;
+
+        const comp = findComposer(w);
+        const compKey = getComposerKey(w, comp);
+        const compName = getComposerDisplayName(w, comp);
+        const cat = pick(w, ['編成カテゴリ', 'Category']);
+        const tags = getTags(w);
+
+        if (state.cat && cat !== state.cat) return false;
+        if (!matchesSizeFilter(w, state.size)) return false;
+        if (!matchesDurationFilter(w, state.dur)) return false;
+        if (state.composer && compKey !== state.composer) return false;
+
+        // 複数タグ AND 絞り込み
+        if (state.tags.size) {
+          const tagSet = new Set(tags);
+          for (const t of state.tags) {
+            if (!tagSet.has(t)) return false;
+          }
+        }
+
+        if (state.q) {
+          const hay = [
+            pick(w, ['原題']),
+            pick(w, ['邦題']),
+            pick(w, ['作品名']),
+            compName,
+            pick(comp, ['作曲家名（日本語表記）', '作曲家名（原語・英語表記）', '読み仮名']),
+            pick(w, ['編成詳細', '曲目解説', '出版社']),
+            ...tags
+          ].join(' ').toLowerCase();
+          if (!hay.includes(state.q)) return false;
+        }
+        return true;
+      });
+
+      if (state.sort === 'year_desc') {
+        filtered = [...filtered].sort((a, b) => (parseYearNum(pick(b, ['作曲年'])) ?? -9999) - (parseYearNum(pick(a, ['作曲年'])) ?? -9999));
+      } else if (state.sort === 'year_asc') {
+        filtered = [...filtered].sort((a, b) => (parseYearNum(pick(a, ['作曲年'])) ?? 9999) - (parseYearNum(pick(b, ['作曲年'])) ?? 9999));
+      } else if (state.sort === 'dur_asc') {
+        filtered = [...filtered].sort((a, b) => {
+          const da = parseDurationMinutes(pick(a, ['演奏時間']))?.min ?? 99999;
+          const db = parseDurationMinutes(pick(b, ['演奏時間']))?.min ?? 99999;
+          return da - db;
+        });
+      } else if (state.sort === 'dur_desc') {
+        filtered = [...filtered].sort((a, b) => {
+          const da = parseDurationMinutes(pick(a, ['演奏時間']))?.min ?? -1;
+          const db = parseDurationMinutes(pick(b, ['演奏時間']))?.min ?? -1;
+          return db - da;
+        });
+      } else if (state.sort === 'title_asc') {
+        filtered = [...filtered].sort((a, b) => getTitle(a).localeCompare(getTitle(b), 'ja'));
+      }
+
+      const shown = filtered.slice(0, state.visibleCount);
+      document.getElementById('meta').textContent = `${filtered.length} 件ヒット（全 ${state.works.length} 件中 ${shown.length} 件表示）`;
+
+      const listEl = document.getElementById('list');
+      listEl.innerHTML = '';
+      if (!shown.length) {
+        listEl.innerHTML = '<div class="card" style="cursor:default;color:var(--muted);text-align:center;">条件に一致する作品が見つかりませんでした。</div>';
+      } else {
+        shown.forEach(w => listEl.appendChild(createWorkCard(w, true)));
+      }
+
+      const remaining = filtered.length - shown.length;
+      const moreWrap = document.getElementById('moreWrap');
+      if (remaining > 0) {
+        moreWrap.style.display = 'block';
+        document.getElementById('loadMore').textContent = `もっと見る（残り ${remaining} 件）`;
+      } else {
+        moreWrap.style.display = 'none';
+      }
+    }
+
+    // 作曲家一覧の描画
+    function renderComposersList() {
+      const filtered = state.composers.filter(c => {
+        const isJp = isJapaneseComposer(c);
+        if (state.cRegion === 'jp' && !isJp) return false;
+        if (state.cRegion === 'intl' && isJp) return false;
+        if (state.cq) {
+          const hay = [
+            pick(c, ['作曲家名（日本語表記）']),
+            pick(c, ['作曲家名（原語・英語表記）']),
+            pick(c, ['読み仮名']),
+            pick(c, ['国籍・出身']),
+            pick(c, ['主な作風・特徴']),
+            pick(c, ['プロフィール・略歴'])
+          ].join(' ').toLowerCase();
+          if (!hay.includes(state.cq)) return false;
+        }
+        return true;
+      }).sort((a, b) => getComposerPrimaryName(a).localeCompare(getComposerPrimaryName(b), 'ja'));
+
+      document.getElementById('cMeta').textContent = `${filtered.length} 名の作曲家（全 ${state.composers.length} 名）`;
+      const grid = document.getElementById('composerGrid');
+      grid.innerHTML = '';
+
+      filtered.forEach(c => {
+        const id = pick(c, ['作曲家ID', 'ID']);
+        const primary = getComposerPrimaryName(c);
+        const secondary = getComposerSecondaryName(c);
+        const nat = pick(c, ['国籍・出身']);
+        const born = pick(c, ['生年']);
+        const died = pick(c, ['没年']);
+        const years = born ? `${born} – ${died || ''}` : '';
+        const count = state.workCountByComposer.get(id) || 0;
+
+        const card = document.createElement('article');
+        card.className = 'composer-card';
+        card.innerHTML = `
+          <div class="composer-name">${escapeHtml(primary)}</div>
+          ${secondary ? `<div class="composer-subname">${escapeHtml(secondary)}</div>` : ''}
+          <div class="composer-meta">
+            ${nat ? `<span class="pill size">${escapeHtml(nat)}</span>` : ''}
+            ${years ? `<span class="pill size">${escapeHtml(years)}</span>` : ''}
+            <span class="pill">${count} 作品</span>
+          </div>
+        `;
+        card.onclick = () => switchView('composer', id);
+        grid.appendChild(card);
+      });
+    }
+
+    // 作曲家詳細ページの描画
+    function renderComposerDetail() {
+      const comp = state.composersById.get(state.activeComposerId);
+      const profileEl = document.getElementById('composerProfile');
+
+      if (!comp) {
+        profileEl.innerHTML = '<div class="profile-card">指定された作曲家情報が見つかりませんでした。</div>';
+        document.getElementById('composerWorksList').innerHTML = '';
+        return;
+      }
+
+      const primary = getComposerPrimaryName(comp);
+      const secondary = getComposerSecondaryName(comp);
+      const yomi = pick(comp, ['読み仮名']);
+      const nat = pick(comp, ['国籍・出身']);
+      const born = pick(comp, ['生年']);
+      const died = pick(comp, ['没年']);
+      const years = born ? `${born} – ${died || '現在'}` : '';
+      const era = pick(comp, ['時代区分']);
+
+      const compWorks = state.works.filter(w => getComposerKey(w, findComposer(w)) === state.activeComposerId);
+
+      const details = [
+        ['主な作風・特徴', pick(comp, ['主な作風・特徴'])],
+        ['プロフィール・略歴', pick(comp, ['プロフィール・略歴'])],
+        ['参考URL', pick(comp, ['参考URL（公式サイト・Wikipedia等）'])],
+        ['備考', pick(comp, ['備考'])]
+      ].filter(([, v]) => v);
+
+      profileEl.innerHTML = `
+        <article class="profile-card">
+          <h2 class="profile-title">${escapeHtml(primary)}</h2>
+          <div class="profile-sub">
+            ${[secondary, yomi].filter(Boolean).map(escapeHtml).join(' / ')}
+          </div>
+          <div class="profile-badges">
+            ${nat ? `<span class="pill size">${escapeHtml(nat)}</span>` : ''}
+            ${years ? `<span class="pill size">${escapeHtml(years)}</span>` : ''}
+            ${era ? `<span class="pill">${escapeHtml(era)}</span>` : ''}
+            <span class="pill">${compWorks.length} 作品登録</span>
+          </div>
+          ${details.length ? `
+            <dl>${details.map(([k, v]) => `
+              <dt>${escapeHtml(k)}</dt>
+              <dd>${linkifyHtml(v)}</dd>
+            `).join('')}</dl>
+          ` : ''}
+        </article>
+      `;
+
+      // この作曲家の作品カテゴリセレクトを更新
+      const cats = [...new Set(compWorks.map(w => pick(w, ['編成カテゴリ'])).filter(Boolean))].sort();
+      const sel = document.getElementById('composerWorkCat');
+      sel.innerHTML = '<option value="">すべての編成カテゴリ</option>';
+      cats.forEach(c => sel.add(new Option(c, c)));
+      sel.value = state.composerWorkCat;
+
+      renderComposerWorksOnly();
+    }
+
+    function renderComposerWorksOnly() {
+      const compWorks = state.works.filter(w => {
+        if (getComposerKey(w, findComposer(w)) !== state.activeComposerId) return false;
+        if (state.composerWorkCat && pick(w, ['編成カテゴリ']) !== state.composerWorkCat) return false;
+        return true;
+      });
+      document.getElementById('composerWorksTitle').textContent = `登録作品一覧（${compWorks.length} 件）`;
+      const listEl = document.getElementById('composerWorksList');
+      listEl.innerHTML = '';
+      if (!compWorks.length) {
+        listEl.innerHTML = '<div class="card" style="cursor:default;color:var(--muted);">該当する作品がありません。</div>';
+      } else {
+        compWorks.forEach(w => listEl.appendChild(createWorkCard(w, false)));
+      }
+    }
+
+    function openModal(w, comp, pInfo) {
+      state.modalWork = w;
+      const wKey = getWorkKey(w);
+      updateModalFavButton(wKey);
+
+      const compId = pick(comp, ['作曲家ID', 'ID']);
+      const compName = getComposerDisplayName(w, comp);
+      const compSecondary = getComposerSecondaryName(comp);
+
+      const pairs = [
+        ['作品ID', pick(w, ['作品ID', 'ID'])],
+        ['原題', pick(w, ['原題'])],
+        ['邦題', pick(w, ['邦題'])],
+        ['作曲家', compSecondary ? `${compName}（${compSecondary}）` : compName],
+        ['作曲年', pick(w, ['作曲年'])],
+        ['編成カテゴリ', pick(w, ['編成カテゴリ'])],
+        ['人数', pInfo.label],
+        ['主要楽器(タグ)', pick(w, ['主要楽器(タグ)', '主要楽器'])],
+        ['編成詳細', pick(w, ['編成詳細'])],
+        ['演奏時間', pick(w, ['演奏時間'])],
+        ['出版社', pick(w, ['出版社'])],
+        ['曲目解説', pick(w, ['曲目解説'])],
+        ['出典URL', pick(w, ['出典URL'])]
+      ].filter(([, v]) => v);
+
+      document.getElementById('modalBody').innerHTML = `
+        <h2 style="margin:0 0 8px;font-size:1.15rem;line-height:1.4;">${escapeHtml(getTitle(w))}</h2>
+        <dl>${pairs.map(([k, v]) => `
+          <dt>${escapeHtml(k)}</dt>
+          <dd>${k === '出典URL' ? linkifyHtml(v) : escapeHtml(v)}</dd>
+        `).join('')}</dl>
+        ${compId ? `
+          <div class="composer-box">
+            <button type="button" class="action-btn primary" id="openComposerFromModal">
+              ${escapeHtml(compName)} の詳細ページを見る →
+            </button>
+          </div>
+        ` : ''}
+      `;
+
+      const openCompBtn = document.getElementById('openComposerFromModal');
+      if (openCompBtn) {
+        openCompBtn.onclick = () => {
+          document.getElementById('modal').close();
+          switchView('composer', compId);
+        };
+      }
+
+      document.getElementById('modal').showModal();
+    }
+
+    init().catch(err => {
+      document.getElementById('meta').textContent = '読み込みエラー: ' + err.message;
+    });
+  </script>
+</body>
+</html>
